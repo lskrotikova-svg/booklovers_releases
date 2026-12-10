@@ -111,34 +111,69 @@
       "id": "pw",
       "year": 2025,
       "source": "https://best-books.publishersweekly.com/pw/best-books/2025/top-10",
-      "complete": false,
+      "complete": true,
       "scope": "Top 10",
       "type": "editorial",
       "rows": [
         {
+          "title": "Audition",
+          "author": "Katie Kitamura",
+          "genre": "Роман",
+          "reason": "Актриса сталкивается с загадкой собственной идентичности."
+        },
+        {
+          "title": "The Buffalo Hunter Hunter",
+          "author": "Stephen Graham Jones",
+          "genre": "Хоррор",
+          "reason": "Вампирская история на фоне колонизации."
+        },
+        {
+          "title": "Capitalism and Its Critics: A History, from the Industrial Revolution to AI",
+          "author": "John Cassidy",
+          "genre": "История",
+          "reason": "История экономической мысли и критики капитализма."
+        },
+        {
           "title": "Deep House: The Gayest Love Story Ever Told",
           "author": "Jeremy Atherton Lin",
-          "genre": "Мемуары"
+          "genre": "Мемуары",
+          "reason": "Личная история любви и история брака."
         },
         {
           "title": "On the Calculation of Volume, Book 3",
           "author": "Solvej Balle",
-          "genre": "Роман"
+          "genre": "Роман",
+          "reason": "Женщина ищет других людей, застрявших во временной петле."
         },
         {
           "title": "Searches: Selfhood in the Digital Age",
           "author": "Vauhini Vara",
-          "genre": "Эссе"
+          "genre": "Эссе",
+          "reason": "Отношения человека с цифровыми технологиями."
         },
         {
           "title": "The Sisters",
           "author": "Jonas Hassen Khemiri",
-          "genre": "Роман"
+          "genre": "Роман",
+          "reason": "Жизни трех сестер на протяжении десятилетий."
+        },
+        {
+          "title": "Water Mirror Echo: Bruce Lee and the Making of Asian America",
+          "author": "Jeff Chang",
+          "genre": "Биография",
+          "reason": "Брюс Ли и история азиатской Америки."
+        },
+        {
+          "title": "When It All Burns: Fighting Fire in a Transformed World",
+          "author": "Jordan Thomas",
+          "genre": "Нон-фикшен",
+          "reason": "Опыт борьбы с лесными пожарами."
         },
         {
           "title": "Your Name Here",
           "author": "Helen DeWitt, Ilya Gridneff",
-          "genre": "Роман"
+          "genre": "Роман",
+          "reason": "Литературный эксперимент о создании книги."
         }
       ]
     },
@@ -1475,6 +1510,76 @@
           "genre": "Художественная литература"
         }
       ]
+    },
+    {
+      "id": "time",
+      "year": 2025,
+      "source": "https://time.com/7333809/best-books-2025/",
+      "scope": "10 лучших книг года (художественные и документальные)",
+      "type": "editorial",
+      "complete": true,
+      "rows": [
+        {
+          "title": "Heart the Lover",
+          "author": "Lily King",
+          "genre": "Роман",
+          "reason": "Студенческая любовь возвращается спустя десятилетия."
+        },
+        {
+          "title": "Things in Nature Merely Grow",
+          "author": "Yiyun Li",
+          "genre": "Мемуары",
+          "reason": "Размышления о жизни после тяжелой утраты."
+        },
+        {
+          "title": "One Day, Everyone Will Have Always Been Against This",
+          "author": "Omar El Akkad",
+          "genre": "Эссе",
+          "reason": "Личный опыт и вопросы общественной ответственности."
+        },
+        {
+          "title": "A Guardian and a Thief",
+          "author": "Megha Majumdar",
+          "genre": "Роман",
+          "reason": "Две семьи в Калькутте сталкиваются в борьбе за выживание."
+        },
+        {
+          "title": "Audition",
+          "author": "Katie Kitamura",
+          "genre": "Роман",
+          "reason": "Неожиданная встреча ставит под сомнение привычные роли актрисы."
+        },
+        {
+          "title": "A Marriage at Sea",
+          "author": "Sophie Elmhirst",
+          "genre": "Нон-фикшен",
+          "reason": "История пары, пережившей кораблекрушение."
+        },
+        {
+          "title": "Baldwin: A Love Story",
+          "author": "Nicholas Boggs",
+          "genre": "Биография",
+          "reason": "Жизнь и отношения Джеймса Болдуина."
+        },
+        {
+          "title": "Katabasis",
+          "author": "R. F. Kuang",
+          "genre": "Фэнтези",
+          "reason": "Аспиранты отправляются в загробный мир."
+        },
+        {
+          "title": "King of Ashes",
+          "author": "S. A. Cosby",
+          "genre": "Триллер",
+          "reason": "Финансист возвращается домой, чтобы помочь семье."
+        },
+        {
+          "title": "A Truce That Is Not Peace",
+          "author": "Miriam Toews",
+          "genre": "Мемуары",
+          "reason": "Воспоминания о семье и писательском пути."
+        }
+      ]
     }
   ],
   "prizes": [
@@ -1875,5 +1980,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-10T08:00:00Z"
+  "updatedAt": "2026-12-10T08:12:00Z"
 }
