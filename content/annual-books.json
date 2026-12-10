@@ -1,0 +1,1879 @@
+{
+  "lists": [
+    {
+      "id": "pw",
+      "year": 2020,
+      "source": "https://best-books.publishersweekly.com/pw/best-books/2020/top-10",
+      "complete": false,
+      "scope": "Top 10",
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Bluebeard’s First Wife",
+          "author": "Ha Seong-nan",
+          "genre": "Рассказы"
+        },
+        {
+          "title": "Caste: The Origins of Our Discontents",
+          "author": "Isabel Wilkerson",
+          "genre": "Нон-фикшен"
+        },
+        {
+          "title": "The Dragons, the Giant, the Women: A Memoir",
+          "author": "Wayétu Moore",
+          "genre": "Мемуары"
+        },
+        {
+          "title": "Homeland Elegies",
+          "author": "Ayad Akhtar",
+          "genre": "Роман"
+        }
+      ]
+    },
+    {
+      "id": "pw",
+      "year": 2021,
+      "source": "https://best-books.publishersweekly.com/pw/best-books/2021/top-10",
+      "complete": false,
+      "scope": "Top 10",
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Assembly",
+          "author": "Natasha Brown",
+          "genre": "Роман"
+        },
+        {
+          "title": "Second Place",
+          "author": "Rachel Cusk",
+          "genre": "Роман"
+        }
+      ]
+    },
+    {
+      "id": "pw",
+      "year": 2022,
+      "source": "https://best-books.publishersweekly.com/pw/best-books/2022/top-10",
+      "complete": false,
+      "scope": "Top 10",
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Activities of Daily Living",
+          "author": "Lisa Hsiao Chen",
+          "genre": "Роман"
+        },
+        {
+          "title": "Все любовники ночи",
+          "author": "Миэко Каваками",
+          "original": "All the Lovers in the Night",
+          "originalAuthor": "Mieko Kawakami",
+          "genre": "Роман"
+        }
+      ]
+    },
+    {
+      "id": "pw",
+      "year": 2023,
+      "source": "https://best-books.publishersweekly.com/pw/best-books/2023/top-10",
+      "complete": false,
+      "scope": "Top 10",
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Biography of X",
+          "author": "Catherine Lacey",
+          "genre": "Роман"
+        },
+        {
+          "title": "The Country of the Blind: A Memoir at the End of Sight",
+          "author": "Andrew Leland",
+          "genre": "Мемуары"
+        }
+      ]
+    },
+    {
+      "id": "pw",
+      "year": 2024,
+      "source": "https://best-books.publishersweekly.com/pw/best-books/2024/top-10",
+      "complete": false,
+      "scope": "Top 10",
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "When the Clock Broke: Con Men, Conspiracists, and How America Cracked Up in the Early 1990s",
+          "author": "John Ganz",
+          "genre": "Нон-фикшен"
+        }
+      ]
+    },
+    {
+      "id": "pw",
+      "year": 2025,
+      "source": "https://best-books.publishersweekly.com/pw/best-books/2025/top-10",
+      "complete": false,
+      "scope": "Top 10",
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Deep House: The Gayest Love Story Ever Told",
+          "author": "Jeremy Atherton Lin",
+          "genre": "Мемуары"
+        },
+        {
+          "title": "On the Calculation of Volume, Book 3",
+          "author": "Solvej Balle",
+          "genre": "Роман"
+        },
+        {
+          "title": "Searches: Selfhood in the Digital Age",
+          "author": "Vauhini Vara",
+          "genre": "Эссе"
+        },
+        {
+          "title": "The Sisters",
+          "author": "Jonas Hassen Khemiri",
+          "genre": "Роман"
+        },
+        {
+          "title": "Your Name Here",
+          "author": "Helen DeWitt, Ilya Gridneff",
+          "genre": "Роман"
+        }
+      ]
+    },
+    {
+      "id": "pw",
+      "year": 2026,
+      "source": "https://best-books.publishersweekly.com/pw/best-books/2026/top-10",
+      "complete": false,
+      "scope": "Top 10",
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Cool Machine",
+          "author": "Colson Whitehead",
+          "genre": "Роман"
+        },
+        {
+          "title": "The Danger to Be Sane: Creativity and the Eccentric Mind",
+          "author": "Rosa Montero",
+          "genre": "Нон-фикшен"
+        },
+        {
+          "title": "The Disappearers",
+          "author": "Marlon James",
+          "genre": "Роман"
+        },
+        {
+          "title": "The Palm House",
+          "author": "Gwendoline Riley",
+          "genre": "Роман"
+        },
+        {
+          "title": "Public Access Afterworld",
+          "author": "Jane Schoenbrun",
+          "genre": "Роман"
+        },
+        {
+          "title": "The Rise and Fall of the Artificial State",
+          "author": "Jill Lepore",
+          "genre": "Нон-фикшен"
+        },
+        {
+          "title": "This Vast Enterprise: A New History of Lewis & Clark",
+          "author": "Craig Fehrman",
+          "genre": "Нон-фикшен"
+        },
+        {
+          "title": "Transcription",
+          "author": "Ben Lerner",
+          "genre": "Роман"
+        }
+      ]
+    },
+    {
+      "id": "npr",
+      "year": 2020,
+      "source": "https://apps.npr.org/best-books/",
+      "complete": false,
+      "scope": "Архив с фильтром года",
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "npr",
+      "year": 2021,
+      "source": "https://apps.npr.org/best-books/",
+      "complete": false,
+      "scope": "Архив с фильтром года",
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "npr",
+      "year": 2022,
+      "source": "https://apps.npr.org/best-books/",
+      "complete": false,
+      "scope": "Архив с фильтром года",
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "npr",
+      "year": 2023,
+      "source": "https://apps.npr.org/best-books/",
+      "complete": false,
+      "scope": "Архив с фильтром года",
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "npr",
+      "year": 2024,
+      "source": "https://apps.npr.org/best-books/",
+      "complete": false,
+      "scope": "Архив с фильтром года",
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "npr",
+      "year": 2025,
+      "source": "https://apps.npr.org/best-books/",
+      "complete": false,
+      "scope": "Архив с фильтром года",
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "npr",
+      "year": 2026,
+      "source": "https://apps.npr.org/best-books/",
+      "complete": false,
+      "scope": "Архив с фильтром года",
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "guardian",
+      "year": 2025,
+      "source": "https://www.theguardian.com/culture/ng-interactive/2025/dec/06/the-best-books-of-2025",
+      "complete": false,
+      "scope": "Выбор критиков",
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Dream Count",
+          "author": "Chimamanda Ngozi Adichie",
+          "genre": "Роман"
+        }
+      ]
+    },
+    {
+      "id": "guardian",
+      "year": 2026,
+      "source": "https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026",
+      "complete": false,
+      "scope": "Выбор критиков",
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Switzy",
+          "author": "Emma Cline",
+          "genre": "Роман"
+        },
+        {
+          "title": "Black Bag",
+          "author": "Luke Kennard",
+          "genre": "Роман"
+        },
+        {
+          "title": "The End of Everything",
+          "author": "M John Harrison",
+          "genre": "Роман"
+        },
+        {
+          "title": "The Disappearers",
+          "author": "Marlon James",
+          "genre": "Роман"
+        }
+      ]
+    },
+    {
+      "id": "guardian",
+      "year": 2020,
+      "source": "https://www.theguardian.com/books/bestbooksoftheyear",
+      "complete": false,
+      "scope": "Общий архив редакции",
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "guardian",
+      "year": 2021,
+      "source": "https://www.theguardian.com/books/bestbooksoftheyear",
+      "complete": false,
+      "scope": "Общий архив редакции",
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "guardian",
+      "year": 2022,
+      "source": "https://www.theguardian.com/books/bestbooksoftheyear",
+      "complete": false,
+      "scope": "Общий архив редакции",
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "guardian",
+      "year": 2023,
+      "source": "https://www.theguardian.com/books/bestbooksoftheyear",
+      "complete": false,
+      "scope": "Общий архив редакции",
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "guardian",
+      "year": 2024,
+      "source": "https://www.theguardian.com/books/bestbooksoftheyear",
+      "complete": false,
+      "scope": "Общий архив редакции",
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "time",
+      "year": 2020,
+      "source": "https://time.com/5913197/best-fiction-books-2020/",
+      "complete": true,
+      "scope": "10 лучших художественных книг",
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "The Vanishing Half",
+          "author": "Brit Bennett",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Shuggie Bain",
+          "author": "Douglas Stuart",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "The Mirror & the Light",
+          "author": "Hilary Mantel",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "A Children's Bible",
+          "author": "Lydia Millet",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Homeland Elegies",
+          "author": "Ayad Akhtar",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "I Hold a Wolf by the Ears",
+          "author": "Laura van den Berg",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "A Burning",
+          "author": "Megha Majumdar",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Deacon King Kong",
+          "author": "James McBride",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Where the Wild Ladies Are",
+          "author": "Aoko Matsuda",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Breasts and Eggs",
+          "author": "Mieko Kawakami",
+          "genre": "Художественная литература"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "year": 2023,
+      "source": "https://time.com/6341840/best-fiction-books-2023/",
+      "complete": true,
+      "scope": "10 лучших художественных книг",
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Biography of X",
+          "author": "Catherine Lacey",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "The Heaven & Earth Grocery Store",
+          "author": "James McBride",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Our Share of Night",
+          "author": "Mariana Enriquez",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "The Bee Sting",
+          "author": "Paul Murray",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "The Vaster Wilds",
+          "author": "Lauren Groff",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Temple Folk",
+          "author": "Aaliyah Bilal",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Tom Lake",
+          "author": "Ann Patchett",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "The Hive and the Honey",
+          "author": "Paul Yoon",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Y/N",
+          "author": "Esther Yi",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Tremor",
+          "author": "Teju Cole",
+          "genre": "Художественная литература"
+        }
+      ]
+    },
+    {
+      "id": "goodreads",
+      "year": 2020,
+      "source": "https://www.goodreads.com/blog/show/1960-announcing-the-winners-of-the-2020-goodreads-choice-awards?order=a&page=1",
+      "complete": true,
+      "scope": "Победитель: Fiction",
+      "type": "readers",
+      "rows": [
+        {
+          "title": "Полночная библиотека",
+          "author": "Мэтт Хейг",
+          "original": "The Midnight Library",
+          "originalAuthor": "Matt Haig",
+          "genre": "Роман"
+        }
+      ]
+    },
+    {
+      "id": "goodreads",
+      "year": 2021,
+      "source": "https://www.goodreads.com/blog/show/2227-announcing-the-winners-of-the-2021-goodreads-choice-awards",
+      "complete": true,
+      "scope": "Победитель: Fiction",
+      "type": "readers",
+      "rows": [
+        {
+          "title": "Прекрасный мир, где же ты",
+          "author": "Салли Руни",
+          "original": "Beautiful World, Where Are You",
+          "originalAuthor": "Sally Rooney",
+          "genre": "Роман"
+        }
+      ]
+    },
+    {
+      "id": "goodreads",
+      "year": 2024,
+      "source": "https://www.goodreads.com/choiceawards/best-books-2024",
+      "complete": true,
+      "scope": "Победитель: Fiction",
+      "type": "readers",
+      "rows": [
+        {
+          "title": "The Wedding People",
+          "author": "Alison Espach",
+          "genre": "Роман"
+        }
+      ]
+    },
+    {
+      "id": "goodreads",
+      "year": 2025,
+      "source": "https://www.goodreads.com/choiceawards/best-books-2025",
+      "complete": true,
+      "scope": "Победитель: Historical Fiction",
+      "type": "readers",
+      "rows": [
+        {
+          "title": "Atmosphere",
+          "author": "Taylor Jenkins Reid",
+          "genre": "Исторический роман"
+        }
+      ]
+    },
+    {
+      "id": "afisha",
+      "year": 2020,
+      "source": "https://daily.afisha.ru/culture/18210-nekrasova-gorbunova-polyarinov-i-drugie-o-luchshih-knigah-2020-goda/",
+      "complete": false,
+      "scope": "Выбор писателей",
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "afisha",
+      "year": 2021,
+      "source": "https://daily.afisha.ru/culture/21955-7-luchshih-knig-2021-goda-vybor-egora-mihaylova/",
+      "complete": false,
+      "scope": "Выбор Егора Михайлова",
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Однажды в Голливуде",
+          "author": "Квентин Тарантино",
+          "original": "Once Upon a Time in Hollywood",
+          "originalAuthor": "Quentin Tarantino",
+          "genre": "Роман"
+        },
+        {
+          "title": "Рана",
+          "author": "Оксана Васякина",
+          "genre": "Роман"
+        },
+        {
+          "title": "Дворец сновидений",
+          "author": "Исмаиль Кадарэ",
+          "genre": "Роман"
+        },
+        {
+          "title": "Девочки и институции",
+          "author": "Дарья Серенко"
+        },
+        {
+          "title": "Клара и Солнце",
+          "author": "Кадзуо Исигуро",
+          "original": "Klara and the Sun",
+          "originalAuthor": "Kazuo Ishiguro",
+          "genre": "Роман"
+        },
+        {
+          "title": "Голландский дом",
+          "author": "Энн Пэтчетт",
+          "original": "The Dutch House",
+          "originalAuthor": "Ann Patchett",
+          "genre": "Роман",
+          "reason": "История брата и сестры и семейного дома."
+        }
+      ]
+    },
+    {
+      "id": "afisha",
+      "year": 2022,
+      "source": "https://daily.afisha.ru/culture/24931-chto-my-chitali-v-2022-godu/",
+      "complete": false,
+      "scope": "Литературные итоги, не рейтинг",
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "afisha",
+      "year": 2023,
+      "source": "https://daily.afisha.ru/culture/26611-glavnye-knigi-2023-goda-chestnye-molodye-golosa-voennaya-istoriya-smerti-diktatorov/",
+      "complete": false,
+      "scope": "Литературные итоги",
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "afisha",
+      "year": 2024,
+      "source": "https://daily.afisha.ru/culture/28381-11-luchshih-knig-2024-goda-vybor-bogdanovoy-polyarinova-vagner-i-drugih-pisateley/",
+      "complete": false,
+      "scope": "Выбор писателей",
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "afisha",
+      "year": 2025,
+      "source": "https://daily.afisha.ru/culture/30774-7-luchshih-knig-2025-goda-vybor-egora-mihaylova/",
+      "complete": true,
+      "scope": "Выбор Егора Михайлова",
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Саспыга",
+          "author": "Карина Шаинян",
+          "genre": "Роман",
+          "ruAvailable": true
+        },
+        {
+          "title": "Евгений Онегин. Блэкаут",
+          "author": "Александр Пушкин, Синий Карандаш",
+          "ruAvailable": true
+        },
+        {
+          "title": "Джеймс",
+          "author": "Персиваль Эверетт",
+          "original": "James",
+          "originalAuthor": "Percival Everett",
+          "genre": "Роман",
+          "ruAvailable": true
+        },
+        {
+          "title": "Отечество",
+          "author": "Буркхард Билгер",
+          "genre": "Нон-фикшен",
+          "ruAvailable": true
+        },
+        {
+          "title": "Улица Холодова",
+          "author": "Евгения Некрасова",
+          "genre": "Роман",
+          "ruAvailable": true
+        },
+        {
+          "title": "Палаццо Мадамы. Воображаемый музей Ирины Антоновой",
+          "author": "Лев Данилкин",
+          "genre": "Биография",
+          "reason": "Жизнь многолетней руководительницы Пушкинского музея.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Славные подвиги",
+          "author": "Фердиа Леннон",
+          "genre": "Исторический роман",
+          "reason": "Два сицилийца организуют спектакль с пленными афинянами.",
+          "ruAvailable": true,
+          "original": "Glorious Exploits",
+          "originalAuthor": "Ferdia Lennon"
+        }
+      ]
+    },
+    {
+      "id": "vkr",
+      "year": 2024,
+      "source": "https://daily.afisha.ru/news/96999-k-sebe-nezhno-olgi-primachenko-vozglavila-vserossiyskiy-knizhnyy-reyting-2024-goda/",
+      "complete": false,
+      "scope": "Первая десятка из топ-50; порядок 6–10 не уточнён",
+      "type": "sales",
+      "rows": [
+        {
+          "title": "К себе нежно",
+          "author": "Ольга Примаченко"
+        },
+        {
+          "title": "Мой театр. Книга 1",
+          "author": "Николай Цискаридзе"
+        },
+        {
+          "title": "Восхитительная ведьма. Книга первая",
+          "author": "Анна Джейн"
+        },
+        {
+          "title": "Дом, в котором…",
+          "author": "Мариам Петросян"
+        },
+        {
+          "title": "Атомные привычки",
+          "author": "Джеймс Клир",
+          "original": "Atomic Habits",
+          "originalAuthor": "James Clear"
+        },
+        {
+          "title": "Твое сердце будет разбито",
+          "author": "Анна Джейн"
+        },
+        {
+          "title": "Мастер и Маргарита",
+          "author": "Михаил Булгаков"
+        },
+        {
+          "title": "Сказать жизни «Да!»: психолог в концлагере",
+          "author": "Виктор Франкл"
+        },
+        {
+          "title": "Благословение небожителей. Том 6",
+          "author": "Мосян Тунсю"
+        },
+        {
+          "title": "Железное пламя",
+          "author": "Ребекка Яррос",
+          "original": "Iron Flame",
+          "originalAuthor": "Rebecca Yarros"
+        }
+      ]
+    },
+    {
+      "id": "litres",
+      "year": 2025,
+      "source": "https://www.litres.ru/journal/luchshie-knigi-2025-goda-vybor-kritikov-pisatelei-i-redaktsii-litres/",
+      "complete": false,
+      "scope": "Выбор критиков, писателей и редакции",
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Чёрный ворон",
+          "author": "Энн Кливз",
+          "genre": "Детектив",
+          "reason": "Расследование убийства на Шетландских островах.",
+          "ruAvailable": true,
+          "original": "Raven Black",
+          "originalAuthor": "Ann Cleeves"
+        },
+        {
+          "title": "Свечи Апокалипсиса",
+          "author": "Татьяна Замировская",
+          "genre": "Мемуары",
+          "reason": "Будни писательницы в магазине свечей.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Славные подвиги",
+          "author": "Фердиа Леннон",
+          "genre": "Исторический роман",
+          "reason": "Театральная постановка с пленными афинянами.",
+          "ruAvailable": true,
+          "original": "Glorious Exploits",
+          "originalAuthor": "Ferdia Lennon"
+        },
+        {
+          "title": "Жизнь Дениса Кораблёва: филфак и вокруг: автобиороман с пояснениями",
+          "author": "Денис Драгунский",
+          "genre": "Мемуары",
+          "reason": "Воспоминания о студенческих годах.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Ключи от Хогвартса",
+          "author": "Галина Юзефович",
+          "genre": "Литературоведение",
+          "reason": "Разбор культурных отсылок в книгах о Гарри Поттере.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Несуществующий причал",
+          "author": "Нина Дашевская",
+          "genre": "Роман",
+          "reason": "Дети растут в изолированном мире, созданном для их защиты.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Обладать",
+          "author": "Антония Сьюзен Байетт",
+          "genre": "Роман",
+          "reason": "Литературное расследование соединяет две эпохи.",
+          "ruAvailable": true,
+          "original": "Possession",
+          "originalAuthor": "A. S. Byatt"
+        },
+        {
+          "title": "Хозяин белых оленей",
+          "author": "Константин Куксин",
+          "genre": "Этнография",
+          "reason": "Дневник наблюдений за жизнью северных народов.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Воспитание чувств",
+          "author": "Елена Колина",
+          "genre": "Роман",
+          "reason": "Петербургские девяностые и уроки культуры.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Доля вероятности",
+          "author": "Ребекка Яррос",
+          "genre": "Роман",
+          "reason": "История отношений Иззи и Нейта.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Сорока на виселице",
+          "author": "Эдуард Веркин",
+          "genre": "Фантастика",
+          "reason": "Загадка научного сообщества в далеком будущем.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Книга о Граде женском",
+          "author": "Кристина Пизанская",
+          "genre": "Философия",
+          "reason": "Средневековая защита достоинства женщин.",
+          "ruAvailable": true
+        }
+      ]
+    },
+    {
+      "id": "yandex",
+      "year": 2025,
+      "source": "https://www.kinopoisk.ru/media/article/4012154/",
+      "complete": true,
+      "scope": "25 книг, выбор редакции",
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Велнесс",
+          "author": "Нейтан Хилл",
+          "genre": "Роман",
+          "reason": "История брака и меняющихся представлений о счастье.",
+          "ruAvailable": true,
+          "original": "Wellness",
+          "originalAuthor": "Nathan Hill"
+        },
+        {
+          "title": "По орбите",
+          "author": "Саманта Харви",
+          "genre": "Роман",
+          "reason": "Один день на космической станции.",
+          "ruAvailable": true,
+          "original": "Orbital",
+          "originalAuthor": "Samantha Harvey"
+        },
+        {
+          "title": "Улица Холодова",
+          "author": "Евгения Некрасова",
+          "genre": "Документальная проза",
+          "reason": "История журналиста и памяти о девяностых.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Океан на двоих",
+          "author": "Виржини Гримальди",
+          "genre": "Роман",
+          "reason": "Две сестры возвращаются в дом своего детства.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Двадцать шестой",
+          "author": "Мария Данилова",
+          "genre": "Роман",
+          "reason": "Судьбы шести семей в позднем СССР.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Люди из Бильбао рождаются где захотят",
+          "author": "Мария Ларреа",
+          "genre": "Роман",
+          "reason": "Поиск семейных корней между Францией и Испанией.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Книга о Граде женском",
+          "author": "Кристина Пизанская",
+          "genre": "Философия",
+          "reason": "Средневековый трактат о достоинстве женщин.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Москва майская",
+          "author": "Эдуард Лимонов",
+          "genre": "Роман",
+          "reason": "Московская литературная богема глазами молодого поэта.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Игра перспектив/ы",
+          "author": "Лоран Бине",
+          "genre": "Исторический детектив",
+          "reason": "Расследование смерти художника в эпоху Возрождения.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Палаццо Мадамы. Воображаемый музей Ирины Антоновой",
+          "author": "Лев Данилкин",
+          "genre": "Биография",
+          "reason": "Жизнь многолетней руководительницы Пушкинского музея.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Смех лисы",
+          "author": "Шамиль Идиатуллин",
+          "genre": "Фантастика",
+          "reason": "Загадочные события на советском Дальнем Востоке.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Как высоко мы поднимемся в темноте",
+          "author": "Секвойя Нагамацу",
+          "genre": "Фантастика",
+          "reason": "Связанные истории о жизни после глобальной эпидемии.",
+          "ruAvailable": true,
+          "original": "How High We Go in the Dark",
+          "originalAuthor": "Sequoia Nagamatsu"
+        },
+        {
+          "title": "Свечи Апокалипсиса",
+          "author": "Татьяна Замировская",
+          "genre": "Мемуары",
+          "reason": "Будни писательницы в нью-йоркском магазине свечей.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Такого света не было до появления N.",
+          "author": "Оксана Васякина",
+          "genre": "Рассказы",
+          "reason": "Истории молодых женщин в России нулевых.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Из жизни Петербурга на рубеже XIX–XX веков: Записки очевидцев",
+          "author": "Дмитрий Засосов, Владимир Пызин",
+          "genre": "История",
+          "reason": "Повседневность дореволюционного Петербурга.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Все мои птицы",
+          "author": "К. А. Терина",
+          "genre": "Рассказы",
+          "reason": "Фантастические истории разных жанров.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Постановка взгляда",
+          "author": "Михаил Угаров",
+          "genre": "Нон-фикшен",
+          "reason": "Лекции о театре и драматургии.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Славные подвиги",
+          "author": "Фердиа Леннон",
+          "genre": "Исторический роман",
+          "reason": "Два сицилийца организуют спектакль с пленными афинянами.",
+          "ruAvailable": true,
+          "original": "Glorious Exploits",
+          "originalAuthor": "Ferdia Lennon"
+        },
+        {
+          "title": "Перекресток воронов",
+          "author": "Анджей Сапковский",
+          "genre": "Фэнтези",
+          "reason": "Ранние приключения ведьмака Геральта.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Иосиф Бродский: годы в СССР. Литературная биография",
+          "author": "Глеб Морев",
+          "genre": "Биография",
+          "reason": "Советский период жизни и творчества поэта.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Дела тайной канцелярии",
+          "author": "Виктор Дашкевич",
+          "genre": "Фэнтези",
+          "reason": "Рассказы из мира графа Аверина.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Джеймс",
+          "author": "Персиваль Эверетт",
+          "genre": "Роман",
+          "reason": "История Гекльберри Финна с точки зрения Джима.",
+          "ruAvailable": true,
+          "original": "James",
+          "originalAuthor": "Percival Everett"
+        },
+        {
+          "title": "Новый договор. Кино и зритель после ИИ",
+          "author": "Мария Кувшинова",
+          "genre": "Нон-фикшен",
+          "reason": "Размышления о кино в эпоху искусственного интеллекта.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Невьянская башня",
+          "author": "Алексей Иванов",
+          "genre": "Исторический роман",
+          "reason": "Мистика и промышленная история Урала XVIII века.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Сценаристка",
+          "author": "Светлана Павлова",
+          "genre": "Роман",
+          "reason": "Молодая женщина пересматривает отношения и собственную жизнь.",
+          "ruAvailable": true
+        }
+      ]
+    },
+    {
+      "id": "vkr",
+      "year": 2020,
+      "source": "https://www.bookunion.ru/vseros-raiting/",
+      "scope": "Общий архив: проверь год и период",
+      "complete": false,
+      "type": "sales",
+      "rows": []
+    },
+    {
+      "id": "vkr",
+      "year": 2021,
+      "source": "https://www.bookunion.ru/vseros-raiting/",
+      "scope": "Общий архив: проверь год и период",
+      "complete": false,
+      "type": "sales",
+      "rows": []
+    },
+    {
+      "id": "vkr",
+      "year": 2022,
+      "source": "https://www.bookunion.ru/vseros-raiting/",
+      "scope": "Общий архив: проверь год и период",
+      "complete": false,
+      "type": "sales",
+      "rows": []
+    },
+    {
+      "id": "vkr",
+      "year": 2023,
+      "source": "https://www.bookunion.ru/vseros-raiting/",
+      "scope": "Общий архив: проверь год и период",
+      "complete": false,
+      "type": "sales",
+      "rows": []
+    },
+    {
+      "id": "vkr",
+      "year": 2025,
+      "source": "https://www.bookunion.ru/vseros-raiting/",
+      "scope": "Общий архив: проверь год и период",
+      "complete": false,
+      "type": "sales",
+      "rows": []
+    },
+    {
+      "id": "vkr",
+      "year": 2026,
+      "source": "https://www.bookunion.ru/vseros-raiting/",
+      "scope": "Общий архив: проверь год и период",
+      "complete": false,
+      "type": "sales",
+      "rows": []
+    },
+    {
+      "id": "nyt",
+      "year": 2020,
+      "source": "https://www.nytimes.com/spotlight/books",
+      "scope": "Архив книжной редакции; список года ещё не подтверждён",
+      "complete": false,
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "nyt",
+      "year": 2021,
+      "source": "https://www.nytimes.com/spotlight/books",
+      "scope": "Архив книжной редакции; список года ещё не подтверждён",
+      "complete": false,
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "nyt",
+      "year": 2022,
+      "source": "https://www.librarything.com/award/95/The-New-York-Times-Best-Books-of-the-Year-2022",
+      "scope": "Библиографический архив LibraryThing (не сайт NYT)",
+      "complete": false,
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "nyt",
+      "year": 2023,
+      "source": "https://www.nytimes.com/spotlight/books",
+      "scope": "Архив книжной редакции; список года ещё не подтверждён",
+      "complete": false,
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "nyt",
+      "year": 2024,
+      "source": "https://www.nytimes.com/spotlight/books",
+      "scope": "Архив книжной редакции; список года ещё не подтверждён",
+      "complete": false,
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "nyt",
+      "year": 2025,
+      "source": "https://www.nytimes.com/spotlight/books",
+      "scope": "Архив книжной редакции; список года ещё не подтверждён",
+      "complete": false,
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "nyt",
+      "year": 2026,
+      "source": "https://www.nytimes.com/spotlight/books",
+      "scope": "Архив книжной редакции; список года ещё не подтверждён",
+      "complete": false,
+      "type": "editorial",
+      "rows": []
+    },
+    {
+      "id": "time",
+      "year": 2021,
+      "source": "https://time.com/6125901/best-fiction-books-2021/",
+      "scope": "10 лучших художественных книг",
+      "complete": true,
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Great Circle",
+          "author": "Maggie Shipstead",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "The Prophets",
+          "author": "Robert Jones Jr.",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "My Monticello",
+          "author": "Jocelyn Nicole Johnson",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Detransition, Baby",
+          "author": "Torrey Peters",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "The Love Songs of W.E.B. Du Bois",
+          "author": "Honorée Fanonne Jeffers",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "The Life of the Mind",
+          "author": "Christine Smallwood",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Cloud Cuckoo Land",
+          "author": "Anthony Doerr",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Afterparties",
+          "author": "Anthony Veasna So",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Open Water",
+          "author": "Caleb Azumah Nelson",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Клара и Солнце",
+          "author": "Кадзуо Исигуро",
+          "genre": "Художественная литература",
+          "original": "Klara and the Sun",
+          "originalAuthor": "Kazuo Ishiguro"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "year": 2024,
+      "source": "https://time.com/7199834/best-fiction-books-2024/",
+      "scope": "10 лучших художественных книг",
+      "complete": true,
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Джеймс",
+          "author": "Персиваль Эверетт",
+          "genre": "Художественная литература",
+          "original": "James",
+          "originalAuthor": "Percival Everett"
+        },
+        {
+          "title": "We Were the Universe",
+          "author": "Kimberly King Parsons",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Beautyland",
+          "author": "Marie-Helene Bertino",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Fire Exit",
+          "author": "Morgan Talty",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "All Fours",
+          "author": "Miranda July",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Martyr!",
+          "author": "Kaveh Akbar",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "The Book of Love",
+          "author": "Kelly Link",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Ghostroots",
+          "author": "'Pemi Aguda",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "The Anthropologists",
+          "author": "Aysegül Savas",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "The Coin",
+          "author": "Yasmin Zaher",
+          "genre": "Художественная литература"
+        }
+      ]
+    },
+    {
+      "id": "tj",
+      "year": 2024,
+      "source": "https://t-j.ru/list/best-books-2024/",
+      "scope": "Книги на русском языке",
+      "complete": false,
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Увидимся в августе",
+          "author": "Габриэль Гарсиа Маркес"
+        },
+        {
+          "title": "Велнесс",
+          "author": "Нейтан Хилл",
+          "original": "Wellness",
+          "originalAuthor": "Nathan Hill"
+        }
+      ]
+    },
+    {
+      "id": "tj",
+      "year": 2025,
+      "source": "https://t-j.ru/list/best-books-2025/",
+      "scope": "Книги на русском языке",
+      "complete": true,
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Смеси и мрази",
+          "author": "Степан Гаврилов",
+          "genre": "Роман",
+          "reason": "Любовь и власть в мире после экономического краха.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Сорока на виселице",
+          "author": "Эдуард Веркин",
+          "genre": "Фантастика",
+          "reason": "Научная загадка на далекой планете.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Камень безумия",
+          "author": "Бенхамин Лабатут",
+          "genre": "Эссе",
+          "reason": "Два эссе о границах разума.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Эйзен",
+          "author": "Гузель Яхина",
+          "genre": "Биографический роман",
+          "reason": "Художественное переосмысление жизни Эйзенштейна.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Заступа: Чернее черного",
+          "author": "Иван Белов",
+          "genre": "Фэнтези",
+          "reason": "Истории о защитнике людей от нечисти.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Невьянская башня",
+          "author": "Алексей Иванов",
+          "genre": "Исторический роман",
+          "reason": "Мистика среди уральских заводов XVIII века.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Две таблетки плацебо",
+          "author": "Михаил Гаёхо",
+          "genre": "Фантастика",
+          "reason": "Поиск лекарства в регламентированном обществе будущего.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Юдоль",
+          "author": "Михаил Елизаров",
+          "genre": "Роман",
+          "reason": "Пенсионер пытается приблизить конец мира.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Саспыга",
+          "author": "Карина Шаинян",
+          "genre": "Хоррор",
+          "reason": "Поиски пропавшей туристки на Алтае.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Канашибари. Пока не погаснет последний фонарь. Том 4",
+          "author": "Ангелина и Вероника Шэн",
+          "genre": "Хоррор",
+          "reason": "Финал цикла об играх на выживание.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Свечи Апокалипсиса",
+          "author": "Татьяна Замировская",
+          "genre": "Мемуары",
+          "reason": "Работа в магазине свечей в Нью-Йорке.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Палаццо Мадамы. Воображаемый музей Ирины Антоновой",
+          "author": "Лев Данилкин",
+          "genre": "Биография",
+          "reason": "Биография директора Пушкинского музея.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Сценаристка",
+          "author": "Светлана Павлова",
+          "genre": "Роман",
+          "reason": "История тревоги и поисков себя.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Ониксовый шторм",
+          "author": "Ребекка Яррос",
+          "genre": "Фэнтези",
+          "reason": "Продолжение цикла о всадниках драконов.",
+          "ruAvailable": true,
+          "original": "Onyx Storm",
+          "originalAuthor": "Rebecca Yarros"
+        },
+        {
+          "title": "Пьянеть",
+          "author": "Кирилл Рябов",
+          "genre": "Роман",
+          "reason": "",
+          "ruAvailable": true
+        },
+        {
+          "title": "Москва майская",
+          "author": "Эдуард Лимонов",
+          "genre": "Роман",
+          "reason": "Молодой поэт в московской богемной среде.",
+          "ruAvailable": true
+        }
+      ]
+    },
+    {
+      "id": "litres",
+      "year": 2024,
+      "source": "https://www.litres.ru/journal/luchshie-knigi-2024-goda-vybor-kritikov-i-redaktsii-litres/",
+      "scope": "Выбор критиков и редакции",
+      "complete": false,
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Кадавры",
+          "author": "Алексей Поляринов"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "year": 2022,
+      "source": "https://www.yearendlists.com/2022/annabel-gutterman-the-10-best-fiction-books-of-2022",
+      "scope": "10 лучших художественных книг",
+      "type": "editorial",
+      "complete": true,
+      "rows": [
+        {
+          "title": "Tomorrow, and Tomorrow, and Tomorrow",
+          "author": "Gabrielle Zevin",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "The Hero of This Book",
+          "author": "Elizabeth McCracken",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "The Book of Goose",
+          "author": "Yiyun Li",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "All This Could Be Different",
+          "author": "Sarah Thankam Mathews",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Vladimir",
+          "author": "Julia May Jonas",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "If I Survive You",
+          "author": "Jonathan Escoffery",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Young Mungo",
+          "author": "Douglas Stuart",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Lesser Known Monsters of the 21st Century",
+          "author": "Kim Fu",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Trust",
+          "author": "Hernan Diaz",
+          "genre": "Художественная литература"
+        },
+        {
+          "title": "Signal Fires",
+          "author": "Dani Shapiro",
+          "genre": "Художественная литература"
+        }
+      ]
+    }
+  ],
+  "prizes": [
+    {
+      "id": "bigbook",
+      "name": "Большая книга",
+      "source": "https://bigbook.ru/itogi",
+      "info": "Первые премии 2020–2024 и два основных лауреата 2025",
+      "rows": [
+        {
+          "year": 2020,
+          "title": "Чертёж Ньютона",
+          "author": "Александр Иличевский",
+          "result": "Первая премия"
+        },
+        {
+          "year": 2021,
+          "title": "Филэллин",
+          "author": "Леонид Юзефович",
+          "result": "Первая премия"
+        },
+        {
+          "year": 2022,
+          "title": "Подлинная история Анны Карениной",
+          "author": "Павел Басинский",
+          "result": "Первая премия"
+        },
+        {
+          "year": 2023,
+          "title": "Чагин",
+          "author": "Евгений Водолазкин",
+          "result": "Первая премия"
+        },
+        {
+          "year": 2024,
+          "title": "Одсун",
+          "author": "Алексей Варламов",
+          "result": "Первая премия"
+        },
+        {
+          "year": 2025,
+          "title": "Сорока на виселице",
+          "author": "Эдуард Веркин",
+          "result": "Лауреат · Художественная проза"
+        },
+        {
+          "year": 2025,
+          "title": "Халатная жизнь",
+          "author": "Зоя Богуславская",
+          "result": "Лауреат · Нон-фикшн"
+        }
+      ]
+    },
+    {
+      "id": "yasnaya",
+      "name": "Ясная Поляна",
+      "source": "https://yppremia.ru/history",
+      "info": "Отдельные лауреаты; полный архив на сайте премии",
+      "rows": [
+        {
+          "year": 2020,
+          "title": "Собиратель рая",
+          "author": "Евгений Чижов",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2020,
+          "title": "Джеймс Миранда Барри",
+          "author": "Патрисия Данкер",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2021,
+          "title": "Готские письма",
+          "author": "Герман Садулаев",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2021,
+          "title": "Нечего бояться",
+          "author": "Джулиан Барнс",
+          "result": "Лауреат"
+        }
+      ]
+    },
+    {
+      "id": "nos",
+      "name": "НОС",
+      "source": "https://www.prokhorovfund.ru/projects/project_archive/detail/literaturnaya-premiya-nos-2021/",
+      "info": "Архив премии; отдельные номинации",
+      "rows": [
+        {
+          "year": 2021,
+          "title": "Кожа",
+          "author": "Евгения Некрасова",
+          "result": "Странник НОС"
+        }
+      ]
+    },
+    {
+      "id": "russian-booker",
+      "name": "Русский Букер",
+      "source": "https://ast.ru/awards/russkiy-buker/",
+      "info": "Архив 1992–2017, избранные лауреаты",
+      "rows": [
+        {
+          "year": 1992,
+          "title": "Линия судьбы, или Сундучок Милашевича",
+          "author": "Марк Харитонов",
+          "result": "Лауреат"
+        },
+        {
+          "year": 1993,
+          "title": "Стол, покрытый сукном и с графином посередине",
+          "author": "Владимир Маканин",
+          "result": "Лауреат"
+        },
+        {
+          "year": 1994,
+          "title": "Упраздненный театр",
+          "author": "Булат Окуджава",
+          "result": "Лауреат"
+        },
+        {
+          "year": 1995,
+          "title": "Генерал и его армия",
+          "author": "Георгий Владимов",
+          "result": "Лауреат"
+        },
+        {
+          "year": 1996,
+          "title": "Альбом для марок",
+          "author": "Андрей Сергеев",
+          "result": "Лауреат"
+        },
+        {
+          "year": 1997,
+          "title": "Клетка",
+          "author": "Анатолий Азольский",
+          "result": "Лауреат"
+        },
+        {
+          "year": 1998,
+          "title": "Чужие письма",
+          "author": "Александр Морозов",
+          "result": "Лауреат"
+        },
+        {
+          "year": 1999,
+          "title": "Свобода",
+          "author": "Михаил Бутов",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2000,
+          "title": "Взятие Измаила",
+          "author": "Михаил Шишкин",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2001,
+          "title": "Казус Кукоцкого",
+          "author": "Людмила Улицкая",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2002,
+          "title": "Карагандинские девятины",
+          "author": "Олег Павлов",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2003,
+          "title": "Белое на черном",
+          "author": "Рубен Давид Гонсалес Гальего",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2004,
+          "title": "Вольтерьянцы и вольтерьянки",
+          "author": "Василий Аксёнов",
+          "result": "Лауреат"
+        }
+      ]
+    },
+    {
+      "id": "national",
+      "name": "Национальный бестселлер",
+      "source": "https://cbs-angarsk.ru/chitatelyam/literaturnye-premii/nacionalnyj-bestseller/",
+      "info": "Лауреаты 2001–2021; в 2022 премия не присуждалась",
+      "rows": [
+        {
+          "year": 2001,
+          "title": "Князь ветра",
+          "author": "Леонид Юзефович",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2002,
+          "title": "Господин Гексоген",
+          "author": "Александр Проханов",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2003,
+          "title": "[Голово]ломка",
+          "author": "Александр Гаррос, Алексей Евдокимов",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2004,
+          "title": "ДПП (NN)",
+          "author": "Виктор Пелевин",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2005,
+          "title": "Венерин волос",
+          "author": "Михаил Шишкин",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2006,
+          "title": "Борис Пастернак",
+          "author": "Дмитрий Быков",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2007,
+          "title": "Путь Мури",
+          "author": "Илья Бояшов",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2008,
+          "title": "Грех",
+          "author": "Захар Прилепин",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2009,
+          "title": "Степные боги",
+          "author": "Андрей Геласимов",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2010,
+          "title": "Крещённые крестами",
+          "author": "Эдуард Кочергин",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2011,
+          "title": "Остромов, или Ученик чародея",
+          "author": "Дмитрий Быков",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2012,
+          "title": "Немцы",
+          "author": "Александр Терехов",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2013,
+          "title": "Волки и медведи",
+          "author": "Фигль-Мигль",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2014,
+          "title": "Завод «Свобода»",
+          "author": "Ксения Букша",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2015,
+          "title": "Фигурные скобки",
+          "author": "Сергей Носов",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2016,
+          "title": "Зимняя дорога",
+          "author": "Леонид Юзефович",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2017,
+          "title": "F20",
+          "author": "Анна Козлова",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2018,
+          "title": "Петровы в гриппе и вокруг него",
+          "author": "Алексей Сальников",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2019,
+          "title": "Финист — ясный сокол",
+          "author": "Андрей Рубанов",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2020,
+          "title": "Земля",
+          "author": "Михаил Елизаров",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2021,
+          "title": "Покров-17",
+          "author": "Александр Пелевин",
+          "result": "Лауреат"
+        }
+      ]
+    },
+    {
+      "id": "prosvetitel",
+      "name": "Просветитель",
+      "source": "https://www.premiaprosvetitel.com/winners/",
+      "info": "Основные лауреаты 2020–2025; научно-популярная литература",
+      "rows": [
+        {
+          "year": 2020,
+          "title": "Хлопок одной ладонью. Как неживая природа породила человеческий разум",
+          "author": "Николай Кукушкин",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2020,
+          "title": "Оттепель: События. Март 1953 – август 1968 года",
+          "author": "Сергей Чупринин",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2021,
+          "title": "Евангелие от LUCA. В поисках родословной животного мира",
+          "author": "Максим Винарский",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2021,
+          "title": "Неудобное прошлое: память о государственных преступлениях в России и других странах",
+          "author": "Николай Эппле",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2022,
+          "title": "Облачно, возможны косатки",
+          "author": "Ольга Филатова",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2022,
+          "title": "Воображаемый враг: Иноверцы в средневековой иконографии",
+          "author": "Михаил Майзульс",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2023,
+          "title": "Что случилось с климатом",
+          "author": "Рамиз Алиев",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2023,
+          "title": "Корпорация самозванцев. Теневая экономика и коррупция в сталинском СССР",
+          "author": "Олег Хлевнюк",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2024,
+          "title": "Кривое зеркало жизни. Главные мифы о раке, и что современная наука думает о них",
+          "author": "Мария Кондратова",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2024,
+          "title": "Американцы и все остальные: истоки и смысл внешней политики США",
+          "author": "Иван Курилла",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2025,
+          "title": "Про кабанов, бобров и выхухолей",
+          "author": "Надежда Панкова",
+          "result": "Лауреат"
+        },
+        {
+          "year": 2025,
+          "title": "«За нацию и порядок!» Центральная Европа и Балканы между мировыми войнами",
+          "author": "Ярослав Шимов, Андрей Шарый",
+          "result": "Лауреат"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-10T08:00:00Z"
+}
