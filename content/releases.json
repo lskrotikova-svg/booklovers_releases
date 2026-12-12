@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-11T19:00:00Z",
+  "updatedAt": "2026-12-12T06:02:50Z",
   "items": [
     {
       "kind": "releases",
@@ -136,6 +136,81 @@
       "source": "https://ast.ru/news/novinki-nedeli-kniga-istoriya-ego-sluzhanki-taynyy-gorod-i-skazka-entoni-berdzhessa/",
       "dateKind": "featured",
       "origin": "russian"
+    },
+    {
+      "kind": "releases",
+      "title": "Берегина",
+      "author": "Евгения Некрасова",
+      "country": "Россия",
+      "genre": "Фэнтези-хоррор",
+      "theme": "Семья и травма",
+      "reason": "Подросток, запертая в теле тряпичной куклы-оберега, учится управлять новым телом, чтобы защитить близких.",
+      "released": "2026-12-02",
+      "publisher": "Эксмо",
+      "edition": "Русское издание",
+      "source": "https://eksmo.ru/articles/chto-pochitat-s-knizhnym-klubom-12-26-ID16394479/",
+      "origin": "russian",
+      "dateKind": "featured"
+    },
+    {
+      "kind": "releases",
+      "title": "Отрезать тень",
+      "author": "Катя Качур",
+      "country": "Россия",
+      "genre": "Психологический роман",
+      "theme": "Семья и прошлое",
+      "reason": "Истории крановщицы Астры и стюардессы Жанны переплетаются вокруг одного мужчины и семейных тайн девяностых.",
+      "released": "2026-12-02",
+      "publisher": "Эксмо",
+      "edition": "Русское издание",
+      "source": "https://eksmo.ru/articles/chto-pochitat-s-knizhnym-klubom-12-26-ID16394479/",
+      "origin": "russian",
+      "dateKind": "featured"
+    },
+    {
+      "kind": "releases",
+      "title": "Дочь оптимиста",
+      "author": "Юдора Уэлти",
+      "country": "США",
+      "genre": "Психологический роман",
+      "theme": "Память и утрата",
+      "reason": "Вернувшись после смерти отца в родной город, Лорел сталкивается с мачехой и заново осмысляет семейное прошлое.",
+      "released": "2026-12-02",
+      "publisher": "Эксмо",
+      "edition": "Русское издание",
+      "source": "https://eksmo.ru/articles/chto-pochitat-s-knizhnym-klubom-12-26-ID16394479/",
+      "origin": "foreign",
+      "dateKind": "featured"
+    },
+    {
+      "kind": "releases",
+      "title": "И все мы будем счастливы",
+      "author": "Мария Метлицкая",
+      "country": "Россия",
+      "genre": "Психологическая проза",
+      "theme": "Утрата и новый путь",
+      "reason": "Две повести о людях, которые после потерь и разочарований ищут возможность заново собрать свою жизнь.",
+      "released": "2026-12-02",
+      "publisher": "Эксмо",
+      "edition": "Русское издание",
+      "source": "https://eksmo.ru/articles/chto-pochitat-s-knizhnym-klubom-12-26-ID16394479/",
+      "origin": "russian",
+      "dateKind": "featured"
+    },
+    {
+      "kind": "releases",
+      "title": "Дикая русская. Королева Анна",
+      "author": "Елена Арнольди",
+      "country": "Россия",
+      "genre": "Исторический роман",
+      "theme": "Власть и выбор",
+      "reason": "Анна Ярославна оказывается при французском дворе и добивается влияния, сохраняя самостоятельность среди династических интриг.",
+      "released": "2026-12-02",
+      "publisher": "Эксмо",
+      "edition": "Русское издание",
+      "source": "https://eksmo.ru/articles/chto-pochitat-s-knizhnym-klubom-12-26-ID16394479/",
+      "origin": "russian",
+      "dateKind": "featured"
     }
   ]
 }
