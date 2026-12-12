@@ -1,0 +1,633 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-12T00:00:00Z",
+  "items": [
+    {
+      "title": "Жерминаль",
+      "author": "Эмиль Золя",
+      "films": [
+        {
+          "title": "Жерминаль",
+          "year": 1993,
+          "type": "Фильм",
+          "imdb": "tt0107002",
+          "rating": 7.1
+        },
+        {
+          "title": "Жерминаль",
+          "year": 2021,
+          "type": "Сериал",
+          "imdb": "tt10133336",
+          "rating": 6.9
+        }
+      ]
+    },
+    {
+      "title": "Тереза Ракен",
+      "author": "Эмиль Золя",
+      "films": [
+        {
+          "title": "Тереза Ракен",
+          "year": 1953,
+          "type": "Фильм",
+          "imdb": "tt0046429",
+          "rating": 7.4
+        },
+        {
+          "title": "Тереза Ракен",
+          "year": 2013,
+          "type": "Фильм",
+          "imdb": "tt0409379",
+          "rating": 6.1
+        }
+      ]
+    },
+    {
+      "title": "Скорбь Сатаны",
+      "author": "Мария Корелли",
+      "films": [
+        {
+          "title": "Скорбь Сатаны",
+          "year": 1926,
+          "type": "Фильм",
+          "imdb": "tt0017419",
+          "rating": 6.2
+        }
+      ],
+      "aliases": [
+        "Скорбь сатаны",
+        "The Sorrows of Satan"
+      ]
+    },
+    {
+      "title": "Жареные зелёные помидоры в кафе «Полустанок»",
+      "author": "Фэнни Флэгг",
+      "films": [
+        {
+          "title": "Жареные зелёные помидоры",
+          "year": 1991,
+          "type": "Фильм",
+          "imdb": "tt0101921",
+          "rating": 7.7
+        }
+      ],
+      "aliases": [
+        "Зелёные жареные помидоры в кафе Полустанок",
+        "Зеленые жареные помидоры",
+        "Fried Green Tomatoes at the Whistle Stop Cafe"
+      ]
+    },
+    {
+      "title": "Нарцисс и Златоуст",
+      "author": "Герман Гессе",
+      "films": [
+        {
+          "title": "Нарцисс и Златоуст",
+          "year": 2020,
+          "type": "Фильм",
+          "imdb": "tt9014656",
+          "rating": 6.4
+        }
+      ]
+    },
+    {
+      "title": "Бесы",
+      "author": "Фёдор Достоевский",
+      "films": [
+        {
+          "title": "Бесы",
+          "year": 1992,
+          "type": "Фильм",
+          "imdb": "tt0103799",
+          "rating": 7
+        },
+        {
+          "title": "Бесы",
+          "year": 2014,
+          "type": "Сериал",
+          "imdb": "tt3764244",
+          "rating": 6.8
+        },
+        {
+          "title": "Бесы",
+          "year": 1988,
+          "type": "Фильм",
+          "imdb": "tt0093765",
+          "rating": 6.2
+        }
+      ],
+      "aliases": [
+        "Demons",
+        "The Possessed"
+      ]
+    },
+    {
+      "title": "Шопенгауэр как лекарство",
+      "author": "Ирвин Ялом",
+      "films": [
+        {
+          "title": "Group: The Schopenhauer Effect",
+          "year": 2026,
+          "type": "Фильм по мотивам",
+          "imdb": "tt38693059",
+          "rating": 9,
+          "detail": "Свободная интерпретация романа · 18 оценок на момент проверки"
+        }
+      ]
+    },
+    {
+      "title": "Эпос о Гильгамеше",
+      "author": "Древняя Месопотамия · авторство коллективное",
+      "films": [
+        {
+          "title": "Маленькая метла, о которой нельзя говорить вслух",
+          "year": 1985,
+          "type": "Анимационный фильм по мотивам",
+          "imdb": "tt0082335",
+          "rating": 7
+        }
+      ]
+    },
+    {
+      "title": "Одиссея",
+      "author": "Гомер",
+      "films": [
+        {
+          "title": "Одиссея",
+          "year": 2026,
+          "type": "Фильм",
+          "imdb": "tt33764258",
+          "rating": 8.4
+        },
+        {
+          "title": "Одиссея",
+          "year": 1997,
+          "type": "Мини-сериал",
+          "imdb": "tt0118414",
+          "rating": 7.1
+        }
+      ]
+    },
+    {
+      "title": "Илиада",
+      "author": "Гомер",
+      "films": [
+        {
+          "title": "Троя",
+          "year": 2004,
+          "type": "Фильм по мотивам",
+          "imdb": "tt0332452",
+          "rating": 7.3
+        }
+      ]
+    },
+    {
+      "title": "Отверженные",
+      "author": "Виктор Гюго",
+      "films": [
+        {
+          "title": "Отверженные",
+          "year": 2018,
+          "type": "Мини-сериал",
+          "imdb": "tt5900600",
+          "rating": 7.8
+        },
+        {
+          "title": "Отверженные",
+          "year": 2012,
+          "type": "Фильм-мюзикл",
+          "imdb": "tt1707386",
+          "rating": 7.5
+        },
+        {
+          "title": "Отверженные",
+          "year": 1998,
+          "type": "Фильм",
+          "imdb": "tt0119683",
+          "rating": 7.4
+        }
+      ]
+    },
+    {
+      "title": "По направлению к Свану",
+      "author": "Марсель Пруст",
+      "films": [
+        {
+          "title": "Любовь Свана",
+          "year": 1984,
+          "type": "Фильм по части романа",
+          "imdb": "tt0088315",
+          "rating": 6.5
+        }
+      ],
+      "aliases": [
+        "В сторону Свана",
+        "Du côté de chez Swann"
+      ]
+    },
+    {
+      "title": "Под сенью девушек в цвету",
+      "author": "Марсель Пруст",
+      "films": [
+        {
+          "title": "В поисках утраченного времени",
+          "year": 2011,
+          "type": "Мини-сериал по циклу",
+          "imdb": "tt1667060",
+          "rating": 6.8
+        }
+      ]
+    },
+    {
+      "title": "У Германтов",
+      "author": "Марсель Пруст",
+      "films": [
+        {
+          "title": "В поисках утраченного времени",
+          "year": 2011,
+          "type": "Мини-сериал по циклу",
+          "imdb": "tt1667060",
+          "rating": 6.8
+        }
+      ]
+    },
+    {
+      "title": "Дублинцы",
+      "author": "Джеймс Джойс",
+      "films": [
+        {
+          "title": "Мёртвые",
+          "year": 1987,
+          "imdb": "tt0092843",
+          "rating": 7.2,
+          "type": "Фильм по рассказу из сборника"
+        }
+      ]
+    },
+    {
+      "title": "К востоку от Эдема",
+      "author": "Джон Стейнбек",
+      "films": [
+        {
+          "title": "К востоку от рая",
+          "year": 1955,
+          "imdb": "tt0048028",
+          "rating": 7.8,
+          "type": "Фильм"
+        }
+      ],
+      "aliases": [
+        "К востоку от рая",
+        "East of Eden"
+      ]
+    },
+    {
+      "title": "Остаток дня",
+      "author": "Кадзуо Исигуро",
+      "films": [
+        {
+          "title": "На исходе дня",
+          "year": 1993,
+          "imdb": "tt0107943",
+          "rating": 7.8,
+          "type": "Фильм"
+        }
+      ],
+      "aliases": [
+        "На исходе дня",
+        "The Remains of the Day"
+      ]
+    },
+    {
+      "title": "Таинственный сад",
+      "author": "Фрэнсис Бёрнетт",
+      "aliases": [
+        "The Secret Garden"
+      ],
+      "authorAliases": [
+        "Фрэнсис Бернетт",
+        "Фрэнсис Ходжсон Бернетт",
+        "Frances Hodgson Burnett"
+      ],
+      "films": [
+        {
+          "title": "Таинственный сад",
+          "year": 1949,
+          "imdb": "tt0041855",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt0041855/"
+        },
+        {
+          "title": "Таинственный сад",
+          "year": 1987,
+          "imdb": "tt0093935",
+          "type": "Телефильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt0093935/"
+        },
+        {
+          "title": "Таинственный сад",
+          "year": 1993,
+          "imdb": "tt0108071",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt0108071/"
+        },
+        {
+          "title": "Таинственный сад",
+          "year": 2020,
+          "imdb": "tt2702920",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt2702920/"
+        }
+      ]
+    },
+    {
+      "title": "О мышах и людях",
+      "author": "Джон Стейнбек",
+      "aliases": [
+        "Of Mice and Men"
+      ],
+      "authorAliases": [
+        "John Steinbeck"
+      ],
+      "films": [
+        {
+          "title": "О мышах и людях",
+          "year": 1939,
+          "imdb": "tt0031742",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt0031742/"
+        },
+        {
+          "title": "О мышах и людях",
+          "year": 1992,
+          "imdb": "tt0105046",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt0105046/"
+        }
+      ]
+    },
+    {
+      "title": "Улисс",
+      "author": "Джеймс Джойс",
+      "aliases": [
+        "Ulysses"
+      ],
+      "authorAliases": [
+        "James Joyce"
+      ],
+      "films": [
+        {
+          "title": "Улисс",
+          "year": 1967,
+          "imdb": "tt0062414",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt0062414/"
+        },
+        {
+          "title": "Блум",
+          "year": 2003,
+          "imdb": "tt0283096",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt0283096/"
+        }
+      ]
+    },
+    {
+      "title": "Дракула",
+      "author": "Брэм Стокер",
+      "aliases": [
+        "Dracula"
+      ],
+      "authorAliases": [
+        "Брам Стокер",
+        "Bram Stoker"
+      ],
+      "films": [
+        {
+          "title": "Дракула",
+          "year": 1931,
+          "imdb": "tt0021814",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt0021814/"
+        },
+        {
+          "title": "Дракула (испанская версия)",
+          "year": 1931,
+          "imdb": "tt0021815",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt0021815/"
+        },
+        {
+          "title": "Дракула",
+          "year": 1958,
+          "imdb": "tt0051554",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt0051554/"
+        },
+        {
+          "title": "Дракула Брэма Стокера",
+          "year": 1992,
+          "imdb": "tt0103874",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt0103874/"
+        }
+      ]
+    },
+    {
+      "title": "Странная история доктора Джекила и мистера Хайда",
+      "author": "Роберт Льюис Стивенсон",
+      "aliases": [
+        "Доктор Джекил и мистер Хайд",
+        "Странная история доктора Джекилла и мистера Хайда",
+        "The Strange Case of Dr Jekyll and Mr Hyde",
+        "Джекил и Хайд"
+      ],
+      "authorAliases": [
+        "Роберт Луис Стивенсон",
+        "Robert Louis Stevenson"
+      ],
+      "films": [
+        {
+          "title": "Доктор Джекил и мистер Хайд",
+          "year": 1931,
+          "imdb": "tt0022835",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt0022835/"
+        },
+        {
+          "title": "Доктор Джекил и мистер Хайд",
+          "year": 1941,
+          "imdb": "tt0033553",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt0033553/"
+        }
+      ]
+    },
+    {
+      "title": "Там, где раки поют",
+      "author": "Делия Оуэнс",
+      "aliases": [
+        "Where the Crawdads Sing"
+      ],
+      "authorAliases": [
+        "Делия Оуэнс",
+        "Delia Owens"
+      ],
+      "films": [
+        {
+          "title": "Там, где раки поют",
+          "year": 2022,
+          "imdb": "tt9411972",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt9411972/"
+        }
+      ]
+    },
+    {
+      "title": "Мартин Иден",
+      "author": "Джек Лондон",
+      "aliases": [
+        "Martin Eden"
+      ],
+      "authorAliases": [
+        "Jack London"
+      ],
+      "films": [
+        {
+          "title": "Мартин Иден",
+          "year": 2019,
+          "imdb": "tt4516162",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt4516162/"
+        }
+      ]
+    },
+    {
+      "title": "Гордость и предубеждение",
+      "author": "Джейн Остин",
+      "aliases": [
+        "Pride and Prejudice"
+      ],
+      "authorAliases": [
+        "Jane Austen",
+        "Джейн Остен"
+      ],
+      "films": [
+        {
+          "title": "Гордость и предубеждение",
+          "year": 2005,
+          "imdb": "tt0414387",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt0414387/"
+        }
+      ]
+    },
+    {
+      "title": "Джейн Эйр",
+      "author": "Шарлотта Бронте",
+      "aliases": [
+        "Jane Eyre"
+      ],
+      "authorAliases": [
+        "Charlotte Brontë"
+      ],
+      "films": [
+        {
+          "title": "Джейн Эйр",
+          "year": 2011,
+          "imdb": "tt1229822",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt1229822/"
+        }
+      ]
+    },
+    {
+      "title": "Анна Каренина",
+      "author": "Лев Толстой",
+      "aliases": [
+        "Anna Karenina"
+      ],
+      "authorAliases": [
+        "Leo Tolstoy",
+        "Лев Николаевич Толстой"
+      ],
+      "films": [
+        {
+          "title": "Анна Каренина",
+          "year": 1948,
+          "imdb": "tt0040098",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt0040098/"
+        },
+        {
+          "title": "Анна Каренина",
+          "year": 2012,
+          "imdb": "tt1781769",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt1781769/"
+        }
+      ]
+    },
+    {
+      "title": "Мастер и Маргарита",
+      "author": "Михаил Булгаков",
+      "aliases": [
+        "The Master and Margarita"
+      ],
+      "authorAliases": [
+        "Михаил Афанасьевич Булгаков",
+        "Mikhail Bulgakov"
+      ],
+      "films": [
+        {
+          "title": "Мастер и Маргарита",
+          "year": 2024,
+          "imdb": "tt14536120",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt14536120/"
+        }
+      ]
+    },
+    {
+      "title": "Грозовой перевал",
+      "author": "Эмили Бронте",
+      "aliases": [
+        "Wuthering Heights"
+      ],
+      "authorAliases": [
+        "Emily Brontë"
+      ],
+      "films": [
+        {
+          "title": "Грозовой перевал",
+          "year": 2011,
+          "imdb": "tt1181614",
+          "type": "Фильм",
+          "rating": null,
+          "source": "https://www.imdb.com/title/tt1181614/"
+        }
+      ]
+    }
+  ]
+}
