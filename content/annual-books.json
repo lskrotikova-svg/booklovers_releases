@@ -54,7 +54,7 @@
       "id": "pw",
       "year": 2022,
       "source": "https://best-books.publishersweekly.com/pw/best-books/2022/top-10",
-      "complete": false,
+      "complete": true,
       "scope": "Top 10",
       "type": "editorial",
       "rows": [
@@ -69,6 +69,54 @@
           "original": "All the Lovers in the Night",
           "originalAuthor": "Mieko Kawakami",
           "genre": "Роман"
+        },
+        {
+          "title": "The Birdcatcher",
+          "author": "Gayl Jones",
+          "genre": "Роман",
+          "reason": "Сложный брак художницы и расовые противоречия."
+        },
+        {
+          "title": "Ducks: Two Years in the Oil Sands",
+          "author": "Kate Beaton",
+          "genre": "Графические мемуары",
+          "reason": "Работа на нефтяных промыслах Канады."
+        },
+        {
+          "title": "The Furrows",
+          "author": "Namwali Serpell",
+          "genre": "Роман",
+          "reason": "Память о погибшем брате меняет восприятие героини."
+        },
+        {
+          "title": "G-Man: J. Edgar Hoover and the Making of the American Century",
+          "author": "Beverly Gage",
+          "genre": "Биография",
+          "reason": "Жизнь директора ФБР в контексте истории США."
+        },
+        {
+          "title": "The Grimkes: The Legacy of Slavery in an American Family",
+          "author": "Kerri K. Greenidge",
+          "genre": "История",
+          "reason": "Семейная история американских аболиционистов."
+        },
+        {
+          "title": "An Immense World: How Animal Senses Reveal the Hidden Realms Around Us",
+          "author": "Ed Yong",
+          "genre": "Научпоп",
+          "reason": "Как животные воспринимают окружающий мир."
+        },
+        {
+          "title": "The Invisible Kingdom: Reimagining Chronic Illness",
+          "author": "Meghan O’Rourke",
+          "genre": "Мемуары",
+          "reason": "Опыт хронической болезни и поиска медицинской помощи."
+        },
+        {
+          "title": "The Rabbit Hutch",
+          "author": "Tess Gunty",
+          "genre": "Роман",
+          "reason": "Судьбы жильцов дома в промышленном городе."
         }
       ]
     },
@@ -76,7 +124,7 @@
       "id": "pw",
       "year": 2023,
       "source": "https://best-books.publishersweekly.com/pw/best-books/2023/top-10",
-      "complete": false,
+      "complete": true,
       "scope": "Top 10",
       "type": "editorial",
       "rows": [
@@ -89,6 +137,54 @@
           "title": "The Country of the Blind: A Memoir at the End of Sight",
           "author": "Andrew Leland",
           "genre": "Мемуары"
+        },
+        {
+          "title": "Flee North: A Forgotten Hero and the Fight for Freedom in Slavery’s Borderland",
+          "author": "Scott Shane",
+          "genre": "История",
+          "reason": "Деятельность аболициониста Томаса Смоллвуда."
+        },
+        {
+          "title": "The Maniac",
+          "author": "Benjamin Labatut",
+          "genre": "Роман",
+          "reason": "Научное мышление и пределы человеческого интеллекта."
+        },
+        {
+          "title": "My Work",
+          "author": "Olga Ravn",
+          "genre": "Роман",
+          "reason": "Материнство и творчество в экспериментальной прозе."
+        },
+        {
+          "title": "Ordinary Notes",
+          "author": "Christina Sharpe",
+          "genre": "Эссе",
+          "reason": "Размышления о расизме, памяти и семье."
+        },
+        {
+          "title": "The Rediscovery of America: Native Peoples and the Unmaking of U.S. History",
+          "author": "Ned Blackhawk",
+          "genre": "История",
+          "reason": "Роль коренных народов в истории США."
+        },
+        {
+          "title": "Same Bed Different Dreams",
+          "author": "Ed Park",
+          "genre": "Роман",
+          "reason": "Альтернативная история Кореи и жизнь диаспоры."
+        },
+        {
+          "title": "The Talk",
+          "author": "Darrin Bell",
+          "genre": "Графические мемуары",
+          "reason": "Семейные разговоры о расизме между поколениями."
+        },
+        {
+          "title": "The Wren, the Wren",
+          "author": "Anne Enright",
+          "genre": "Роман",
+          "reason": "Наследие поэта в жизни дочери и внучки."
         }
       ]
     },
@@ -96,7 +192,7 @@
       "id": "pw",
       "year": 2024,
       "source": "https://best-books.publishersweekly.com/pw/best-books/2024/top-10",
-      "complete": false,
+      "complete": true,
       "scope": "Top 10",
       "type": "editorial",
       "rows": [
@@ -104,6 +200,60 @@
           "title": "When the Clock Broke: Con Men, Conspiracists, and How America Cracked Up in the Early 1990s",
           "author": "John Ganz",
           "genre": "Нон-фикшен"
+        },
+        {
+          "title": "All Fours",
+          "author": "Miranda July",
+          "genre": "Роман",
+          "reason": "Переосмысление желания и возраста."
+        },
+        {
+          "title": "The Book of Love",
+          "author": "Kelly Link",
+          "genre": "Фэнтези",
+          "reason": "Трое погибших подростков получают шанс вернуться."
+        },
+        {
+          "title": "By the Fire We Carry: The Generations-Long Fight for Justice on Native Land",
+          "author": "Rebecca Nagle",
+          "genre": "История",
+          "reason": "Борьба коренных народов за земельные права."
+        },
+        {
+          "title": "The Heart That Fed: A Father, a Son, and the Long Shadow of War",
+          "author": "Carl Sciacchitano",
+          "genre": "Графические мемуары",
+          "reason": "Последствия войны во Вьетнаме для семьи."
+        },
+        {
+          "title": "Herscht 07769",
+          "author": "László Krasznahorkai",
+          "genre": "Роман",
+          "reason": "Жизнь героя среди радикалов в Германии."
+        },
+        {
+          "title": "James",
+          "author": "Percival Everett",
+          "genre": "Роман",
+          "reason": "История Гекльберри Финна глазами Джима."
+        },
+        {
+          "title": "My Friends",
+          "author": "Hisham Matar",
+          "genre": "Роман",
+          "reason": "Дружба ливийских эмигрантов и революция."
+        },
+        {
+          "title": "Survival Is a Promise: The Eternal Life of Audre Lorde",
+          "author": "Alexis Pauline Gumbs",
+          "genre": "Биография",
+          "reason": "Жизнь и интеллектуальное наследие Одри Лорд."
+        },
+        {
+          "title": "Traveling: On the Path of Joni Mitchell",
+          "author": "Ann Powers",
+          "genre": "Биография",
+          "reason": "Творческий путь певицы Джони Митчелл."
         }
       ]
     },
@@ -2064,5 +2214,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T07:22:39Z"
+  "updatedAt": "2026-12-13T07:53:53.281Z"
 }
