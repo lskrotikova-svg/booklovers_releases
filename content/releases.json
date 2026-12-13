@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-12T06:02:50Z",
+  "updatedAt": "2026-12-13T06:04:48Z",
   "items": [
     {
       "kind": "releases",
@@ -211,6 +211,51 @@
       "source": "https://eksmo.ru/articles/chto-pochitat-s-knizhnym-klubom-12-26-ID16394479/",
       "origin": "russian",
       "dateKind": "featured"
+    },
+    {
+      "kind": "releases",
+      "title": "Тайный город. Эшафот большой мечты",
+      "author": "Вадим Панов",
+      "country": "Россия",
+      "genre": "Городское фэнтези",
+      "theme": "Расследование и тайный мир",
+      "reason": "Убийства магов приводят наёмников Артёма и Кортеса к следу забытой расы, чьё возвращение способно изменить Тайный Город.",
+      "released": "2026-12-08",
+      "publisher": "АСТ",
+      "edition": "Русское издание",
+      "source": "https://ast.ru/news/novinki-nedeli-kniga-istoriya-ego-sluzhanki-taynyy-gorod-i-skazka-entoni-berdzhessa/",
+      "origin": "russian",
+      "dateKind": "featured"
+    },
+    {
+      "kind": "releases",
+      "title": "Долина Шеврёз. Балерина",
+      "author": "Патрик Модиано",
+      "country": "Франция",
+      "genre": "Психологическая проза",
+      "theme": "Память и утраченное время",
+      "reason": "Два поздних романа соединяют загадки послевоенного детства и воспоминание о юношеской любви в мире балета шестидесятых.",
+      "released": "2026-11-25",
+      "publisher": "Corpus",
+      "edition": "Твёрдый переплёт",
+      "source": "https://www.corpus.ru/products/patrik-modiano-dolina-shevrez-balerina.htm",
+      "origin": "foreign",
+      "dateKind": "release"
+    },
+    {
+      "kind": "releases",
+      "title": "Война другими средствами",
+      "author": "Карин Тюиль",
+      "country": "Франция",
+      "genre": "Политический роман",
+      "theme": "Власть и публичность",
+      "reason": "Бывший президент пытается вернуть влияние, пока расследование, распадающийся брак и киноиндустрия превращают его жизнь в публичную борьбу.",
+      "released": "2026-11-24",
+      "publisher": "Corpus",
+      "edition": "Твёрдый переплёт",
+      "source": "https://www.corpus.ru/products/karin-tyuil-voyna-drugimi-sredstvami.htm",
+      "origin": "foreign",
+      "dateKind": "release"
     }
   ]
 }
