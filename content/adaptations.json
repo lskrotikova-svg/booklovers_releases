@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-12T00:00:00Z",
+  "updatedAt": "2026-12-13T08:44:56Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -536,6 +536,22 @@
           "type": "Фильм",
           "rating": null,
           "source": "https://www.imdb.com/title/tt0414387/"
+        },
+        {
+          "title": "Гордость и предубеждение",
+          "year": 1940,
+          "type": "Фильм",
+          "imdb": "tt0032943",
+          "rating": 7.3,
+          "source": "https://www.imdb.com/title/tt0032943/"
+        },
+        {
+          "title": "Гордость и предубеждение",
+          "year": 1995,
+          "type": "Мини-сериал",
+          "imdb": "tt0112130",
+          "rating": 8.8,
+          "source": "https://www.bfi.org.uk/lists/10-great-jane-austen-adaptations"
         }
       ]
     },
@@ -626,6 +642,70 @@
           "type": "Фильм",
           "rating": null,
           "source": "https://www.imdb.com/title/tt1181614/"
+        }
+      ]
+    },
+    {
+      "title": "Война и мир",
+      "author": "Лев Толстой",
+      "aliases": [
+        "War and Peace"
+      ],
+      "authorAliases": [
+        "Лев Николаевич Толстой",
+        "Leo Tolstoy",
+        "Lev Tolstoy"
+      ],
+      "films": [
+        {
+          "title": "Война и мир",
+          "year": 2016,
+          "type": "Мини-сериал",
+          "imdb": "tt3910804",
+          "rating": 8.1,
+          "source": "https://www.imdb.com/title/tt3910804/fullcredits/"
+        }
+      ]
+    },
+    {
+      "title": "Искупление",
+      "author": "Иэн Макьюэн",
+      "aliases": [
+        "Atonement"
+      ],
+      "authorAliases": [
+        "Иэн Макьюэн",
+        "Иан Макьюэн",
+        "Ian McEwan"
+      ],
+      "films": [
+        {
+          "title": "Искупление",
+          "year": 2007,
+          "type": "Фильм",
+          "imdb": "tt0783233",
+          "rating": 7.8,
+          "source": "https://www.workingtitlefilms.com/film/atonement/"
+        }
+      ]
+    },
+    {
+      "title": "Не отпускай меня",
+      "author": "Кадзуо Исигуро",
+      "aliases": [
+        "Never Let Me Go"
+      ],
+      "authorAliases": [
+        "Kazuo Ishiguro"
+      ],
+      "films": [
+        {
+          "title": "Не отпускай меня",
+          "year": 2010,
+          "type": "Фильм",
+          "imdb": "tt1334260",
+          "rating": 7.1,
+          "source": "https://thebookerprizes.com/the-booker-library/features/booker-prize-books-that-have-been-adapted-for-film-and-television"
         }
       ]
     }
