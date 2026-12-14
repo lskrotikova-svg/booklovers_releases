@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-13T08:44:56Z",
+  "updatedAt": "2026-12-14T08:24:33Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -664,6 +664,15 @@
           "imdb": "tt3910804",
           "rating": 8.1,
           "source": "https://www.imdb.com/title/tt3910804/fullcredits/"
+        },
+        {
+          "title": "Война и мир",
+          "year": 1966,
+          "type": "Фильм",
+          "imdb": "tt0063794",
+          "rating": null,
+          "source": "https://www.criterion.com/films/28891-war-and-peace",
+          "detail": "Четырёхчастная киноэпопея Сергея Бондарчука; Criterion датирует 1966 годом, IMDb — 1965."
         }
       ]
     },
@@ -706,6 +715,71 @@
           "imdb": "tt1334260",
           "rating": 7.1,
           "source": "https://thebookerprizes.com/the-booker-library/features/booker-prize-books-that-have-been-adapted-for-film-and-television"
+        }
+      ]
+    },
+    {
+      "title": "Преступление и наказание",
+      "author": "Фёдор Достоевский",
+      "aliases": [
+        "Crime and Punishment"
+      ],
+      "authorAliases": [
+        "Fyodor Dostoevsky",
+        "Фёдор Михайлович Достоевский"
+      ],
+      "films": [
+        {
+          "title": "Преступление и наказание",
+          "year": 1969,
+          "type": "Фильм",
+          "imdb": "tt0064839",
+          "rating": 7.7,
+          "source": "https://gorkyfilm.ru/catalog/zolotaya-kollekcziya/prestuplenie-i-nakazanie/",
+          "detail": "Режиссёр Лев Кулиджанов. Год производства 1969; IMDb указывает 1970."
+        }
+      ]
+    },
+    {
+      "title": "Имя розы",
+      "author": "Умберто Эко",
+      "aliases": [
+        "Il nome della rosa",
+        "The Name of the Rose"
+      ],
+      "authorAliases": [
+        "Umberto Eco"
+      ],
+      "films": [
+        {
+          "title": "Имя розы",
+          "year": 1986,
+          "type": "Фильм",
+          "imdb": "tt0091605",
+          "rating": 7.7,
+          "source": "https://www.imdb.com/title/tt0091605/"
+        }
+      ]
+    },
+    {
+      "title": "Разум и чувства",
+      "author": "Джейн Остин",
+      "aliases": [
+        "Чувство и чувствительность",
+        "Sense and Sensibility"
+      ],
+      "authorAliases": [
+        "Jane Austen",
+        "Джейн Остен"
+      ],
+      "films": [
+        {
+          "title": "Разум и чувства",
+          "year": 1995,
+          "type": "Фильм",
+          "imdb": "tt0114388",
+          "rating": 7.7,
+          "source": "https://catalog.afi.com/Catalog/MovieDetails/60085"
         }
       ]
     }
