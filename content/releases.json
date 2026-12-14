@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-13T06:04:48Z",
+  "updatedAt": "2026-12-14T06:00:42Z",
   "items": [
     {
       "kind": "releases",
@@ -254,6 +254,36 @@
       "publisher": "Corpus",
       "edition": "Твёрдый переплёт",
       "source": "https://www.corpus.ru/products/karin-tyuil-voyna-drugimi-sredstvami.htm",
+      "origin": "foreign",
+      "dateKind": "release"
+    },
+    {
+      "kind": "releases",
+      "title": "Саранча. Соть",
+      "author": "Леонид Леонов",
+      "country": "Россия",
+      "genre": "Классическая проза",
+      "theme": "Человек и перелом эпохи",
+      "reason": "Повесть о борьбе с нашествием саранчи и роман об индустриализации соединены темой столкновения человека с природой и новым общественным порядком.",
+      "released": "2026-12-01",
+      "publisher": "АСТ",
+      "edition": "Переиздание: два произведения в одном томе",
+      "source": "https://ast.ru/news/novinki-nedeli-personazhi-garri-pottera-strashnye-rasskazy-i-reformy-aleksandra-ii/",
+      "origin": "russian",
+      "dateKind": "featured"
+    },
+    {
+      "kind": "releases",
+      "title": "Прекрасное событие, что ждет нас всех",
+      "author": "Лэрд Баррон",
+      "country": "США",
+      "genre": "Хоррор, рассказы",
+      "theme": "Космический ужас",
+      "reason": "Взаимосвязанные истории отправляют охотников, лесорубов и случайных путешественников навстречу древнему ужасу, существовавшему задолго до людей.",
+      "released": "2026-12-09",
+      "publisher": "Астрель-СПб",
+      "edition": "Твёрдый переплёт",
+      "source": "https://ast.ru/book/prekrasnoe-sobytie-chto-zhdet-nas-vseh-892651/",
       "origin": "foreign",
       "dateKind": "release"
     }
