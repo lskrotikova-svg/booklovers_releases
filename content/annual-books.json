@@ -4,7 +4,7 @@
       "id": "pw",
       "year": 2020,
       "source": "https://best-books.publishersweekly.com/pw/best-books/2020/top-10",
-      "complete": false,
+      "complete": true,
       "scope": "Top 10",
       "type": "editorial",
       "rows": [
@@ -27,6 +27,42 @@
           "title": "Homeland Elegies",
           "author": "Ayad Akhtar",
           "genre": "Роман"
+        },
+        {
+          "title": "The Address Book: What Street Addresses Reveal About Identity, Wealth, Race and Power",
+          "author": "Deirdre Mask",
+          "genre": "Нон-фикшен",
+          "reason": "Как адреса отражают общественное неравенство."
+        },
+        {
+          "title": "The Last Great Road Bum",
+          "author": "Hector Tobar",
+          "genre": "Роман",
+          "reason": "Судьба путешественника Джо Сандерсона."
+        },
+        {
+          "title": "The Price of Peace: Money, Democracy, and the Life of John Maynard Keynes",
+          "author": "Zachary D. Carter",
+          "genre": "Биография",
+          "reason": "Жизнь Кейнса и развитие его экономических идей."
+        },
+        {
+          "title": "A Saint from Texas",
+          "author": "Edmund White",
+          "genre": "Роман",
+          "reason": "Две сестры выбирают противоположные жизненные пути."
+        },
+        {
+          "title": "Sisters",
+          "author": "Daisy Johnson",
+          "genre": "Психологический роман",
+          "reason": "Семейные тайны и тревожная близость сестёр."
+        },
+        {
+          "title": "Unworthy Republic: The Dispossession of Native Americans and the Road to Indian Territory",
+          "author": "Claudio Saunt",
+          "genre": "История",
+          "reason": "История принудительного переселения коренных народов США."
         }
       ]
     },
@@ -34,7 +70,7 @@
       "id": "pw",
       "year": 2021,
       "source": "https://best-books.publishersweekly.com/pw/best-books/2021/top-10",
-      "complete": false,
+      "complete": true,
       "scope": "Top 10",
       "type": "editorial",
       "rows": [
@@ -47,6 +83,54 @@
           "title": "Second Place",
           "author": "Rachel Cusk",
           "genre": "Роман"
+        },
+        {
+          "title": "A Shock",
+          "author": "Keith Ridgway",
+          "genre": "Роман",
+          "reason": "Переплетённые истории соседей."
+        },
+        {
+          "title": "The War for Gloria",
+          "author": "Atticus Lish",
+          "genre": "Роман",
+          "reason": "Подросток ухаживает за тяжело больной матерью."
+        },
+        {
+          "title": "Wayward",
+          "author": "Dana Spiotta",
+          "genre": "Роман",
+          "reason": "Женщина переосмысливает свою жизнь и семью."
+        },
+        {
+          "title": "All That She Carried: The Journey of Ashley’s Sack, A Black Family Keepsake",
+          "author": "Tiya Miles",
+          "genre": "История",
+          "reason": "Семейная реликвия раскрывает историю рабства."
+        },
+        {
+          "title": "All the Frequent Troubles of Our Days: The True Story of the American Woman at the Heart of the German Resistance to Hitler",
+          "author": "Rebecca Donner",
+          "genre": "Биография",
+          "reason": "История участницы немецкого Сопротивления Милдред Харнак."
+        },
+        {
+          "title": "Dirty Work: Essential Jobs and the Hidden Toll of Inequality in America",
+          "author": "Eyal Press",
+          "genre": "Нон-фикшен",
+          "reason": "Социальная цена тяжёлого и морально сложного труда."
+        },
+        {
+          "title": "A Little Devil in America: Notes in Praise of Black Performance",
+          "author": "Hanif Abdurraqib",
+          "genre": "Эссе",
+          "reason": "Роль чернокожих артистов в американской культуре."
+        },
+        {
+          "title": "Somebody’s Daughter: A Memoir",
+          "author": "Ashley C. Ford",
+          "genre": "Мемуары",
+          "reason": "Взросление в семье с заключённым отцом."
         }
       ]
     },
@@ -331,7 +415,7 @@
       "id": "pw",
       "year": 2026,
       "source": "https://best-books.publishersweekly.com/pw/best-books/2026/top-10",
-      "complete": false,
+      "complete": true,
       "scope": "Top 10",
       "type": "editorial",
       "rows": [
@@ -374,6 +458,18 @@
           "title": "Transcription",
           "author": "Ben Lerner",
           "genre": "Роман"
+        },
+        {
+          "title": "The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence",
+          "author": "Kevin Roose",
+          "genre": "Нон-фикшен",
+          "reason": "Соперничество компаний в разработке искусственного интеллекта."
+        },
+        {
+          "title": "The Castle: Adventures in a World of Unraveling Men",
+          "author": "Jon Ronson",
+          "genre": "Нон-фикшен",
+          "reason": "Исследование кризисов мужской идентичности."
         }
       ]
     },
@@ -2214,5 +2310,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-13T07:53:53.281Z"
+  "updatedAt": "2026-12-14T07:47:13.019Z"
 }
