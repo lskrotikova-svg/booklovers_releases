@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14T08:24:33Z",
+  "updatedAt": "2026-12-15T08:49:49Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -572,6 +572,14 @@
           "type": "Фильм",
           "rating": null,
           "source": "https://www.imdb.com/title/tt1229822/"
+        },
+        {
+          "title": "Джейн Эйр",
+          "year": 1943,
+          "imdb": "tt0036969",
+          "rating": 7.4,
+          "type": "Фильм",
+          "source": "https://www.imdb.com/title/tt0036969/"
         }
       ]
     },
@@ -780,6 +788,68 @@
           "imdb": "tt0114388",
           "rating": 7.7,
           "source": "https://catalog.afi.com/Catalog/MovieDetails/60085"
+        }
+      ]
+    },
+    {
+      "title": "Эпоха невинности",
+      "author": "Эдит Уортон",
+      "aliases": [
+        "The Age of Innocence",
+        "Век невинности"
+      ],
+      "authorAliases": [
+        "Edith Wharton"
+      ],
+      "films": [
+        {
+          "title": "Эпоха невинности",
+          "year": 1993,
+          "imdb": "tt0106226",
+          "rating": 7.2,
+          "type": "Фильм",
+          "source": "https://www.sonypictures.com/movies/theageofinnocence"
+        }
+      ]
+    },
+    {
+      "title": "Доктор Живаго",
+      "author": "Борис Пастернак",
+      "aliases": [
+        "Doctor Zhivago"
+      ],
+      "authorAliases": [
+        "Boris Pasternak",
+        "Борис Леонидович Пастернак"
+      ],
+      "films": [
+        {
+          "title": "Доктор Живаго",
+          "year": 1965,
+          "imdb": "tt0059113",
+          "rating": 7.9,
+          "type": "Фильм",
+          "source": "https://catalog.afi.com/Film/22901-DOCTOR-ZHIVAGO"
+        }
+      ]
+    },
+    {
+      "title": "Часы",
+      "author": "Майкл Каннингем",
+      "aliases": [
+        "The Hours"
+      ],
+      "authorAliases": [
+        "Michael Cunningham"
+      ],
+      "films": [
+        {
+          "title": "Часы",
+          "year": 2002,
+          "imdb": "tt0274558",
+          "rating": null,
+          "type": "Фильм",
+          "source": "https://www.paramountpictures.com/movies/the-hours"
         }
       ]
     }
