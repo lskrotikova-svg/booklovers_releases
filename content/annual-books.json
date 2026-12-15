@@ -611,20 +611,298 @@
     {
       "id": "guardian",
       "year": 2023,
-      "source": "https://www.theguardian.com/books/bestbooksoftheyear",
-      "complete": false,
-      "scope": "Общий архив редакции",
+      "source": "https://www.theguardian.com/books/2023/dec/09/the-best-fiction-of-2023",
+      "complete": true,
+      "scope": "Художественная литература — выбор Джастин Джордан (включая переиздание)",
       "type": "editorial",
-      "rows": []
+      "rows": [
+        {
+          "title": "The Bee Sting",
+          "author": "Paul Murray",
+          "genre": "Семейный роман",
+          "reason": "Кризис ирландской семьи."
+        },
+        {
+          "title": "Prophet Song",
+          "author": "Paul Lynch",
+          "genre": "Антиутопия",
+          "reason": "Семья при диктатуре."
+        },
+        {
+          "title": "Birnam Wood",
+          "author": "Eleanor Catton",
+          "genre": "Триллер",
+          "reason": "Экологи против миллиардера."
+        },
+        {
+          "title": "The Fraud",
+          "author": "Zadie Smith",
+          "genre": "Исторический роман",
+          "reason": "Судебное дело викторианской эпохи."
+        },
+        {
+          "title": "Tremor",
+          "author": "Teju Cole",
+          "genre": "Роман",
+          "reason": "Искусство и колониальное наследие."
+        },
+        {
+          "title": "Old God’s Time",
+          "author": "Sebastian Barry",
+          "genre": "Роман",
+          "reason": "Прошлое отставного полицейского."
+        },
+        {
+          "title": "Soldier Sailor",
+          "author": "Claire Kilroy",
+          "genre": "Роман",
+          "reason": "Испытания материнства."
+        },
+        {
+          "title": "The Wren, the Wren",
+          "author": "Anne Enright",
+          "genre": "Роман",
+          "reason": "Наследие семейных отношений."
+        },
+        {
+          "title": "August Blue",
+          "author": "Deborah Levy",
+          "genre": "Роман",
+          "reason": "Самопознание пианистки."
+        },
+        {
+          "title": "Cuddy",
+          "author": "Benjamin Myers",
+          "genre": "Исторический роман",
+          "reason": "Тысячелетие английской истории."
+        },
+        {
+          "title": "Blackouts",
+          "author": "Justin Torres",
+          "genre": "Роман",
+          "reason": "Забытые истории идентичности."
+        },
+        {
+          "title": "The Long Form",
+          "author": "Kate Briggs",
+          "genre": "Роман",
+          "reason": "Повседневность матери и младенца."
+        },
+        {
+          "title": "Fire Rush",
+          "author": "Jacqueline Crooks",
+          "genre": "Роман",
+          "reason": "Музыка и взросление."
+        },
+        {
+          "title": "Wandering Souls",
+          "author": "Cecile Pin",
+          "genre": "Роман",
+          "reason": "Судьбы вьетнамских беженцев."
+        },
+        {
+          "title": "Western Lane",
+          "author": "Chetna Maroo",
+          "genre": "Роман",
+          "reason": "Спорт после утраты."
+        },
+        {
+          "title": "For Thy Great Pain Have Mercy on My Little Pain",
+          "author": "Victoria MacKenzie",
+          "genre": "Исторический роман",
+          "reason": "Жизнь средневековых мистиков."
+        },
+        {
+          "title": "Kala",
+          "author": "Colin Walsh",
+          "genre": "Детектив",
+          "reason": "Тайны давней дружбы."
+        },
+        {
+          "title": "No One Dies Yet",
+          "author": "Kobby Ben Ben",
+          "genre": "Роман",
+          "reason": "Поиски корней в Гане."
+        },
+        {
+          "title": "The Coiled Serpent",
+          "author": "Camilla Grudova",
+          "genre": "Рассказы",
+          "reason": "Причудливые истории."
+        },
+        {
+          "title": "Gunflower",
+          "author": "Laura Jean McKay",
+          "genre": "Рассказы",
+          "reason": "Воображаемые миры."
+        },
+        {
+          "title": "After the Funeral",
+          "author": "Tessa Hadley",
+          "genre": "Рассказы",
+          "reason": "Переломы человеческих судеб."
+        },
+        {
+          "title": "Innards",
+          "author": "Magogodi oaMphela Makhene",
+          "genre": "Рассказы",
+          "reason": "Жизнь в Соуэто."
+        },
+        {
+          "title": "The Glutton",
+          "author": "AK Blakemore",
+          "genre": "Исторический роман",
+          "reason": "Необычная судьба во Франции."
+        },
+        {
+          "title": "The Vaster Wilds",
+          "author": "Lauren Groff",
+          "genre": "Исторический роман",
+          "reason": "Бегство из колонии."
+        },
+        {
+          "title": "Cahokia Jazz",
+          "author": "Francis Spufford",
+          "genre": "Детектив",
+          "reason": "Расследование в альтернативной Америке."
+        },
+        {
+          "title": "The Ghost Theatre",
+          "author": "Mat Osman",
+          "genre": "Исторический роман",
+          "reason": "Театральный мир Лондона."
+        },
+        {
+          "title": "Victory City",
+          "author": "Salman Rushdie",
+          "genre": "Роман",
+          "reason": "Легендарное индийское царство."
+        },
+        {
+          "title": "The New Life",
+          "author": "Tom Crewe",
+          "genre": "Исторический роман",
+          "reason": "Свобода любви в викторианском обществе."
+        },
+        {
+          "title": "Caret",
+          "author": "Adam Mars-Jones",
+          "genre": "Роман",
+          "reason": "Английская повседневность 1970-х."
+        },
+        {
+          "title": "A House for Alice",
+          "author": "Diana Evans",
+          "genre": "Роман",
+          "reason": "Семья и возвращение на родину."
+        },
+        {
+          "title": "Penance",
+          "author": "Eliza Clark",
+          "genre": "Роман",
+          "reason": "Преступление и медиасреда."
+        },
+        {
+          "title": "Julia",
+          "author": "Sandra Newman",
+          "genre": "Антиутопия",
+          "reason": "Мир Оруэлла глазами Джулии."
+        },
+        {
+          "title": "Lord Jim at Home",
+          "author": "Dinah Brooke",
+          "genre": "Роман",
+          "reason": "Разрушительные семейные отношения."
+        },
+        {
+          "title": "Orbital",
+          "author": "Samantha Harvey",
+          "genre": "Роман",
+          "reason": "Земля глазами космонавтов."
+        }
+      ]
     },
     {
       "id": "guardian",
       "year": 2024,
-      "source": "https://www.theguardian.com/books/bestbooksoftheyear",
+      "source": "https://www.theguardian.com/books/2024/dec/07/the-best-fiction-of-2024",
       "complete": false,
-      "scope": "Общий архив редакции",
+      "scope": "Художественная литература — выбор Джастин Джордан (частично)",
       "type": "editorial",
-      "rows": []
+      "rows": [
+        {
+          "title": "Intermezzo",
+          "author": "Sally Rooney",
+          "genre": "Роман",
+          "reason": "Братья переживают утрату."
+        },
+        {
+          "title": "Our Evenings",
+          "author": "Alan Hollinghurst",
+          "genre": "Роман",
+          "reason": "Жизненный путь актёра."
+        },
+        {
+          "title": "Caledonian Road",
+          "author": "Andrew O’Hagan",
+          "genre": "Роман",
+          "reason": "Социальные противоречия Британии."
+        },
+        {
+          "title": "Choice",
+          "author": "Neel Mukherjee",
+          "genre": "Роман",
+          "reason": "Моральные дилеммы."
+        },
+        {
+          "title": "All Fours",
+          "author": "Miranda July",
+          "genre": "Роман",
+          "reason": "Переосмысление собственной жизни."
+        },
+        {
+          "title": "James",
+          "author": "Percival Everett",
+          "genre": "Роман",
+          "reason": "История Гекльберри Финна глазами Джима."
+        },
+        {
+          "title": "Playground",
+          "author": "Richard Powers",
+          "genre": "Роман",
+          "reason": "Океан и технологии."
+        },
+        {
+          "title": "Creation Lake",
+          "author": "Rachel Kushner",
+          "genre": "Роман",
+          "reason": "Тайная работа среди активистов."
+        },
+        {
+          "title": "Orbital",
+          "author": "Samantha Harvey",
+          "genre": "Роман",
+          "reason": "Жизнь на орбите."
+        },
+        {
+          "title": "You Are Here",
+          "author": "David Nicholls",
+          "genre": "Роман",
+          "reason": "Сближение во время путешествия."
+        },
+        {
+          "title": "The Proof of My Innocence",
+          "author": "Jonathan Coe",
+          "genre": "Роман",
+          "reason": "Политическая сатира и загадка."
+        },
+        {
+          "title": "The Land in Winter",
+          "author": "Andrew Miller",
+          "genre": "Исторический роман",
+          "reason": "Семейные испытания суровой зимой."
+        }
+      ]
     },
     {
       "id": "time",
@@ -2310,5 +2588,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-14T07:47:13.019Z"
+  "updatedAt": "2026-12-15T07:47:08.373Z"
 }
