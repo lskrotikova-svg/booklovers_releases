@@ -602,11 +602,252 @@
     {
       "id": "guardian",
       "year": 2022,
-      "source": "https://www.theguardian.com/books/bestbooksoftheyear",
-      "complete": false,
-      "scope": "Общий архив редакции",
+      "source": "https://www.theguardian.com/books/2022/dec/03/best-fiction-of-2022",
+      "complete": true,
+      "scope": "Художественная литература — выбор Джастин Джордан (все явно названные рекомендуемые книги)",
       "type": "editorial",
-      "rows": []
+      "rows": [
+        {
+          "title": "To Paradise",
+          "author": "Hanya Yanagihara",
+          "genre": "Роман",
+          "reason": "Три альтернативные Америки."
+        },
+        {
+          "title": "The Passenger",
+          "author": "Cormac McCarthy",
+          "genre": "Роман",
+          "reason": "Тайна и утрата."
+        },
+        {
+          "title": "Stella Maris",
+          "author": "Cormac McCarthy",
+          "genre": "Роман",
+          "reason": "Беседы о сознании."
+        },
+        {
+          "title": "Lessons",
+          "author": "Ian McEwan",
+          "genre": "Роман",
+          "reason": "Жизнь на фоне истории."
+        },
+        {
+          "title": "Bournville",
+          "author": "Jonathan Coe",
+          "genre": "Роман",
+          "reason": "Семья и перемены Британии."
+        },
+        {
+          "title": "Companion Piece",
+          "author": "Ali Smith",
+          "genre": "Роман",
+          "reason": "Связи между людьми."
+        },
+        {
+          "title": "The Candy House",
+          "author": "Jennifer Egan",
+          "genre": "Роман",
+          "reason": "Технологии хранения воспоминаний."
+        },
+        {
+          "title": "The Last White Man",
+          "author": "Mohsin Hamid",
+          "genre": "Роман",
+          "reason": "Идентичность и предрассудки."
+        },
+        {
+          "title": "Harrow",
+          "author": "Joy Williams",
+          "genre": "Роман",
+          "reason": "Мир экологического кризиса."
+        },
+        {
+          "title": "The Trees",
+          "author": "Percival Everett",
+          "genre": "Роман",
+          "reason": "Расследование и расовое насилие."
+        },
+        {
+          "title": "Glory",
+          "author": "NoViolet Bulawayo",
+          "genre": "Сатира",
+          "reason": "Падение диктатуры."
+        },
+        {
+          "title": "After Sappho",
+          "author": "Selby Wynn Schwartz",
+          "genre": "Роман",
+          "reason": "Судьбы женщин искусства."
+        },
+        {
+          "title": "Trespasses",
+          "author": "Louise Kennedy",
+          "genre": "Роман",
+          "reason": "Любовь в Северной Ирландии."
+        },
+        {
+          "title": "The Seven Moons of Maali Almeida",
+          "author": "Shehan Karunatilaka",
+          "genre": "Роман",
+          "reason": "Посмертное расследование."
+        },
+        {
+          "title": "Remote Sympathy",
+          "author": "Catherine Chidgey",
+          "genre": "Роман",
+          "reason": "Ответственность за преступления нацизма."
+        },
+        {
+          "title": "Trust",
+          "author": "Hernan Diaz",
+          "genre": "Роман",
+          "reason": "Разные версии жизни финансиста."
+        },
+        {
+          "title": "The Marriage Portrait",
+          "author": "Maggie O’Farrell",
+          "genre": "Исторический роман",
+          "reason": "Дворцовые интриги Возрождения."
+        },
+        {
+          "title": "Shrines of Gaiety",
+          "author": "Kate Atkinson",
+          "genre": "Роман",
+          "reason": "Ночная жизнь Лондона."
+        },
+        {
+          "title": "Time Shelter",
+          "author": "Georgi Gospodinov",
+          "genre": "Роман",
+          "reason": "Ностальгия и память."
+        },
+        {
+          "title": "The Exhibitionist",
+          "author": "Charlotte Mendelson",
+          "genre": "Роман",
+          "reason": "Власть художника над семьёй."
+        },
+        {
+          "title": "I’m Sorry You Feel That Way",
+          "author": "Rebecca Wait",
+          "genre": "Роман",
+          "reason": "Сложные отношения сестёр."
+        },
+        {
+          "title": "Very Cold People",
+          "author": "Sarah Manguso",
+          "genre": "Роман",
+          "reason": "Молчание маленького города."
+        },
+        {
+          "title": "A Hunger",
+          "author": "Ross Raisin",
+          "genre": "Роман",
+          "reason": "Забота и профессиональные амбиции."
+        },
+        {
+          "title": "The Furrows",
+          "author": "Namwali Serpell",
+          "genre": "Роман",
+          "reason": "Переживание утраты брата."
+        },
+        {
+          "title": "Young Mungo",
+          "author": "Douglas Stuart",
+          "genre": "Роман",
+          "reason": "Первая любовь и семья."
+        },
+        {
+          "title": "Amy & Lan",
+          "author": "Sadie Jones",
+          "genre": "Роман",
+          "reason": "Детство в сельской коммуне."
+        },
+        {
+          "title": "An Olive Grove in Ends",
+          "author": "Moses McKenzie",
+          "genre": "Роман",
+          "reason": "Поиск будущего в Бристоле."
+        },
+        {
+          "title": "The Whale Tattoo",
+          "author": "Jon Ransom",
+          "genre": "Роман",
+          "reason": "Жизнь в сельском Норфолке."
+        },
+        {
+          "title": "I’m a Fan",
+          "author": "Sheena Patel",
+          "genre": "Роман",
+          "reason": "Одержимость и социальные сети."
+        },
+        {
+          "title": "When I Sing, Mountains Dance",
+          "author": "Irene Solà",
+          "genre": "Роман",
+          "reason": "Голоса природы Пиренеев."
+        },
+        {
+          "title": "Delphi",
+          "author": "Clare Pollard",
+          "genre": "Роман",
+          "reason": "Пандемия и древние пророчества."
+        },
+        {
+          "title": "Vladimir",
+          "author": "Julia May Jonas",
+          "genre": "Роман",
+          "reason": "Увлечение коллегой."
+        },
+        {
+          "title": "Lessons in Chemistry",
+          "author": "Bonnie Garmus",
+          "genre": "Роман",
+          "reason": "Учёная против предрассудков."
+        },
+        {
+          "title": "Send Nudes",
+          "author": "Saba Sams",
+          "genre": "Рассказы",
+          "reason": "Женское взросление."
+        },
+        {
+          "title": "Reward System",
+          "author": "Jem Calder",
+          "genre": "Рассказы",
+          "reason": "Повседневность цифровой эпохи."
+        },
+        {
+          "title": "We Move",
+          "author": "Gurnaik Johal",
+          "genre": "Рассказы",
+          "reason": "Британско-пенджабское сообщество."
+        },
+        {
+          "title": "Liberation Day",
+          "author": "George Saunders",
+          "genre": "Рассказы",
+          "reason": "Свобода и подчинение."
+        },
+        {
+          "title": "Yoga",
+          "author": "Emmanuel Carrère",
+          "genre": "Автофикшн",
+          "reason": "Личный кризис и самоисследование."
+        },
+        {
+          "title": "The Book of Goose",
+          "author": "Yiyun Li",
+          "genre": "Роман",
+          "reason": "Дружба двух девочек."
+        },
+        {
+          "title": "Marigold and Rose",
+          "author": "Louise Glück",
+          "genre": "Повесть",
+          "reason": "Первый год жизни близнецов."
+        }
+      ]
     },
     {
       "id": "guardian",
@@ -826,8 +1067,8 @@
       "id": "guardian",
       "year": 2024,
       "source": "https://www.theguardian.com/books/2024/dec/07/the-best-fiction-of-2024",
-      "complete": false,
-      "scope": "Художественная литература — выбор Джастин Джордан (частично)",
+      "complete": true,
+      "scope": "Художественная литература — выбор Джастин Джордан (все явно названные рекомендуемые книги)",
       "type": "editorial",
       "rows": [
         {
@@ -901,6 +1142,198 @@
           "author": "Andrew Miller",
           "genre": "Исторический роман",
           "reason": "Семейные испытания суровой зимой."
+        },
+        {
+          "title": "Enlightenment",
+          "author": "Sarah Perry",
+          "genre": "Роман",
+          "reason": "Любовь и астрономия."
+        },
+        {
+          "title": "The Echoes",
+          "author": "Evie Wyld",
+          "genre": "Роман",
+          "reason": "Семейное прошлое и призраки."
+        },
+        {
+          "title": "Stone Yard Devotional",
+          "author": "Charlotte Wood",
+          "genre": "Роман",
+          "reason": "Уединение в монастыре."
+        },
+        {
+          "title": "The Lost Love Songs of Boysie Singh",
+          "author": "Ingrid Persaud",
+          "genre": "Роман",
+          "reason": "Судьбы женщин Тринидада."
+        },
+        {
+          "title": "Rosarita",
+          "author": "Anita Desai",
+          "genre": "Повесть",
+          "reason": "Поиски семейной истории."
+        },
+        {
+          "title": "Held",
+          "author": "Anne Michaels",
+          "genre": "Роман",
+          "reason": "Память о войне."
+        },
+        {
+          "title": "Crooked Seeds",
+          "author": "Karen Jennings",
+          "genre": "Роман",
+          "reason": "Наследие апартеида."
+        },
+        {
+          "title": "Long Island Compromise",
+          "author": "Taffy Brodesser-Akner",
+          "genre": "Роман",
+          "reason": "Богатство и семейная травма."
+        },
+        {
+          "title": "The Unwilding",
+          "author": "Marina Kemp",
+          "genre": "Роман",
+          "reason": "Семья писателя."
+        },
+        {
+          "title": "Long Island",
+          "author": "Colm Tóibín",
+          "genre": "Роман",
+          "reason": "Возвращение к прошлому."
+        },
+        {
+          "title": "The Women Behind the Door",
+          "author": "Roddy Doyle",
+          "genre": "Роман",
+          "reason": "Семейные отношения."
+        },
+        {
+          "title": "Heart, Be at Peace",
+          "author": "Donal Ryan",
+          "genre": "Роман",
+          "reason": "Жизнь ирландского сообщества."
+        },
+        {
+          "title": "Wandering Stars",
+          "author": "Tommy Orange",
+          "genre": "Роман",
+          "reason": "История коренной американской семьи."
+        },
+        {
+          "title": "The Voyage Home",
+          "author": "Pat Barker",
+          "genre": "Роман",
+          "reason": "Возвращение из Трои."
+        },
+        {
+          "title": "Gliff",
+          "author": "Ali Smith",
+          "genre": "Антиутопия",
+          "reason": "Дети против системы надзора."
+        },
+        {
+          "title": "The Lodgers",
+          "author": "Holly Pester",
+          "genre": "Роман",
+          "reason": "Неустойчивость жилья."
+        },
+        {
+          "title": "The Night Alphabet",
+          "author": "Joelle Taylor",
+          "genre": "Роман",
+          "reason": "Истории татуировок."
+        },
+        {
+          "title": "Spent Light",
+          "author": "Lara Pawson",
+          "genre": "Проза",
+          "reason": "Бытовые вещи и глобальные связи."
+        },
+        {
+          "title": "Headshot",
+          "author": "Rita Bullwinkel",
+          "genre": "Роман",
+          "reason": "Турнир юных боксёрш."
+        },
+        {
+          "title": "Girl in the Making",
+          "author": "Anna Fitzgerald",
+          "genre": "Роман",
+          "reason": "Взросление девочки."
+        },
+        {
+          "title": "Only Here, Only Now",
+          "author": "Tom Newlands",
+          "genre": "Роман",
+          "reason": "Шотландское подростковое детство."
+        },
+        {
+          "title": "The Pages of the Sea",
+          "author": "Anne Hawk",
+          "genre": "Роман",
+          "reason": "Разлука с матерью."
+        },
+        {
+          "title": "Portraits at the Palace of Creativity and Wrecking",
+          "author": "Han Smith",
+          "genre": "Антиутопия",
+          "reason": "Взросление при пропаганде."
+        },
+        {
+          "title": "The Borrowed Hills",
+          "author": "Scott Preston",
+          "genre": "Роман",
+          "reason": "Конфликт среди фермеров."
+        },
+        {
+          "title": "Wild Houses",
+          "author": "Colin Barrett",
+          "genre": "Роман",
+          "reason": "Насилие в маленьком городе."
+        },
+        {
+          "title": "The Safekeep",
+          "author": "Yael van der Wouden",
+          "genre": "Роман",
+          "reason": "Послевоенные тайны Нидерландов."
+        },
+        {
+          "title": "Going Home",
+          "author": "Tom Lamont",
+          "genre": "Роман",
+          "reason": "Неожиданная ответственность за ребёнка."
+        },
+        {
+          "title": "Glorious Exploits",
+          "author": "Ferdia Lennon",
+          "genre": "Исторический роман",
+          "reason": "Театр в древней Сицилии."
+        },
+        {
+          "title": "The Heart in Winter",
+          "author": "Kevin Barry",
+          "genre": "Роман",
+          "reason": "Любовь в шахтёрском городе."
+        },
+        {
+          "title": "Clear",
+          "author": "Carys Davies",
+          "genre": "Роман",
+          "reason": "Одиночество и исчезающий язык."
+        },
+        {
+          "title": "Dogs and Monsters",
+          "author": "Mark Haddon",
+          "genre": "Рассказы",
+          "reason": "Переосмысление мифов."
+        },
+        {
+          "title": "She’s Always Hungry",
+          "author": "Eliza Clark",
+          "genre": "Рассказы",
+          "reason": "Мрачные жанровые эксперименты."
         }
       ]
     },
@@ -2588,5 +3021,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-15T07:47:08.373Z"
+  "updatedAt": "2026-12-16T07:46:09.318Z"
 }
