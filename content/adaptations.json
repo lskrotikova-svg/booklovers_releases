@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-15T08:49:49Z",
+  "updatedAt": "2026-12-16T08:25:40Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -580,6 +580,14 @@
           "rating": 7.4,
           "type": "Фильм",
           "source": "https://www.imdb.com/title/tt0036969/"
+        },
+        {
+          "title": "Джейн Эйр",
+          "year": 2006,
+          "imdb": "tt0780362",
+          "rating": 8.3,
+          "type": "Мини-сериал",
+          "source": "https://www.imdb.com/title/tt0780362/"
         }
       ]
     },
@@ -630,6 +638,14 @@
           "type": "Фильм",
           "rating": null,
           "source": "https://www.imdb.com/title/tt14536120/"
+        },
+        {
+          "title": "Мастер и Маргарита",
+          "year": 2005,
+          "imdb": "tt0403783",
+          "rating": 7.5,
+          "type": "Мини-сериал",
+          "source": "https://www.imdb.com/title/tt0403783/"
         }
       ]
     },
@@ -850,6 +866,77 @@
           "rating": null,
           "type": "Фильм",
           "source": "https://www.paramountpictures.com/movies/the-hours"
+        }
+      ]
+    },
+    {
+      "title": "Великий Гэтсби",
+      "author": "Фрэнсис Скотт Фицджеральд",
+      "aliases": [
+        "The Great Gatsby"
+      ],
+      "authorAliases": [
+        "F. Scott Fitzgerald",
+        "Ф. Скотт Фицджеральд"
+      ],
+      "films": [
+        {
+          "title": "Великий Гэтсби",
+          "year": 1974,
+          "imdb": "tt0071577",
+          "rating": 6.4,
+          "type": "Фильм",
+          "source": "https://www.imdb.com/title/tt0071577/"
+        },
+        {
+          "title": "Великий Гэтсби",
+          "year": 2013,
+          "imdb": "tt1343092",
+          "rating": 7.2,
+          "type": "Фильм",
+          "source": "https://www.imdb.com/title/tt1343092/"
+        }
+      ]
+    },
+    {
+      "title": "Собачье сердце",
+      "author": "Михаил Булгаков",
+      "aliases": [
+        "Heart of a Dog",
+        "Sobachye serdtse"
+      ],
+      "authorAliases": [
+        "Mikhail Bulgakov",
+        "Михаил Афанасьевич Булгаков"
+      ],
+      "films": [
+        {
+          "title": "Собачье сердце",
+          "year": 1988,
+          "imdb": "tt0096126",
+          "rating": 8.5,
+          "type": "Телефильм",
+          "source": "https://www.imdb.com/title/tt0096126/"
+        }
+      ]
+    },
+    {
+      "title": "Английский пациент",
+      "author": "Майкл Ондатже",
+      "aliases": [
+        "The English Patient"
+      ],
+      "authorAliases": [
+        "Michael Ondaatje"
+      ],
+      "films": [
+        {
+          "title": "Английский пациент",
+          "year": 1996,
+          "imdb": "tt0116209",
+          "rating": 7.4,
+          "type": "Фильм",
+          "source": "https://www.imdb.com/title/tt0116209/"
         }
       ]
     }
