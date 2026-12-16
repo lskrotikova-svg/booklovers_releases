@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14T06:00:42Z",
+  "updatedAt": "2026-12-16T06:03:51Z",
   "items": [
     {
       "kind": "releases",
@@ -286,6 +286,36 @@
       "source": "https://ast.ru/book/prekrasnoe-sobytie-chto-zhdet-nas-vseh-892651/",
       "origin": "foreign",
       "dateKind": "release"
+    },
+    {
+      "kind": "releases",
+      "title": "Животное",
+      "author": "Джек Тодд",
+      "country": "Россия",
+      "genre": "Психологический триллер",
+      "theme": "Травма и месть",
+      "reason": "Пережившие жестокую ловушку Джей и Джой пытаются начать новую жизнь, но прошлое возвращает их к зависимости, гневу и желанию отомстить.",
+      "released": "2026-12-15",
+      "publisher": "АСТ",
+      "edition": "Русское издание",
+      "source": "https://ast.ru/news/novinki-nedeli-podarochnaya-bitva-koroley-biografiya-anny-buninoy-i-esse-o-russkom-repe/",
+      "origin": "russian",
+      "dateKind": "featured"
+    },
+    {
+      "kind": "releases",
+      "title": "Остров костей",
+      "author": "Николь Фиорина",
+      "country": "США",
+      "genre": "Тёмная романтика",
+      "theme": "Любовь и утрата",
+      "reason": "Последнее письмо возвращает героиню к воспоминаниям об Острове Костей и ночи, когда двое взрослых ненадолго позволили себе забыть о прошлом.",
+      "released": "2026-12-15",
+      "publisher": "АСТ",
+      "edition": "Переводное издание, твёрдый переплёт",
+      "source": "https://ast.ru/book/ostrov-kostey-893838/",
+      "origin": "foreign",
+      "dateKind": "featured"
     }
   ]
 }
