@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "events": [
     {
       "id": "akhmatova-gart-20261203",
@@ -13,18 +13,6 @@
       "description": "Инсталляция петербургской художницы Александры Гарт. Выставка открывается по запросу: обратитесь к администратору на первом этаже музея. 18+.",
       "admission": "200 ₽; льготный билет — 100 ₽.",
       "source": "https://www.akhmatova.spb.ru/gart"
-    },
-    {
-      "id": "dompisatel-atamanova-20261215",
-      "title": "Ольга Атаманова. «Мне приснилась гитара»",
-      "kind": "Презентация книги",
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "time": "18:00",
-      "venue": "Дом писателя",
-      "address": "Санкт-Петербург, ул. Звенигородская, 22",
-      "description": "Презентация книги поэтессы.",
-      "source": "https://dompisatel.ru/?p=47496"
     },
     {
       "id": "pushkinlib-osamu-20261216",
@@ -124,6 +112,18 @@
       "source": "https://litcenterspb.com/"
     },
     {
+      "id": "dostoevsky-presentation-20261218",
+      "title": "Презентация выставки «Достоевский и Салтыков-Щедрин»",
+      "kind": "Презентация",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "time": "17:00",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Представление выставки о двух русских писателях.",
+      "source": "https://www.md.spb.ru/kalendar_sobytij/?mode=announces"
+    },
+    {
       "id": "dompisatel-popov-20261218",
       "title": "Творческий вечер поэта Е. Попова",
       "kind": "Литературный вечер",
@@ -158,6 +158,18 @@
       "address": "ул. Марата, 72, лит. А",
       "description": "Семейное чтение детских книг, сказок и стихов. 6+.",
       "source": "https://www.pushkinlib.spb.ru/events/"
+    },
+    {
+      "id": "dostoevsky-curator-20261220",
+      "title": "Кураторская экскурсия по выставке «Достоевский и Салтыков-Щедрин»",
+      "kind": "Экскурсия",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "13:00",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Знакомство с литературной выставкой вместе с куратором.",
+      "source": "https://www.md.spb.ru/kalendar_sobytij/?mode=announces"
     },
     {
       "id": "dompisatel-konyaev-20261221",
@@ -277,6 +289,18 @@
       "description": "Чтение стихов Анны Ахматовой, Бориса Пастернака и Иосифа Бродского о Рождестве. 14+.",
       "admission": "800 ₽; предусмотрены льготы.",
       "source": "https://www.akhmatova.spb.ru/v-rozhdestvo-vse-nemnogo-volhvy"
+    },
+    {
+      "id": "dostoevsky-curator-20261224",
+      "title": "Кураторская экскурсия по выставке «Достоевский и Салтыков-Щедрин»",
+      "kind": "Экскурсия",
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "time": "16:00",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Знакомство с литературной выставкой вместе с куратором.",
+      "source": "https://www.md.spb.ru/kalendar_sobytij/?mode=announces"
     },
     {
       "id": "litcenterspb-rsp-20261226",
