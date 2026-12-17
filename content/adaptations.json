@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-16T08:25:40Z",
+  "updatedAt": "2026-12-17T08:24:30Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -666,6 +666,15 @@
           "type": "Фильм",
           "rating": null,
           "source": "https://www.imdb.com/title/tt1181614/"
+        },
+        {
+          "title": "Грозовой перевал",
+          "year": 1939,
+          "type": "Фильм",
+          "imdb": "tt0032145",
+          "rating": 7.5,
+          "detail": "Режиссёр Уильям Уайлер",
+          "source": "https://www.imdb.com/title/tt0032145/"
         }
       ]
     },
@@ -937,6 +946,89 @@
           "rating": 7.4,
           "type": "Фильм",
           "source": "https://www.imdb.com/title/tt0116209/"
+        }
+      ]
+    },
+    {
+      "title": "Братья Карамазовы",
+      "author": "Фёдор Достоевский",
+      "aliases": [
+        "The Brothers Karamazov"
+      ],
+      "authorAliases": [
+        "Фёдор Михайлович Достоевский",
+        "Fyodor Dostoevsky"
+      ],
+      "films": [
+        {
+          "title": "Братья Карамазовы",
+          "year": 1958,
+          "type": "Фильм",
+          "imdb": "tt0051435",
+          "rating": 6.7,
+          "detail": "Режиссёр Ричард Брукс",
+          "source": "https://www.imdb.com/title/tt0051435/"
+        },
+        {
+          "title": "Братья Карамазовы",
+          "year": 1969,
+          "type": "Фильм",
+          "imdb": "tt0062757",
+          "rating": 7.6,
+          "detail": "Советская экранизация Ивана Пырьева; год по IMDb",
+          "source": "https://www.imdb.com/title/tt0062757/"
+        }
+      ]
+    },
+    {
+      "title": "Ребекка",
+      "author": "Дафна Дюморье",
+      "aliases": [
+        "Rebecca"
+      ],
+      "authorAliases": [
+        "Дафна дю Морье",
+        "Daphne du Maurier"
+      ],
+      "films": [
+        {
+          "title": "Ребекка",
+          "year": 1940,
+          "type": "Фильм",
+          "imdb": "tt0032976",
+          "rating": 8,
+          "detail": "Режиссёр Альфред Хичкок",
+          "source": "https://www.imdb.com/title/tt0032976/"
+        },
+        {
+          "title": "Ребекка",
+          "year": 2020,
+          "type": "Фильм",
+          "imdb": "tt2235695",
+          "rating": 6.1,
+          "detail": "Режиссёр Бен Уитли",
+          "source": "https://www.imdb.com/title/tt2235695/"
+        }
+      ]
+    },
+    {
+      "title": "Убить пересмешника",
+      "author": "Харпер Ли",
+      "aliases": [
+        "To Kill a Mockingbird"
+      ],
+      "authorAliases": [
+        "Harper Lee"
+      ],
+      "films": [
+        {
+          "title": "Убить пересмешника",
+          "year": 1962,
+          "type": "Фильм",
+          "imdb": "tt0056592",
+          "rating": 8.2,
+          "detail": "Режиссёр Роберт Маллиган",
+          "source": "https://www.imdb.com/title/tt0056592/"
         }
       ]
     }
