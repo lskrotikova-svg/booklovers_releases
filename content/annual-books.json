@@ -584,20 +584,304 @@
     {
       "id": "guardian",
       "year": 2020,
-      "source": "https://www.theguardian.com/books/bestbooksoftheyear",
+      "source": "https://www.theguardian.com/books/2020/nov/28/best-fiction-of-2020",
       "complete": false,
-      "scope": "Общий архив редакции",
+      "scope": "Художественная литература — выбор Джастин Джордан",
       "type": "editorial",
-      "rows": []
+      "rows": [
+        {
+          "title": "Hamnet",
+          "author": "Maggie O’Farrell",
+          "genre": "Роман",
+          "reason": "Семья Шекспира переживает смерть ребенка."
+        },
+        {
+          "title": "Mayflies",
+          "author": "Andrew O’Hagan",
+          "genre": "Роман",
+          "reason": "Дружба юности проходит испытание временем."
+        },
+        {
+          "title": "Such a Fun Age",
+          "author": "Kiley Reid",
+          "genre": "Роман",
+          "reason": "Инцидент с няней обнажает социальные предрассудки."
+        },
+        {
+          "title": "Exciting Times",
+          "author": "Naoise Dolan",
+          "genre": "Роман",
+          "reason": "Молодая ирландка ищет близости в Гонконге."
+        },
+        {
+          "title": "Shuggie Bain",
+          "author": "Douglas Stuart",
+          "genre": "Роман",
+          "reason": "Мальчик растет рядом с зависимой матерью."
+        },
+        {
+          "title": "The Young Team",
+          "author": "Graeme Armstrong",
+          "genre": "Роман",
+          "reason": "Подростковая жизнь среди шотландских уличных группировок."
+        },
+        {
+          "title": "Rainbow Milk",
+          "author": "Paul Mendez",
+          "genre": "Роман",
+          "reason": "Юноша покидает религиозную общину и ищет себя."
+        },
+        {
+          "title": "Burnt Sugar",
+          "author": "Avni Doshi",
+          "genre": "Роман",
+          "reason": "Дочь переосмысливает отношения с матерью."
+        },
+        {
+          "title": "Real Life",
+          "author": "Brandon Taylor",
+          "genre": "Роман",
+          "reason": "Аспирант сталкивается с отчуждением и одиночеством."
+        },
+        {
+          "title": "The Liar’s Dictionary",
+          "author": "Eley Williams",
+          "genre": "Роман",
+          "reason": "Две судьбы связаны работой над словарем."
+        },
+        {
+          "title": "The Voice in My Ear",
+          "author": "Frances Leviston",
+          "genre": "Рассказы",
+          "reason": "Истории женщин и их семейных отношений."
+        },
+        {
+          "title": "Good Citizens Need Not Fear",
+          "author": "Maria Reva",
+          "genre": "Рассказы",
+          "reason": "Жители украинского дома в эпоху распада СССР."
+        },
+        {
+          "title": "The Bass Rock",
+          "author": "Evie Wyld",
+          "genre": "Роман",
+          "reason": "Судьбы женщин в разных исторических эпохах."
+        },
+        {
+          "title": "Piranesi",
+          "author": "Susanna Clarke",
+          "genre": "Фэнтези",
+          "reason": "Обитатель загадочного дома пытается понять свой мир."
+        }
+      ]
     },
     {
       "id": "guardian",
       "year": 2021,
-      "source": "https://www.theguardian.com/books/bestbooksoftheyear",
-      "complete": false,
-      "scope": "Общий архив редакции",
+      "source": "https://www.theguardian.com/books/2021/dec/04/best-fiction-of-2021",
+      "complete": true,
+      "scope": "Художественная литература — выбор Джастин Джордан",
       "type": "editorial",
-      "rows": []
+      "rows": [
+        {
+          "title": "Beautiful World, Where Are You",
+          "author": "Sally Rooney",
+          "genre": "Роман",
+          "reason": "Дружба и близость на пороге зрелости."
+        },
+        {
+          "title": "The Books of Jacob",
+          "author": "Olga Tokarczuk",
+          "genre": "Роман",
+          "reason": "Историческая панорама религиозного движения XVIII века."
+        },
+        {
+          "title": "Crossroads",
+          "author": "Jonathan Franzen",
+          "genre": "Роман",
+          "reason": "Семейные противоречия в Америке семидесятых."
+        },
+        {
+          "title": "Klara and the Sun",
+          "author": "Kazuo Ishiguro",
+          "genre": "Роман",
+          "reason": "Искусственный интеллект пытается понять человеческую любовь."
+        },
+        {
+          "title": "Palmares",
+          "author": "Gayl Jones",
+          "genre": "Роман",
+          "reason": "Судьба женщины в колониальной Бразилии."
+        },
+        {
+          "title": "The Women of Troy",
+          "author": "Pat Barker",
+          "genre": "Роман",
+          "reason": "Последствия Троянской войны глазами женщин."
+        },
+        {
+          "title": "Oh William!",
+          "author": "Elizabeth Strout",
+          "genre": "Роман",
+          "reason": "Бывшие супруги возвращаются к семейным тайнам."
+        },
+        {
+          "title": "The Book of Form and Emptiness",
+          "author": "Ruth Ozeki",
+          "genre": "Роман",
+          "reason": "Подросток переживает утрату отца."
+        },
+        {
+          "title": "The Magician",
+          "author": "Colm Tóibín",
+          "genre": "Роман",
+          "reason": "Художественная биография Томаса Манна."
+        },
+        {
+          "title": "Harlem Shuffle",
+          "author": "Colson Whitehead",
+          "genre": "Роман",
+          "reason": "Торговец мебелью оказывается связан с преступным миром."
+        },
+        {
+          "title": "Painting Time",
+          "author": "Maylis de Kerangal",
+          "genre": "Роман",
+          "reason": "Молодая художница осваивает искусство декоративной живописи."
+        },
+        {
+          "title": "The Promise",
+          "author": "Damon Galgut",
+          "genre": "Роман",
+          "reason": "История семьи на фоне перемен в Южной Африке."
+        },
+        {
+          "title": "The Fortune Men",
+          "author": "Nadifa Mohamed",
+          "genre": "Роман",
+          "reason": "Судебная несправедливость в послевоенном Кардиффе."
+        },
+        {
+          "title": "Light Perpetual",
+          "author": "Francis Spufford",
+          "genre": "Роман",
+          "reason": "Воображаемые судьбы детей, погибших во время войны."
+        },
+        {
+          "title": "China Room",
+          "author": "Sunjeev Sahota",
+          "genre": "Роман",
+          "reason": "Семейная история двух поколений в Пенджабе."
+        },
+        {
+          "title": "Second Place",
+          "author": "Rachel Cusk",
+          "genre": "Роман",
+          "reason": "Приезд художника нарушает привычную жизнь героини."
+        },
+        {
+          "title": "No One Is Talking About This",
+          "author": "Patricia Lockwood",
+          "genre": "Роман",
+          "reason": "Интернет-повседневность сталкивается с семейной трагедией."
+        },
+        {
+          "title": "Luster",
+          "author": "Raven Leilani",
+          "genre": "Роман",
+          "reason": "Молодая художница ищет свое место в Нью-Йорке."
+        },
+        {
+          "title": "Assembly",
+          "author": "Natasha Brown",
+          "genre": "Роман",
+          "reason": "Карьера и социальные барьеры в современной Британии."
+        },
+        {
+          "title": "The Manningtree Witches",
+          "author": "AK Blakemore",
+          "genre": "Роман",
+          "reason": "Исторический роман о преследовании женщин за колдовство."
+        },
+        {
+          "title": "Keeping the House",
+          "author": "Tice Cin",
+          "genre": "Роман",
+          "reason": "Семейные связи и криминальная среда Лондона."
+        },
+        {
+          "title": "Open Water",
+          "author": "Caleb Azumah Nelson",
+          "genre": "Роман",
+          "reason": "Любовь двух молодых художников."
+        },
+        {
+          "title": "Mrs Death Misses Death",
+          "author": "Salena Godden",
+          "genre": "Роман",
+          "reason": "Аллегорическая история о смертности и творчестве."
+        },
+        {
+          "title": "A Burning",
+          "author": "Megha Majumdar",
+          "genre": "Роман",
+          "reason": "Обвинение в преступлении меняет судьбы трех людей."
+        },
+        {
+          "title": "How to Kidnap the Rich",
+          "author": "Rahul Raina",
+          "genre": "Роман",
+          "reason": "Сатира на богатство и социальное неравенство."
+        },
+        {
+          "title": "Pity the Beast",
+          "author": "Robin McLean",
+          "genre": "Роман",
+          "reason": "Необычный вестерн о мести."
+        },
+        {
+          "title": "Sorrow and Bliss",
+          "author": "Meg Mason",
+          "genre": "Роман",
+          "reason": "Психическое здоровье и сложные семейные отношения."
+        },
+        {
+          "title": "The Hummingbird",
+          "author": "Sandro Veronesi",
+          "genre": "Роман",
+          "reason": "Жизнь мужчины через череду семейных событий."
+        },
+        {
+          "title": "My Phantoms",
+          "author": "Gwendoline Riley",
+          "genre": "Роман",
+          "reason": "Напряженные отношения матери и дочери."
+        },
+        {
+          "title": "Dark Neighbourhood",
+          "author": "Vanessa Onwuemezi",
+          "genre": "Рассказы",
+          "reason": "Экспериментальная короткая проза."
+        },
+        {
+          "title": "English Magic",
+          "author": "Uschi Gatward",
+          "genre": "Рассказы",
+          "reason": "Сборник историй о повседневной жизни."
+        },
+        {
+          "title": "Sterling Karat Gold",
+          "author": "Isabel Waidner",
+          "genre": "Роман",
+          "reason": "Экспериментальный роман о власти и сопротивлении."
+        },
+        {
+          "title": "Burntcoat",
+          "author": "Sarah Hall",
+          "genre": "Роман",
+          "reason": "Скульптор переживает эпидемию и любовную связь."
+        }
+      ]
     },
     {
       "id": "guardian",
@@ -3021,5 +3305,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-16T07:46:09.318Z"
+  "updatedAt": "2026-12-17T07:21:05.516Z"
 }
