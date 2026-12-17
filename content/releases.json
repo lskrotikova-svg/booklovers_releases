@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-16T06:03:51Z",
+  "updatedAt": "2026-12-17T06:02:18Z",
   "items": [
     {
       "kind": "releases",
@@ -316,6 +316,36 @@
       "source": "https://ast.ru/book/ostrov-kostey-893838/",
       "origin": "foreign",
       "dateKind": "featured"
+    },
+    {
+      "kind": "releases",
+      "title": "Дочь крысолова",
+      "author": "Антон Чиж",
+      "country": "Россия",
+      "genre": "Исторический детектив",
+      "theme": "Преступление и тайны прошлого",
+      "reason": "В рождественском Петербурге гибель старой повитухи запускает цепь преступлений, связанных с тайной двадцатилетней давности.",
+      "released": "2026-10-31",
+      "publisher": "Эксмо",
+      "edition": "Электронное издание",
+      "source": "https://eksmo.ru/ebook/doch-krysolova-ITDA74352/",
+      "origin": "russian",
+      "dateKind": "release"
+    },
+    {
+      "kind": "releases",
+      "title": "Ноктикадия",
+      "author": "Кери Лейк",
+      "country": "США",
+      "genre": "Готический роман",
+      "theme": "Тайна и запретная любовь",
+      "reason": "Студентка закрытого университета расследует болезнь, погубившую её мать, и сближается с профессором, который изучает ту же мрачную загадку.",
+      "released": "2026-11-27",
+      "publisher": "Inspiria",
+      "edition": "Электронное издание",
+      "source": "https://eksmo.ru/ebook/noktikadiya-ITDA74955/",
+      "origin": "foreign",
+      "dateKind": "release"
     }
   ]
 }
