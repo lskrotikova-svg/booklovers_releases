@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-17T06:02:18Z",
+  "updatedAt": "2026-12-18T05:59:45Z",
   "items": [
     {
       "kind": "releases",
@@ -344,6 +344,21 @@
       "publisher": "Inspiria",
       "edition": "Электронное издание",
       "source": "https://eksmo.ru/ebook/noktikadiya-ITDA74955/",
+      "origin": "foreign",
+      "dateKind": "release"
+    },
+    {
+      "kind": "releases",
+      "title": "Капитул Дюны",
+      "author": "Фрэнк Герберт",
+      "country": "США",
+      "genre": "Научная фантастика",
+      "theme": "Власть и выживание",
+      "reason": "После уничтожения Арракиса орден Бене Гессерит пытается создать новую Дюну и противостоять силе, захватывающей Старую Империю.",
+      "released": "2026-12-18",
+      "publisher": "АСТ",
+      "edition": "Подарочное переиздание",
+      "source": "https://ast.ru/news/literaturnyy-kalendar-na-dekabr-2026-chto-pochitat-posmotret-i-posetit/",
       "origin": "foreign",
       "dateKind": "release"
     }
