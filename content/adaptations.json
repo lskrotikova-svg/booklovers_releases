@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-17T08:24:30Z",
+  "updatedAt": "2026-12-18T08:38:43Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -617,6 +617,14 @@
           "type": "Фильм",
           "rating": null,
           "source": "https://www.imdb.com/title/tt1781769/"
+        },
+        {
+          "title": "Анна Каренина",
+          "year": 1935,
+          "type": "Фильм",
+          "imdb": "tt0026071",
+          "rating": 7,
+          "source": "https://www.imdb.com/title/tt0026071/"
         }
       ]
     },
@@ -1029,6 +1037,80 @@
           "rating": 8.2,
           "detail": "Режиссёр Роберт Маллиган",
           "source": "https://www.imdb.com/title/tt0056592/"
+        }
+      ]
+    },
+    {
+      "title": "Обломов",
+      "author": "Иван Гончаров",
+      "aliases": [
+        "Oblomov"
+      ],
+      "authorAliases": [
+        "Иван Александрович Гончаров",
+        "Ivan Goncharov"
+      ],
+      "films": [
+        {
+          "title": "Несколько дней из жизни И. И. Обломова",
+          "year": 1979,
+          "type": "Фильм",
+          "imdb": "tt0079619",
+          "rating": 7.6,
+          "source": "https://www.mosfilm.ru/cinema/films/neskolko-dney-iz-zhizni-i-i-oblomova/",
+          "detail": "Год по каталогу Мосфильма — 1979; IMDb указывает 1980."
+        }
+      ]
+    },
+    {
+      "title": "Маленькие женщины",
+      "author": "Луиза Мэй Олкотт",
+      "aliases": [
+        "Little Women"
+      ],
+      "authorAliases": [
+        "Louisa May Alcott",
+        "Луиза Мей Олкотт"
+      ],
+      "films": [
+        {
+          "title": "Маленькие женщины",
+          "year": 1994,
+          "type": "Фильм",
+          "imdb": "tt0110367",
+          "rating": 7.3,
+          "source": "https://www.imdb.com/title/tt0110367/"
+        },
+        {
+          "title": "Маленькие женщины",
+          "year": 2019,
+          "type": "Фильм",
+          "imdb": "tt3281548",
+          "rating": 7.7,
+          "source": "https://www.imdb.com/title/tt3281548/",
+          "detail": "По роману и другим текстам Луизы Мэй Олкотт."
+        }
+      ]
+    },
+    {
+      "title": "Комната с видом",
+      "author": "Эдвард Морган Форстер",
+      "aliases": [
+        "A Room with a View"
+      ],
+      "authorAliases": [
+        "E. M. Forster",
+        "Э. М. Форстер"
+      ],
+      "films": [
+        {
+          "title": "Комната с видом",
+          "year": 1986,
+          "type": "Фильм",
+          "imdb": "tt0091867",
+          "rating": 7.2,
+          "source": "https://www.imdb.com/title/tt0091867/",
+          "detail": "Год по IMDb; американский прокат — 1986."
         }
       ]
     }
