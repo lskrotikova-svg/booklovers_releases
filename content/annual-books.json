@@ -1882,10 +1882,92 @@
       "id": "afisha",
       "year": 2024,
       "source": "https://daily.afisha.ru/culture/28381-11-luchshih-knig-2024-goda-vybor-bogdanovoy-polyarinova-vagner-i-drugih-pisateley/",
-      "complete": false,
-      "scope": "Выбор писателей",
+      "complete": true,
+      "scope": "11 книг — выбор приглашённых писателей, 16 декабря 2024",
       "type": "editorial",
-      "rows": []
+      "rows": [
+        {
+          "title": "В тайниках памяти",
+          "author": "Мохамед Мбугар Сарр",
+          "genre": "Роман",
+          "reason": "Поиски исчезнувшего литератора ведут к истории колониализма.",
+          "ruAvailable": true,
+          "original": "La plus secrète mémoire des hommes",
+          "originalAuthor": "Mohamed Mbougar Sarr"
+        },
+        {
+          "title": "Когната",
+          "author": "Алексей Сальников",
+          "genre": "Фэнтези",
+          "reason": "Дети пытаются найти общий язык после войны двух миров.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Доска Дионисия",
+          "author": "Алексей Смирнов фон Раух",
+          "genre": "Роман",
+          "reason": "Искусствовед разыскивает старинную икону.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Как слышно",
+          "author": "Артем Роганов",
+          "genre": "Роман",
+          "reason": "Отношения людей с несовпадающими убеждениями во время пандемии.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Тоннель",
+          "author": "Яна Вагнер",
+          "genre": "Триллер",
+          "reason": "Автомобилисты оказываются в замкнутом пространстве под рекой.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Грибные места",
+          "author": "Дарья Трайден",
+          "genre": "Проза",
+          "reason": "Обретение дома и близости вопреки пережитому насилию.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Скоро Москва",
+          "author": "Анна Шипилова",
+          "genre": "Рассказы",
+          "reason": "Мозаика человеческих судеб и российской повседневности.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Коза торопится в лес",
+          "author": "Эльза Гильдина",
+          "genre": "Роман",
+          "reason": "Взросление девочки в Башкирии девяностых.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Бей. Беги. Замри",
+          "author": "Валери Тонг Куонг",
+          "genre": "Психологический роман",
+          "reason": "Арест сына заставляет мать переосмыслить собственное прошлое.",
+          "ruAvailable": true,
+          "original": "Un tesson d’éternité",
+          "originalAuthor": "Valérie Tong Cuong"
+        },
+        {
+          "title": "Волков-блюз",
+          "author": "Эльдар Сафин",
+          "genre": "Антиутопия",
+          "reason": "Фантастический роман об устройстве неблагополучного общества.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Всем Иран. Парадоксы жизни в автократии под санкциями",
+          "author": "Никита Смагин",
+          "genre": "Нон-фикшен",
+          "reason": "Повседневность современного Ирана и её противоречия.",
+          "ruAvailable": true
+        }
+      ]
     },
     {
       "id": "afisha",
@@ -3305,5 +3387,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-17T07:21:05.516Z"
+  "updatedAt": "2026-12-19T07:23:47.562Z"
 }
