@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T08:38:43Z",
+  "updatedAt": "2026-12-19T08:51:48Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -1111,6 +1111,85 @@
           "rating": 7.2,
           "source": "https://www.imdb.com/title/tt0091867/",
           "detail": "Год по IMDb; американский прокат — 1986."
+        }
+      ]
+    },
+    {
+      "title": "Процесс",
+      "author": "Франц Кафка",
+      "aliases": [
+        "Der Prozess",
+        "Der Prozeß",
+        "The Trial"
+      ],
+      "authorAliases": [
+        "Franz Kafka"
+      ],
+      "films": [
+        {
+          "title": "Процесс",
+          "year": 1962,
+          "type": "Фильм",
+          "imdb": "tt0057427",
+          "rating": 7.6,
+          "detail": "Режиссёр Орсон Уэллс",
+          "source": "https://www.imdb.com/title/tt0057427/"
+        },
+        {
+          "title": "Процесс",
+          "year": 1993,
+          "type": "Фильм",
+          "imdb": "tt0108388",
+          "rating": 6,
+          "detail": "Сценарий Гарольда Пинтера",
+          "source": "https://www.imdb.com/title/tt0108388/"
+        }
+      ]
+    },
+    {
+      "title": "Дама с собачкой",
+      "author": "Антон Чехов",
+      "aliases": [
+        "The Lady with the Dog",
+        "The Lady with the Little Dog"
+      ],
+      "authorAliases": [
+        "Антон Павлович Чехов",
+        "Anton Chekhov"
+      ],
+      "films": [
+        {
+          "title": "Дама с собачкой",
+          "year": 1960,
+          "type": "Фильм",
+          "imdb": "tt0053746",
+          "rating": 7.3,
+          "detail": "Режиссёр Иосиф Хейфиц",
+          "source": "https://www.imdb.com/title/tt0053746/"
+        }
+      ]
+    },
+    {
+      "title": "Узорный покров",
+      "author": "Сомерсет Моэм",
+      "aliases": [
+        "The Painted Veil",
+        "Разрисованная вуаль"
+      ],
+      "authorAliases": [
+        "Уильям Сомерсет Моэм",
+        "W. Somerset Maugham",
+        "William Somerset Maugham"
+      ],
+      "films": [
+        {
+          "title": "Разрисованная вуаль",
+          "year": 2006,
+          "type": "Фильм",
+          "imdb": "tt0446755",
+          "rating": 7.4,
+          "detail": "Режиссёр Джон Карран",
+          "source": "https://www.imdb.com/title/tt0446755/"
         }
       ]
     }
