@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "events": [
     {
       "id": "akhmatova-gart-20261203",
@@ -39,42 +39,6 @@
       "admission": "Вход на ярмарку свободный"
     },
     {
-      "id": "pushkinlib-christmas-reading-20261219",
-      "title": "Рождественские чтения",
-      "kind": "Литературная встреча",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "time": "16:00",
-      "venue": "Библиотека «Семья и книга»",
-      "address": "ул. Маяковского, 27, лит. А",
-      "description": "Чтение праздничной истории и творческое занятие. 6+.",
-      "source": "https://www.pushkinlib.spb.ru/events/"
-    },
-    {
-      "id": "akhmatova-christmas-chest-20261219",
-      "title": "Рождественский сундук",
-      "kind": "Литературное занятие",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "time": "16:00",
-      "venue": "Музей Анны Ахматовой в Фонтанном Доме",
-      "address": "Санкт-Петербург, Литейный пр., 53",
-      "description": "Семейное занятие с чтением зимних стихотворений и мастер-классом.",
-      "source": "https://www.akhmatova.spb.ru/afisha"
-    },
-    {
-      "id": "pushkinlib-fireplace-20261219",
-      "title": "Читаем у камина",
-      "kind": "Литературная встреча",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "time": "17:00",
-      "venue": "Детская библиотека истории и культуры Петербурга",
-      "address": "ул. Марата, 72, лит. А",
-      "description": "Семейное чтение детских книг, сказок и стихов. 6+.",
-      "source": "https://www.pushkinlib.spb.ru/events/"
-    },
-    {
       "id": "dostoevsky-curator-20261220",
       "title": "Кураторская экскурсия по выставке «Достоевский и Салтыков-Щедрин»",
       "kind": "Экскурсия",
@@ -85,6 +49,18 @@
       "address": "Санкт-Петербург, Кузнечный пер., 5/2",
       "description": "Знакомство с литературной выставкой вместе с куратором.",
       "source": "https://www.md.spb.ru/kalendar_sobytij/?mode=announces"
+    },
+    {
+      "id": "dostoevsky-life-20261220-1500",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "15:00",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Сборная экскурсия о биографии и литературном наследии писателя.",
+      "source": "https://www.md.spb.ru/posetitelyam/ekskursii/sbornye_ekskursii/raspisanie_sbornyh_ekskursij/"
     },
     {
       "id": "zoshchenko-texts-20261220",
@@ -134,6 +110,18 @@
       "description": "Двухчасовая игровая программа по мотивам «Одиссеи» Гомера со спектаклем; 6+. Для групп — запись по адресу excurs@akhmatova.spb.ru.",
       "admission": "После 1 декабря: взрослый билет — 1 200 ₽, детский — 2 000 ₽.",
       "source": "https://www.akhmatova.spb.ru/doplyt-do-itaki"
+    },
+    {
+      "id": "dostoevsky-life-20261222-1400",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "time": "14:00",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Сборная экскурсия о биографии и литературном наследии писателя.",
+      "source": "https://www.md.spb.ru/posetitelyam/ekskursii/sbornye_ekskursii/raspisanie_sbornyh_ekskursij/"
     },
     {
       "id": "sptl-service-20261222",
