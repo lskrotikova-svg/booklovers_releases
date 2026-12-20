@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19T08:51:48Z",
+  "updatedAt": "2026-12-20T08:09:31Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -1190,6 +1190,67 @@
           "rating": 7.4,
           "detail": "Режиссёр Джон Карран",
           "source": "https://www.imdb.com/title/tt0446755/"
+        }
+      ]
+    },
+    {
+      "title": "Гроздья гнева",
+      "author": "Джон Стейнбек",
+      "aliases": [
+        "The Grapes of Wrath"
+      ],
+      "authorAliases": [
+        "John Steinbeck"
+      ],
+      "films": [
+        {
+          "title": "Гроздья гнева",
+          "year": 1940,
+          "type": "Фильм",
+          "imdb": "tt0032551",
+          "rating": 8.1,
+          "source": "https://www.imdb.com/title/tt0032551/"
+        }
+      ]
+    },
+    {
+      "title": "Вишнёвый сад",
+      "author": "Антон Чехов",
+      "aliases": [
+        "The Cherry Orchard",
+        "Вишневый сад"
+      ],
+      "authorAliases": [
+        "Anton Chekhov"
+      ],
+      "films": [
+        {
+          "title": "Вишнёвый сад",
+          "year": 1999,
+          "type": "Фильм",
+          "imdb": "tt0144134",
+          "rating": 6.3,
+          "source": "https://www.imdb.com/title/tt0144134/"
+        }
+      ]
+    },
+    {
+      "title": "Поездка в Индию",
+      "author": "Эдвард Морган Форстер",
+      "aliases": [
+        "A Passage to India"
+      ],
+      "authorAliases": [
+        "E. M. Forster"
+      ],
+      "films": [
+        {
+          "title": "Поездка в Индию",
+          "year": 1984,
+          "type": "Фильм",
+          "imdb": "tt0087892",
+          "rating": 7.3,
+          "source": "https://www.imdb.com/title/tt0087892/"
         }
       ]
     }
