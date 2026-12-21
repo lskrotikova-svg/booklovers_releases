@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "events": [
     {
       "id": "akhmatova-gart-20261203",
@@ -25,54 +25,6 @@
       "description": "Выставка о Владимире Дале, истории русского языка и создании Толкового словаря.",
       "source": "https://www.gov.spb.ru/gov/otrasl/c_culture/announces/51172/",
       "admission": "Вход свободный"
-    },
-    {
-      "id": "sevcable-razvorot-20261219",
-      "title": "Книжный фестиваль «Разворот»",
-      "kind": "Фестиваль",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "venue": "Севкабель Порт, лекторий’порт",
-      "address": "Санкт-Петербург, Кожевенная линия, 40",
-      "description": "Ярмарка независимых издательств, презентации книг и дискуссии о памяти, дневниках и автофикшне.",
-      "source": "https://sevcableport.ru/afisha/razvorot-2/",
-      "admission": "Вход на ярмарку свободный"
-    },
-    {
-      "id": "dostoevsky-curator-20261220",
-      "title": "Кураторская экскурсия по выставке «Достоевский и Салтыков-Щедрин»",
-      "kind": "Экскурсия",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "time": "13:00",
-      "venue": "Музей Достоевского",
-      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
-      "description": "Знакомство с литературной выставкой вместе с куратором.",
-      "source": "https://www.md.spb.ru/kalendar_sobytij/?mode=announces"
-    },
-    {
-      "id": "dostoevsky-life-20261220-1500",
-      "title": "Жизнь и творчество Ф. М. Достоевского",
-      "kind": "Экскурсия",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "time": "15:00",
-      "venue": "Музей Достоевского",
-      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
-      "description": "Сборная экскурсия о биографии и литературном наследии писателя.",
-      "source": "https://www.md.spb.ru/posetitelyam/ekskursii/sbornye_ekskursii/raspisanie_sbornyh_ekskursij/"
-    },
-    {
-      "id": "zoshchenko-texts-20261220",
-      "title": "Литературные встречи «ТексТы»: «В канун Рождества»",
-      "kind": "Книжный клуб",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "venue": "Центральная библиотека имени М. М. Зощенко",
-      "address": "Санкт-Петербург, Сестрорецк, ул. Токарева, 7",
-      "description": "Обсуждение книги Розамунды Пилчер.",
-      "source": "https://cbs-kurort.kurort.gov.spb.ru/sobitiya/events?filter_category=35&filter_from=2026-12-18",
-      "time": "16:00"
     },
     {
       "id": "dompisatel-konyaev-20261221",
@@ -207,6 +159,18 @@
       "source": "https://md.spb.ru/obuchenie_i_obrazovanie/lekcii/"
     },
     {
+      "id": "dompisatel-turkish-20261223",
+      "title": "Вечер современной турецкой литературы",
+      "kind": "Литературная встреча",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "time": "18:30",
+      "venue": "Дом писателя",
+      "address": "Санкт-Петербург, ул. Звенигородская, 22",
+      "description": "Выступление филолога и переводчика А. Аврутиной.",
+      "source": "https://dompisatel.ru/?p=47496"
+    },
+    {
       "id": "litcenterspb-blue-giraffe-20261224",
       "title": "«Синий жираф»",
       "kind": "Литературный клуб",
@@ -268,6 +232,18 @@
       "source": "https://www.akhmatova.spb.ru/afisha"
     },
     {
+      "id": "dompisatel-prose-20261225",
+      "title": "Мастерская молодых прозаиков и драматургов",
+      "kind": "Литературная встреча",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "time": "18:00",
+      "venue": "Дом писателя",
+      "address": "Санкт-Петербург, ул. Звенигородская, 22",
+      "description": "Чтение и обсуждение новых произведений.",
+      "source": "https://dompisatel.ru/?p=47496"
+    },
+    {
       "id": "litcenterspb-rsp-20261226",
       "title": "Стихи.ру / Проза.ру: региональные отделения РСП",
       "kind": "Литературный клуб",
@@ -290,6 +266,83 @@
       "address": "Санкт-Петербург, Литейный пр., 53",
       "description": "Тематическая экскурсия по мемориальной квартире Пуниных — Ахматовой.",
       "source": "https://www.akhmatova.spb.ru/afisha"
+    },
+    {
+      "id": "dompisatel-debate-20261228",
+      "title": "Литературный диспут-клуб XL",
+      "kind": "Литературная встреча",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "time": "19:00",
+      "venue": "Дом писателя",
+      "address": "Санкт-Петербург, ул. Звенигородская, 22",
+      "description": "Встреча клуба под руководством Е. Антипова.",
+      "source": "https://dompisatel.ru/?p=47496"
+    },
+    {
+      "id": "dostoevsky-curator-20270104",
+      "title": "Кураторская экскурсия по выставке «Достоевский и Салтыков-Щедрин»",
+      "kind": "Экскурсия",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "time": "15:30",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "О творческих и биографических пересечениях двух писателей.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Kuratorskaya_ekskursiya_po_vystavke_Dostoevskij_i_SaltykovSCHedrin_1949/",
+      "admission": "500 ₽"
+    },
+    {
+      "id": "dostoevsky-curator-20270105",
+      "title": "Кураторская экскурсия по выставке «Достоевский и Салтыков-Щедрин»",
+      "kind": "Экскурсия",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "time": "16:30",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "О творческих и биографических пересечениях двух писателей.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Kuratorskaya_ekskursiya_po_vystavke_Dostoevskij_i_SaltykovSCHedrin_1949/",
+      "admission": "500 ₽"
+    },
+    {
+      "id": "dostoevsky-curator-20270106",
+      "title": "Кураторская экскурсия по выставке «Достоевский и Салтыков-Щедрин»",
+      "kind": "Экскурсия",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "time": "13:30",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "О творческих и биографических пересечениях двух писателей.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Kuratorskaya_ekskursiya_po_vystavke_Dostoevskij_i_SaltykovSCHedrin_1949/",
+      "admission": "500 ₽"
+    },
+    {
+      "id": "dostoevsky-curator-20270109",
+      "title": "Кураторская экскурсия по выставке «Достоевский и Салтыков-Щедрин»",
+      "kind": "Экскурсия",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "time": "16:30",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "О творческих и биографических пересечениях двух писателей.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Kuratorskaya_ekskursiya_po_vystavke_Dostoevskij_i_SaltykovSCHedrin_1949/",
+      "admission": "500 ₽"
+    },
+    {
+      "id": "dostoevsky-curator-20270110",
+      "title": "Кураторская экскурсия по выставке «Достоевский и Салтыков-Щедрин»",
+      "kind": "Экскурсия",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "time": "16:30",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "О творческих и биографических пересечениях двух писателей.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Kuratorskaya_ekskursiya_po_vystavke_Dostoevskij_i_SaltykovSCHedrin_1949/",
+      "admission": "500 ₽"
     },
     {
       "id": "litcenterspb-poetic-crossroads-20270111",
