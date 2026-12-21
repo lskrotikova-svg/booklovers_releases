@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T08:09:31Z",
+  "updatedAt": "2026-12-21T08:21:47.823Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -1190,6 +1190,15 @@
           "rating": 7.4,
           "detail": "Режиссёр Джон Карран",
           "source": "https://www.imdb.com/title/tt0446755/"
+        },
+        {
+          "title": "The Painted Veil",
+          "year": 1934,
+          "type": "Фильм",
+          "imdb": "tt0025617",
+          "rating": 6.5,
+          "source": "https://catalog.afi.com/Film/7236-THE-PAINTED-VEIL",
+          "detail": "Ричард Болеславский; Грета Гарбо"
         }
       ]
     },
@@ -1251,6 +1260,59 @@
           "imdb": "tt0087892",
           "rating": 7.3,
           "source": "https://www.imdb.com/title/tt0087892/"
+        }
+      ]
+    },
+    {
+      "title": "Идиот",
+      "author": "Фёдор Достоевский",
+      "aliases": [
+        "The Idiot"
+      ],
+      "authorAliases": [
+        "Фёдор Михайлович Достоевский",
+        "Fyodor Dostoevsky"
+      ],
+      "films": [
+        {
+          "title": "Идиот (Настасья Филипповна)",
+          "year": 1958,
+          "type": "Фильм по части романа",
+          "imdb": "tt0051762",
+          "rating": 7.5,
+          "source": "https://mosfilm.ru/cinema/films/idiot-nastasya-filippovna/",
+          "detail": "Иван Пырьев; первая часть романа"
+        },
+        {
+          "title": "Идиот",
+          "year": 1951,
+          "type": "Фильм по мотивам",
+          "imdb": "tt0043614",
+          "rating": 7.1,
+          "source": "https://www.imdb.com/title/tt0043614/",
+          "detail": "Hakuchi; Акира Куросава, действие перенесено в Японию"
+        }
+      ]
+    },
+    {
+      "title": "Говардс-Энд",
+      "author": "Эдвард Морган Форстер",
+      "aliases": [
+        "Howards End"
+      ],
+      "authorAliases": [
+        "E. M. Forster",
+        "Edward Morgan Forster"
+      ],
+      "films": [
+        {
+          "title": "Говардс-Энд",
+          "year": 1992,
+          "type": "Фильм",
+          "imdb": "tt0104454",
+          "rating": 7.3,
+          "source": "https://www.criterion.com/films/1515-howards-end",
+          "detail": "Джеймс Айвори"
         }
       ]
     }
