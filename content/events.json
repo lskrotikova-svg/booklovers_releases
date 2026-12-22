@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "events": [
     {
       "id": "akhmatova-gart-20261203",
@@ -25,31 +25,6 @@
       "description": "Выставка о Владимире Дале, истории русского языка и создании Толкового словаря.",
       "source": "https://www.gov.spb.ru/gov/otrasl/c_culture/announces/51172/",
       "admission": "Вход свободный"
-    },
-    {
-      "id": "dompisatel-konyaev-20261221",
-      "title": "Вечер памяти Николая Коняева",
-      "kind": "Литературно-музыкальный вечер",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "time": "18:00",
-      "venue": "Дом писателя",
-      "address": "Санкт-Петербург, ул. Звенигородская, 22",
-      "description": "Представление сборника «Просто жить», чтение стихов и музыкальная программа.",
-      "source": "https://dompisatel.ru/?p=47769",
-      "admission": "Вход свободный."
-    },
-    {
-      "id": "litcenterspb-lis-20261221",
-      "title": "Студия «Л.И.С.»",
-      "kind": "Литературный клуб",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "venue": "Центр современной литературы и книги на Васильевском",
-      "address": "Санкт-Петербург, набережная Макарова, 10",
-      "description": "Литературная студия СПСЛ, руководитель Андрей Демьяненко.",
-      "source": "https://litcenterspb.com/",
-      "time": "18:00"
     },
     {
       "id": "akhmatova-itaka-20261222",
@@ -89,6 +64,18 @@
       "admission": "По предварительной регистрации"
     },
     {
+      "id": "domknigi-belkin-20261222",
+      "title": "Презентация «Повестей Белкина» с Александром Трауготом",
+      "kind": "Презентация книги",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "venue": "Дом книги",
+      "address": "Санкт-Петербург, Невский пр., 28",
+      "description": "Встреча, посвящённая изданию повестей Пушкина.",
+      "source": "https://dk-spb.ru/",
+      "time": "19:00"
+    },
+    {
       "id": "akhmatova-children-20261223",
       "title": "«Люди все бывают дети»",
       "kind": "Игровая выставка и спектакль",
@@ -113,17 +100,6 @@
       "source": "https://md.spb.ru/posetitelyam/muzej__detyam/rozhdestvenskie_istorii_v_dome_dostoevskogo/"
     },
     {
-      "id": "litcenterspb-two-wednesdays-20261223",
-      "title": "КМЛ «Две среды»",
-      "kind": "Литературный клуб",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "venue": "Центр современной литературы и книги на Васильевском",
-      "address": "Санкт-Петербург, набережная Макарова, 10",
-      "description": "Литературный клуб под руководством Светланы Ниловой.",
-      "source": "https://litcenterspb.com/"
-    },
-    {
       "id": "litcenterspb-poetry-workshop-20261223",
       "title": "Поэтическая мастерская СПСЛ",
       "kind": "Литературный клуб",
@@ -132,6 +108,17 @@
       "venue": "Центр современной литературы и книги на Васильевском",
       "address": "Санкт-Петербург, набережная Макарова, 10",
       "description": "Мастерская под руководством Юрия Романова.",
+      "source": "https://litcenterspb.com/"
+    },
+    {
+      "id": "litcenterspb-two-wednesdays-20261223",
+      "title": "КМЛ «Две среды»",
+      "kind": "Литературный клуб",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "venue": "Центр современной литературы и книги на Васильевском",
+      "address": "Санкт-Петербург, набережная Макарова, 10",
+      "description": "Литературный клуб под руководством Светланы Ниловой.",
       "source": "https://litcenterspb.com/"
     },
     {
@@ -220,6 +207,18 @@
       "admission": "Вход свободный"
     },
     {
+      "id": "domknigi-vyazemsky-20261224",
+      "title": "Презентация книги Юрия Вяземского «Умники и умницы. Поговорим о России (в вопросах и ответах)»",
+      "kind": "Презентация книги",
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "venue": "Дом книги",
+      "address": "Санкт-Петербург, Невский пр., 28",
+      "description": "Презентация книги Юрия Вяземского.",
+      "source": "https://dk-spb.ru/",
+      "time": "19:00"
+    },
+    {
       "id": "akhmatova-diagonal-20261225",
       "title": "«Вы напишете о нас наискосок…»",
       "kind": "Экскурсия",
@@ -280,6 +279,90 @@
       "source": "https://dompisatel.ru/?p=47496"
     },
     {
+      "id": "dostoevsky-life-20270103-1300",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "13:00"
+    },
+    {
+      "id": "dostoevsky-eve-20270103",
+      "title": "Был канун Рождества",
+      "kind": "Экскурсия",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Тематическая экскурсия в зимние праздники.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "14:00"
+    },
+    {
+      "id": "dostoevsky-life-20270103-1500",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "15:00"
+    },
+    {
+      "id": "dostoevsky-life-20270103-1600",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "16:00"
+    },
+    {
+      "id": "dostoevsky-life-20270104-1300",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "13:00"
+    },
+    {
+      "id": "dostoevsky-eve-20270104",
+      "title": "Был канун Рождества",
+      "kind": "Экскурсия",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Тематическая экскурсия в зимние праздники.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "14:00"
+    },
+    {
+      "id": "dostoevsky-life-20270104-1500",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "15:00"
+    },
+    {
       "id": "dostoevsky-curator-20270104",
       "title": "Кураторская экскурсия по выставке «Достоевский и Салтыков-Щедрин»",
       "kind": "Экскурсия",
@@ -291,6 +374,54 @@
       "description": "О творческих и биографических пересечениях двух писателей.",
       "source": "https://md.spb.ru/kalendar_sobytij/Kuratorskaya_ekskursiya_po_vystavke_Dostoevskij_i_SaltykovSCHedrin_1949/",
       "admission": "500 ₽"
+    },
+    {
+      "id": "dostoevsky-life-20270105-1300",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "13:00"
+    },
+    {
+      "id": "dostoevsky-eve-20270105",
+      "title": "Был канун Рождества",
+      "kind": "Экскурсия",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Тематическая экскурсия в зимние праздники.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "14:00"
+    },
+    {
+      "id": "dostoevsky-life-20270105-1500",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "15:00"
+    },
+    {
+      "id": "dostoevsky-life-20270105-1600",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "16:00"
     },
     {
       "id": "dostoevsky-curator-20270105",
@@ -306,6 +437,30 @@
       "admission": "500 ₽"
     },
     {
+      "id": "dostoevsky-life-20270106-1200",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "12:00"
+    },
+    {
+      "id": "dostoevsky-life-20270106-1300",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "13:00"
+    },
+    {
       "id": "dostoevsky-curator-20270106",
       "title": "Кураторская экскурсия по выставке «Достоевский и Салтыков-Щедрин»",
       "kind": "Экскурсия",
@@ -319,6 +474,126 @@
       "admission": "500 ₽"
     },
     {
+      "id": "dostoevsky-life-20270106-1400",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "14:00"
+    },
+    {
+      "id": "dostoevsky-life-20270106-1500",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "15:00"
+    },
+    {
+      "id": "dostoevsky-life-20270106-1600",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "16:00"
+    },
+    {
+      "id": "dostoevsky-life-20270108-1300",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "13:00"
+    },
+    {
+      "id": "dostoevsky-life-20270108-1430",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "14:30"
+    },
+    {
+      "id": "dostoevsky-life-20270108-1530",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "15:30"
+    },
+    {
+      "id": "dostoevsky-life-20270109-1300",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "13:00"
+    },
+    {
+      "id": "dostoevsky-life-20270109-1400",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "14:00"
+    },
+    {
+      "id": "dostoevsky-life-20270109-1500",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "15:00"
+    },
+    {
+      "id": "dostoevsky-life-20270109-1600",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "16:00"
+    },
+    {
       "id": "dostoevsky-curator-20270109",
       "title": "Кураторская экскурсия по выставке «Достоевский и Салтыков-Щедрин»",
       "kind": "Экскурсия",
@@ -330,6 +605,66 @@
       "description": "О творческих и биографических пересечениях двух писателей.",
       "source": "https://md.spb.ru/kalendar_sobytij/Kuratorskaya_ekskursiya_po_vystavke_Dostoevskij_i_SaltykovSCHedrin_1949/",
       "admission": "500 ₽"
+    },
+    {
+      "id": "dostoevsky-life-20270110-1200",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "12:00"
+    },
+    {
+      "id": "dostoevsky-life-20270110-1300",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "13:00"
+    },
+    {
+      "id": "dostoevsky-life-20270110-1400",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "14:00"
+    },
+    {
+      "id": "dostoevsky-life-20270110-1500",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "15:00"
+    },
+    {
+      "id": "dostoevsky-life-20270110-1600",
+      "title": "Жизнь и творчество Ф. М. Достоевского",
+      "kind": "Экскурсия",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "venue": "Музей Достоевского",
+      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
+      "description": "Литературная экскурсия по музею писателя.",
+      "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
+      "time": "16:00"
     },
     {
       "id": "dostoevsky-curator-20270110",
@@ -420,6 +755,19 @@
       "source": "https://litcenterspb.com/семинары-и-мастер-классы/курсы-лит/"
     },
     {
+      "id": "pushkinlib-17-1500-202701",
+      "title": "Книги на блокадной полке",
+      "kind": "Литературная встреча",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "venue": "Центральная детская библиотека имени А. С. Пушкина",
+      "address": "Санкт-Петербург, Большая Морская ул., 33",
+      "description": "История библиотек осаждённого Ленинграда и чтение для детей от 6 лет.",
+      "source": "https://www.pushkinlib.spb.ru/news/knigi-moye-spasenie-detskaya-pushkinka-p_20261221/",
+      "time": "15:00",
+      "admission": "По предварительной записи"
+    },
+    {
       "id": "litcenterspb-meridian-20270117",
       "title": "Клуб «Меридиан»",
       "kind": "Литературно-поэтический клуб",
@@ -496,6 +844,19 @@
       "source": "https://nevcbs.spb.ru/afisha/vstrecha-knizhnyj-vecher-s-nikolaem-cybom/"
     },
     {
+      "id": "pushkinlib-21-1800-202701",
+      "title": "Блокада в печатных изданиях и фотографиях",
+      "kind": "Литературная встреча",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "venue": "Центральная детская библиотека имени А. С. Пушкина",
+      "address": "Санкт-Петербург, Большая Морская ул., 33",
+      "description": "Встреча с исследователями и библиофилами об изданиях военных лет. 16+.",
+      "source": "https://www.pushkinlib.spb.ru/news/knigi-moye-spasenie-detskaya-pushkinka-p_20261221/",
+      "time": "18:00",
+      "admission": "По предварительной записи"
+    },
+    {
       "id": "akhmatova-gilgamesh-20270122",
       "title": "Интерактивная программа «А Гильгамеш выйдет?»",
       "kind": "Литературная интерактивная программа",
@@ -507,6 +868,19 @@
       "description": "Взрослая программа на выставке о шумерском эпосе: археологическая игра, клинопись и разговор о Гильгамеше. 14+.",
       "admission": "900 ₽; льготный билет — 400 ₽.",
       "source": "https://www.akhmatova.spb.ru/a-gilgamesh-vyidet-programma"
+    },
+    {
+      "id": "pushkinlib-24-1330-202701",
+      "title": "Блокада: страницы памяти",
+      "kind": "Литературная встреча",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "venue": "Центральная детская библиотека имени А. С. Пушкина",
+      "address": "Санкт-Петербург, Большая Морская ул., 33",
+      "description": "Историческое занятие с документами и печатными изданиями. 6+.",
+      "source": "https://www.pushkinlib.spb.ru/news/knigi-moye-spasenie-detskaya-pushkinka-p_20261221/",
+      "time": "13:30",
+      "admission": "По предварительной записи"
     },
     {
       "id": "akhmatova-gilgamesh-20270125",
@@ -569,6 +943,32 @@
       "description": "Взрослая программа на выставке о шумерском эпосе: археологическая игра, клинопись и разговор о Гильгамеше. 14+.",
       "admission": "900 ₽; льготный билет — 400 ₽.",
       "source": "https://www.akhmatova.spb.ru/a-gilgamesh-vyidet-programma"
+    },
+    {
+      "id": "pushkinlib-30-1330-202701",
+      "title": "Блокада: страницы памяти",
+      "kind": "Литературная встреча",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "venue": "Центральная детская библиотека имени А. С. Пушкина",
+      "address": "Санкт-Петербург, Большая Морская ул., 33",
+      "description": "Историческое занятие с документами и печатными изданиями. 6+.",
+      "source": "https://www.pushkinlib.spb.ru/news/knigi-moye-spasenie-detskaya-pushkinka-p_20261221/",
+      "time": "13:30",
+      "admission": "По предварительной записи"
+    },
+    {
+      "id": "pushkinlib-30-1600-202701",
+      "title": "Последний кот в сапогах: сказка или быль?",
+      "kind": "Литературная встреча",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "venue": "Центральная детская библиотека имени А. С. Пушкина",
+      "address": "Санкт-Петербург, Большая Морская ул., 33",
+      "description": "Чтение книги Ольги Батлер и творческое занятие. 6+.",
+      "source": "https://www.pushkinlib.spb.ru/news/knigi-moye-spasenie-detskaya-pushkinka-p_20261221/",
+      "time": "16:00",
+      "admission": "По предварительной записи"
     },
     {
       "id": "litcenterspb-meridian-20270131",
