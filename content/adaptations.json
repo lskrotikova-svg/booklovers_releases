@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T08:21:47.823Z",
+  "updatedAt": "2026-12-22T08:53:21Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -290,12 +290,16 @@
           "year": 1993,
           "imdb": "tt0107943",
           "rating": 7.8,
-          "type": "Фильм"
+          "type": "Фильм",
+          "source": "https://www.bfi.org.uk/film/38c090b6-bf34-5809-9a4c-f350b62ce37c/the-remains-of-the-day"
         }
       ],
       "aliases": [
         "На исходе дня",
         "The Remains of the Day"
+      ],
+      "authorAliases": [
+        "Kazuo Ishiguro"
       ]
     },
     {
@@ -1313,6 +1317,57 @@
           "rating": 7.3,
           "source": "https://www.criterion.com/films/1515-howards-end",
           "detail": "Джеймс Айвори"
+        }
+      ]
+    },
+    {
+      "title": "Смерть Ивана Ильича",
+      "author": "Лев Толстой",
+      "aliases": [
+        "The Death of Ivan Ilyich"
+      ],
+      "authorAliases": [
+        "Leo Tolstoy",
+        "Лев Николаевич Толстой"
+      ],
+      "films": [
+        {
+          "title": "Простая смерть…",
+          "year": 1985,
+          "type": "Фильм по мотивам",
+          "imdb": "tt0265580",
+          "rating": 7.2,
+          "detail": "Режиссёр Александр Кайдановский",
+          "source": "https://lib.omsk.ru/lib/node/5466"
+        }
+      ]
+    },
+    {
+      "title": "Цвет пурпурный",
+      "author": "Элис Уокер",
+      "aliases": [
+        "The Color Purple"
+      ],
+      "authorAliases": [
+        "Alice Walker"
+      ],
+      "films": [
+        {
+          "title": "Цвет пурпурный",
+          "year": 1985,
+          "type": "Фильм",
+          "imdb": "tt0088939",
+          "rating": 7.7,
+          "source": "https://ast.ru/news/vyshel-treyler-myuzikla-tsvet-purpurnyy-ot-stivena-spilberga-i-opry-uinfri/"
+        },
+        {
+          "title": "Цвет пурпурный",
+          "year": 2023,
+          "type": "Фильм-мюзикл",
+          "imdb": "tt1200263",
+          "rating": 6.8,
+          "detail": "По роману и сценическому мюзиклу",
+          "source": "https://www.youtube.com/watch?v=wPwzBUui1GA"
         }
       ]
     }
