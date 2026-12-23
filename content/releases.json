@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T05:59:45Z",
+  "updatedAt": "2026-12-23T05:58:01Z",
   "items": [
     {
       "kind": "releases",
@@ -361,6 +361,81 @@
       "source": "https://ast.ru/news/literaturnyy-kalendar-na-dekabr-2026-chto-pochitat-posmotret-i-posetit/",
       "origin": "foreign",
       "dateKind": "release"
+    },
+    {
+      "kind": "releases",
+      "title": "Рожденная сталью",
+      "author": "Тейлор Дж. ЛаРу",
+      "country": "США",
+      "genre": "Романтическое фэнтези",
+      "theme": "Проклятие и вынужденный союз",
+      "reason": "Знаменитая воровка берётся добыть лекарство для бессмертного воина и оказывается втянута в борьбу за судьбу всех обладателей магии.",
+      "released": "2026-12-22",
+      "publisher": "АСТ",
+      "edition": "Переводное издание, твёрдый переплёт",
+      "source": "https://ast.ru/news/novinki-nedeli-florariumy-luchshie-paradnye-sankt-peterburga-i-avtobiografiya-kizaru/",
+      "origin": "foreign",
+      "dateKind": "featured"
+    },
+    {
+      "kind": "releases",
+      "title": "Тебе больно?",
+      "author": "Х. Д. Карлтон",
+      "country": "США",
+      "genre": "Романтический триллер",
+      "theme": "Опасное влечение и выживание",
+      "reason": "Скрывающая своё прошлое девушка оказывается на заброшенном маяке рядом с мужчиной, чьи тайны и притяжение одинаково опасны.",
+      "released": "2026-12-22",
+      "publisher": "АСТ",
+      "edition": "Специальное переводное издание, твёрдый переплёт",
+      "source": "https://ast.ru/news/novinki-nedeli-florariumy-luchshie-paradnye-sankt-peterburga-i-avtobiografiya-kizaru/",
+      "origin": "foreign",
+      "dateKind": "featured"
+    },
+    {
+      "kind": "releases",
+      "title": "Мать",
+      "author": "Перл Бак",
+      "country": "США",
+      "genre": "Социальный роман",
+      "theme": "Материнство и стойкость",
+      "reason": "Брошенная мужем крестьянка в китайской деревне одна защищает детей от голода, бедности и осуждения, поддерживая спасительную легенду о семье.",
+      "released": "2026-12-22",
+      "publisher": "АСТ",
+      "edition": "Переводное переиздание, твёрдый переплёт",
+      "source": "https://ast.ru/news/novinki-nedeli-florariumy-luchshie-paradnye-sankt-peterburga-i-avtobiografiya-kizaru/",
+      "origin": "foreign",
+      "dateKind": "featured"
+    },
+    {
+      "kind": "releases",
+      "title": "Пекарня «Звездная пыль»",
+      "author": "Лим Хёнчжи",
+      "country": "Южная Корея",
+      "genre": "Хилинг-роман",
+      "theme": "Расставание и исцеление",
+      "reason": "В необычной сеульской пекарне воспоминания превращают в пироги, позволяющие во сне проститься с теми, кого сердце ещё не готово отпустить.",
+      "released": "2026-12-22",
+      "publisher": "АСТ",
+      "edition": "Переводное издание, твёрдый переплёт",
+      "source": "https://ast.ru/news/novinki-nedeli-florariumy-luchshie-paradnye-sankt-peterburga-i-avtobiografiya-kizaru/",
+      "origin": "foreign",
+      "dateKind": "featured"
+    },
+    {
+      "kind": "releases",
+      "title": "Анна Ярославна — королева Франции",
+      "author": "Антонин Ладинский",
+      "country": "Россия",
+      "genre": "Исторический роман",
+      "theme": "Долг, власть и любовь",
+      "reason": "Дочь Ярослава Мудрого отправляется из Киева ко французскому двору, где династический брак становится началом её самостоятельной политической и личной судьбы.",
+      "released": "2026-12-22",
+      "publisher": "АСТ",
+      "edition": "Переиздание в серии «Эксклюзив: Русская классика», мягкий переплёт",
+      "source": "https://ast.ru/news/novinki-nedeli-florariumy-luchshie-paradnye-sankt-peterburga-i-avtobiografiya-kizaru/",
+      "origin": "russian",
+      "dateKind": "featured"
     }
   ]
 }
