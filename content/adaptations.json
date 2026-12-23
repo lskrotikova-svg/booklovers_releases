@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-22T08:53:21Z",
+  "updatedAt": "2026-12-23T08:46:15Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -1368,6 +1368,59 @@
           "rating": 6.8,
           "detail": "По роману и сценическому мюзиклу",
           "source": "https://www.youtube.com/watch?v=wPwzBUui1GA"
+        }
+      ]
+    },
+    {
+      "title": "Солярис",
+      "author": "Станислав Лем",
+      "aliases": [
+        "Solaris"
+      ],
+      "authorAliases": [
+        "Stanisław Lem",
+        "Stanislaw Lem"
+      ],
+      "films": [
+        {
+          "title": "Солярис",
+          "year": 1972,
+          "type": "Фильм",
+          "imdb": "tt0069293",
+          "rating": 7.9,
+          "detail": "Андрей Тарковский; Solyaris",
+          "source": "https://www.bfi.org.uk/features/andrei-tarkovsky-solaris-stalker"
+        },
+        {
+          "title": "Солярис",
+          "year": 2002,
+          "type": "Фильм",
+          "imdb": "tt0307479",
+          "rating": 6.2,
+          "detail": "Стивен Содерберг; Solaris",
+          "source": "https://www.imdb.com/title/tt0307479/"
+        }
+      ]
+    },
+    {
+      "title": "Пикник на обочине",
+      "author": "Аркадий и Борис Стругацкие",
+      "aliases": [
+        "Roadside Picnic"
+      ],
+      "authorAliases": [
+        "Братья Стругацкие",
+        "Arkady and Boris Strugatsky"
+      ],
+      "films": [
+        {
+          "title": "Сталкер",
+          "year": 1979,
+          "type": "Фильм по мотивам",
+          "imdb": "tt0079944",
+          "rating": 8,
+          "detail": "Андрей Тарковский; свободная экранизация",
+          "source": "https://www.bfi.org.uk/features/andrei-tarkovsky-solaris-stalker"
         }
       ]
     }
