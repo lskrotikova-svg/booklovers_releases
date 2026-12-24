@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23T08:46:15Z",
+  "updatedAt": "2026-12-24T08:53:20Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -845,7 +845,7 @@
           "imdb": "tt0106226",
           "rating": 7.2,
           "type": "Фильм",
-          "source": "https://www.sonypictures.com/movies/theageofinnocence"
+          "source": "https://pro.imdb.com/title/tt0106226/"
         }
       ]
     },
@@ -1421,6 +1421,48 @@
           "rating": 8,
           "detail": "Андрей Тарковский; свободная экранизация",
           "source": "https://www.bfi.org.uk/features/andrei-tarkovsky-solaris-stalker"
+        }
+      ]
+    },
+    {
+      "title": "Дуэль",
+      "author": "Антон Чехов",
+      "aliases": [
+        "The Duel"
+      ],
+      "authorAliases": [
+        "Anton Chekhov"
+      ],
+      "films": [
+        {
+          "title": "Дуэль",
+          "year": 2010,
+          "type": "Фильм",
+          "imdb": "tt1282041",
+          "rating": 6.7,
+          "detail": "Anton Chekhov's The Duel; Довер Косашвили",
+          "source": "https://www.imdb.com/title/tt1282041/"
+        }
+      ]
+    },
+    {
+      "title": "Обитель радости",
+      "author": "Эдит Уортон",
+      "aliases": [
+        "The House of Mirth"
+      ],
+      "authorAliases": [
+        "Edith Wharton"
+      ],
+      "films": [
+        {
+          "title": "Обитель радости",
+          "year": 2000,
+          "type": "Фильм",
+          "imdb": "tt0200720",
+          "rating": 7,
+          "source": "https://www.sonypictures.com/movies/thehouseofmirth",
+          "detail": "Теренс Дэвис"
         }
       ]
     }
