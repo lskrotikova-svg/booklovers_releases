@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "events": [
     {
       "id": "sptl-anniversary-exhibition-20261028",
@@ -75,64 +75,6 @@
       "source": "https://md.spb.ru/posetitelyam/muzej__detyam/rozhdestvenskie_istorii_v_dome_dostoevskogo/"
     },
     {
-      "id": "litcenterspb-poetry-workshop-20261223",
-      "title": "Поэтическая мастерская СПСЛ",
-      "kind": "Литературный клуб",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "venue": "Центр современной литературы и книги на Васильевском",
-      "address": "Санкт-Петербург, набережная Макарова, 10",
-      "description": "Мастерская под руководством Юрия Романова.",
-      "source": "https://litcenterspb.com/"
-    },
-    {
-      "id": "litcenterspb-two-wednesdays-20261223",
-      "title": "КМЛ «Две среды»",
-      "kind": "Литературный клуб",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "venue": "Центр современной литературы и книги на Васильевском",
-      "address": "Санкт-Петербург, набережная Макарова, 10",
-      "description": "Литературный клуб под руководством Светланы Ниловой.",
-      "source": "https://litcenterspb.com/"
-    },
-    {
-      "id": "zoshchenko-poetry-20261223",
-      "title": "Встреча любителей поэзии «Лукоморье»",
-      "kind": "Литературная встреча",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "venue": "Центральная библиотека имени М. М. Зощенко",
-      "address": "Санкт-Петербург, Сестрорецк, ул. Токарева, 7",
-      "description": "Встреча творческого объединения любителей поэзии.",
-      "source": "https://cbs-kurort.kurort.gov.spb.ru/sobitiya/events?filter_category=35&filter_from=2026-12-15",
-      "time": "17:00"
-    },
-    {
-      "id": "dostoevsky-saltykov-lecture-20261223",
-      "title": "Творческая эволюция, поэтика иносказания и мир «Сказок»: к 200-летию М. Е. Салтыкова-Щедрина",
-      "kind": "Лекция",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "time": "18:00",
-      "venue": "Музей Достоевского",
-      "address": "Санкт-Петербург, Кузнечный пер., 5/2",
-      "description": "Марина Алякринская расскажет о творческом пути Салтыкова-Щедрина, эзоповом языке и цикле «Сказки».",
-      "source": "https://md.spb.ru/obuchenie_i_obrazovanie/lekcii/"
-    },
-    {
-      "id": "dompisatel-turkish-20261223",
-      "title": "Вечер современной турецкой литературы",
-      "kind": "Литературная встреча",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "time": "18:30",
-      "venue": "Дом писателя",
-      "address": "Санкт-Петербург, ул. Звенигородская, 22",
-      "description": "Выступление филолога и переводчика А. Аврутиной.",
-      "source": "https://dompisatel.ru/?p=47496"
-    },
-    {
       "id": "litcenterspb-blue-giraffe-20261224",
       "title": "«Синий жираф»",
       "kind": "Литературный клуб",
@@ -190,8 +132,9 @@
       "venue": "Дом книги",
       "address": "Санкт-Петербург, Невский пр., 28",
       "description": "Презентация книги Юрия Вяземского.",
-      "source": "https://dk-spb.ru/",
-      "time": "19:00"
+      "source": "https://dk-spb.ru/events/prezentatsiya-knigi-umniki-i-umnitsy-pogovorim-o-rossii-v-voprosakh-i-otvetakh-yuriya-vyazemskogo/",
+      "time": "19:00",
+      "admission": "Вход свободный"
     },
     {
       "id": "akhmatova-diagonal-20261225",
@@ -905,6 +848,19 @@
       "description": "Встреча поэтического объединения. Руководитель — Александр Гайдышев. Время на странице организатора не указано.",
       "admission": "Стоимость и условия посещения гостями не опубликованы; уточнить у организатора.",
       "source": "https://litcenterspb.com/семинары-и-мастер-классы/курсы-лит/"
+    },
+    {
+      "id": "akhmatova-brodsky-era-20270128-1800",
+      "title": "«Конец прекрасной эпохи»",
+      "kind": "Экскурсия",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "time": "18:00",
+      "venue": "Музей Анны Ахматовой в Фонтанном Доме",
+      "address": "Санкт-Петербург, Литейный пр., 53",
+      "description": "Тематическая экскурсия по экспозиции «Иосиф Бродский. Натюрморт» ко дню памяти поэта. 18+.",
+      "source": "https://www.akhmatova.spb.ru/konets-prekrasnoy-epohi",
+      "admission": "900 ₽; льготный билет — от 500 ₽."
     },
     {
       "id": "litcenterspb-poets-arrow-20270129",
