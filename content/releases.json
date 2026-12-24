@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23T05:58:01Z",
+  "updatedAt": "2026-12-24T05:59:09Z",
   "items": [
     {
       "kind": "releases",
@@ -434,6 +434,66 @@
       "publisher": "АСТ",
       "edition": "Переиздание в серии «Эксклюзив: Русская классика», мягкий переплёт",
       "source": "https://ast.ru/news/novinki-nedeli-florariumy-luchshie-paradnye-sankt-peterburga-i-avtobiografiya-kizaru/",
+      "origin": "russian",
+      "dateKind": "featured"
+    },
+    {
+      "kind": "releases",
+      "title": "Не приезжайте к нам зимой",
+      "author": "Екатерина Соболь",
+      "country": "Россия",
+      "genre": "Фольклорное фэнтези",
+      "theme": "Доверие и тайны",
+      "reason": "Морозная дева Рада приезжает с поручением в архангельскую глубинку. В усадьбе вурдалака ей приходится разбираться в чужих секретах и решать, кому доверять.",
+      "released": "2026-12-21",
+      "publisher": "Азбука",
+      "edition": "Твёрдый переплёт",
+      "source": "https://azbooka.ru/articles/chto-pochitat-na-novogodnikh-kanikulakh-20-knig-s-zimnim-nastroeniem",
+      "origin": "russian",
+      "dateKind": "featured"
+    },
+    {
+      "kind": "releases",
+      "title": "Рождество на острове Скай",
+      "author": "Лиза Хобман",
+      "country": "Великобритания",
+      "genre": "Романтическая проза",
+      "theme": "Семья и доверие",
+      "reason": "Перед свадьбой Беллы её жених становится замкнутым, на работе возникают неприятности, а из дома престарелых приходят тревожные вести о бабушке.",
+      "released": "2026-12-21",
+      "publisher": "КоЛибри",
+      "edition": "Переводное издание, мягкая обложка с клапанами",
+      "source": "https://azbooka.ru/articles/chto-pochitat-na-novogodnikh-kanikulakh-20-knig-s-zimnim-nastroeniem",
+      "origin": "foreign",
+      "dateKind": "featured"
+    },
+    {
+      "kind": "releases",
+      "title": "Дети метели",
+      "author": "Энн Фрейзер",
+      "country": "США",
+      "genre": "Криминальный триллер",
+      "theme": "Исчезновения и память",
+      "reason": "Два тела подо льдом возвращают детектива Джуди Фонтейн к исчезновениям двадцатилетней давности. Тем временем в разгар метели на пороге её дома появляется неизвестный ребёнок.",
+      "released": "2026-12-21",
+      "publisher": "Иностранка",
+      "edition": "Переводное издание, твёрдый переплёт",
+      "source": "https://azbooka.ru/articles/chto-pochitat-na-novogodnikh-kanikulakh-20-knig-s-zimnim-nastroeniem",
+      "origin": "foreign",
+      "dateKind": "featured"
+    },
+    {
+      "kind": "releases",
+      "title": "Дураки с Рыбацкой",
+      "author": "Сергей Кубрин",
+      "country": "Россия",
+      "genre": "Современная проза",
+      "theme": "Провинциальная жизнь и взаимовыручка",
+      "reason": "Жители Рыбацкой улицы ищут счастье и помогают друг другу, а их будни то и дело сворачивают в сказку.",
+      "released": "2026-09-29",
+      "publisher": "Редакция Елены Шубиной",
+      "edition": "Твёрдый переплёт",
+      "source": "https://ast.ru/news/novinki-nedeli-kniga-zaklinaniy-garri-pottera-babushkiny-retsepty-i-biografiya-bitlz/",
       "origin": "russian",
       "dateKind": "featured"
     }
