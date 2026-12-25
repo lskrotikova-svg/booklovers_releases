@@ -2903,6 +2903,59 @@
           "reason": "Воспоминания о семье и писательском пути."
         }
       ]
+    },
+    {
+      "id": "afisha",
+      "year": 2026,
+      "source": "https://daily.afisha.ru/culture/40000-angely-filosofy-i-drugie-odinochki-7-luchshih-knig-2026-goda/",
+      "complete": false,
+      "scope": "7 книг — выбор Егора Михайлова, 21 декабря 2026; подтверждено 5 из 7",
+      "type": "editorial",
+      "rows": [
+        {
+          "title": "Книга записей",
+          "author": "Мадлен Тьен",
+          "original": "The Book of Records",
+          "originalAuthor": "Madeleine Thien",
+          "genre": "Философский роман",
+          "reason": "В убежище для переселенцев встречаются судьбы людей разных эпох.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Пока, до завтра!",
+          "author": "Уильям Максвелл",
+          "original": "So Long, See You Tomorrow",
+          "originalAuthor": "William Maxwell",
+          "genre": "Роман",
+          "reason": "Рассказчик возвращается к детской дружбе и давнему чувству вины.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Царствие мне небесное",
+          "author": "Вера Богданова",
+          "genre": "Автофикшн",
+          "reason": "Писательница осмысляет болезнь, утраты и перемены в личной жизни.",
+          "ruAvailable": true
+        },
+        {
+          "title": "О вычислении объема. Книга I",
+          "author": "Сольвай Бэлле",
+          "original": "Om udregning af rumfang I",
+          "originalAuthor": "Solvej Balle",
+          "genre": "Философский роман",
+          "reason": "Героиня пытается устроить жизнь внутри повторяющегося дня.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Одиночество Сони и Санни",
+          "author": "Киран Десаи",
+          "original": "The Loneliness of Sonia and Sunny",
+          "originalAuthor": "Kiran Desai",
+          "genre": "Роман",
+          "reason": "Двое индийских эмигрантов ищут близость и собственное место в мире.",
+          "ruAvailable": true
+        }
+      ]
     }
   ],
   "prizes": [
@@ -3387,5 +3440,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-19T07:23:47.562Z"
+  "updatedAt": "2026-12-25T07:21:58.571Z"
 }
