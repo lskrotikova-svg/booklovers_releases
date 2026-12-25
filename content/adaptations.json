@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-24T08:53:20Z",
+  "updatedAt": "2026-12-25T08:07:02Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -1463,6 +1463,52 @@
           "rating": 7,
           "source": "https://www.sonypictures.com/movies/thehouseofmirth",
           "detail": "Теренс Дэвис"
+        }
+      ]
+    },
+    {
+      "title": "Дядя Ваня",
+      "author": "Антон Чехов",
+      "aliases": [
+        "Uncle Vanya"
+      ],
+      "authorAliases": [
+        "Anton Chekhov"
+      ],
+      "films": [
+        {
+          "title": "Дядя Ваня",
+          "year": 1970,
+          "type": "Фильм",
+          "imdb": "tt0065671",
+          "rating": 7.2,
+          "detail": "Андрей Кончаловский",
+          "source": "https://www.youtube.com/watch?v=EF3A9mmRzGc"
+        },
+        {
+          "title": "Дядя Ваня",
+          "year": 1963,
+          "type": "Фильм-спектакль",
+          "imdb": "tt0057620",
+          "rating": 7.4,
+          "source": "https://www.imdb.com/title/tt0057620/"
+        },
+        {
+          "title": "Ваня на 42-й улице",
+          "year": 1994,
+          "type": "Фильм",
+          "imdb": "tt0111590",
+          "rating": 7.3,
+          "detail": "Vanya on 42nd Street; Луи Маль",
+          "source": "https://www.criterion.com/films/28022-vanya-on-42nd-street"
+        },
+        {
+          "title": "Дядя Ваня",
+          "year": 2020,
+          "type": "Фильм-спектакль",
+          "imdb": "tt13299678",
+          "rating": 7.5,
+          "source": "https://www.imdb.com/title/tt13299678/"
         }
       ]
     }
