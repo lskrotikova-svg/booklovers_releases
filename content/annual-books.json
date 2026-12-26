@@ -2908,8 +2908,8 @@
       "id": "afisha",
       "year": 2026,
       "source": "https://daily.afisha.ru/culture/40000-angely-filosofy-i-drugie-odinochki-7-luchshih-knig-2026-goda/",
-      "complete": false,
-      "scope": "7 книг — выбор Егора Михайлова, 21 декабря 2026; подтверждено 5 из 7",
+      "complete": true,
+      "scope": "7 книг — выбор Егора Михайлова, 21 декабря 2026",
       "type": "editorial",
       "rows": [
         {
@@ -2935,6 +2935,24 @@
           "author": "Вера Богданова",
           "genre": "Автофикшн",
           "reason": "Писательница осмысляет болезнь, утраты и перемены в личной жизни.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Сбитый ангел",
+          "author": "Дэниел Краус",
+          "original": "Angel Down",
+          "originalAuthor": "Daniel Kraus",
+          "genre": "Антивоенный роман",
+          "reason": "На фронте Первой мировой солдаты встречают раненого ангела, и чудо становится испытанием их человечности.",
+          "ruAvailable": true
+        },
+        {
+          "title": "Холодные ночи детства",
+          "author": "Тезер Озлю",
+          "original": "Çocukluğun Soğuk Geceleri",
+          "originalAuthor": "Tezer Özlü",
+          "genre": "Автофикшн",
+          "reason": "Фрагменты воспоминаний о взрослении и психиатрических больницах складываются в поиск личной свободы.",
           "ruAvailable": true
         },
         {
@@ -3440,5 +3458,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-25T07:21:58.571Z"
+  "updatedAt": "2026-12-26T07:11:50.024Z"
 }
