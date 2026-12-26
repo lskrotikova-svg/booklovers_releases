@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "events": [
     {
       "id": "sptl-anniversary-exhibition-20261028",
@@ -75,30 +75,6 @@
       "source": "https://md.spb.ru/posetitelyam/muzej__detyam/rozhdestvenskie_istorii_v_dome_dostoevskogo/"
     },
     {
-      "id": "akhmatova-diagonal-20261225",
-      "title": "«Вы напишете о нас наискосок…»",
-      "kind": "Экскурсия",
-      "start": "2026-12-25",
-      "end": "2026-12-25",
-      "time": "16:00",
-      "venue": "Музей Анны Ахматовой в Фонтанном Доме",
-      "address": "Санкт-Петербург, Литейный пр., 53",
-      "description": "Тематическая экскурсия об Анне Ахматовой и Иосифе Бродском.",
-      "source": "https://www.akhmatova.spb.ru/afisha"
-    },
-    {
-      "id": "dompisatel-prose-20261225",
-      "title": "Мастерская молодых прозаиков и драматургов",
-      "kind": "Литературная встреча",
-      "start": "2026-12-25",
-      "end": "2026-12-25",
-      "time": "18:00",
-      "venue": "Дом писателя",
-      "address": "Санкт-Петербург, ул. Звенигородская, 22",
-      "description": "Чтение и обсуждение новых произведений.",
-      "source": "https://dompisatel.ru/?p=47496"
-    },
-    {
       "id": "litcenterspb-rsp-20261226",
       "title": "Стихи.ру / Проза.ру: региональные отделения РСП",
       "kind": "Литературный клуб",
@@ -120,6 +96,17 @@
       "venue": "Музей Анны Ахматовой в Фонтанном Доме",
       "address": "Санкт-Петербург, Литейный пр., 53",
       "description": "Тематическая экскурсия по мемориальной квартире Пуниных — Ахматовой.",
+      "source": "https://www.akhmatova.spb.ru/afisha"
+    },
+    {
+      "id": "akhmatova-echoes-20261227",
+      "title": "ОТЗВУКИ. Ахматова — Мандельштам — Бродский",
+      "kind": "Выставка",
+      "start": "2026-12-27",
+      "end": "2027-03-07",
+      "venue": "Музей Анны Ахматовой в Фонтанном Доме",
+      "address": "Санкт-Петербург, Литейный пр., 53",
+      "description": "Выставка в экспозиции «Иосиф Бродский. Натюрморт». 18+.",
       "source": "https://www.akhmatova.spb.ru/afisha"
     },
     {
@@ -376,6 +363,19 @@
       "description": "Литературная экскурсия по музею писателя.",
       "source": "https://md.spb.ru/kalendar_sobytij/Ekskursii_v_zimnie_prazdniki_2027_1947/",
       "time": "16:00"
+    },
+    {
+      "id": "akhmatova-christmas-20270107-1700",
+      "title": "Рождество в Фонтанном Доме",
+      "kind": "Экскурсия",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "time": "17:00",
+      "venue": "Музей Анны Ахматовой в Фонтанном Доме",
+      "address": "Санкт-Петербург, Литейный пр., 53",
+      "description": "Рождественские традиции семьи Пуниных-Ахматовой и разговор о «Поэме без героя». 14+.",
+      "admission": "900 ₽; льготный билет — от 500 ₽.",
+      "source": "https://www.akhmatova.spb.ru/rozhdestvo-v-fontannom-dome"
     },
     {
       "id": "dostoevsky-life-20270108-1300",
