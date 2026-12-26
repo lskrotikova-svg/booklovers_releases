@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T08:07:02Z",
+  "updatedAt": "2026-12-26T08:45:13Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -846,6 +846,15 @@
           "rating": 7.2,
           "type": "Фильм",
           "source": "https://pro.imdb.com/title/tt0106226/"
+        },
+        {
+          "title": "Эпоха невинности",
+          "year": 1934,
+          "type": "Фильм",
+          "imdb": "tt0024819",
+          "rating": 6.2,
+          "detail": "The Age of Innocence; Филип Мёллер",
+          "source": "https://catalog.afi.com/Film/6865-THE-AGE-OF-INNOCENCE?cxt=filmography"
         }
       ]
     },
@@ -867,6 +876,15 @@
           "rating": 7.9,
           "type": "Фильм",
           "source": "https://catalog.afi.com/Film/22901-DOCTOR-ZHIVAGO"
+        },
+        {
+          "title": "Доктор Живаго",
+          "year": 2002,
+          "type": "Мини-сериал",
+          "imdb": "tt0324937",
+          "rating": 7.3,
+          "detail": "Doctor Zhivago; Джакомо Кампиотти",
+          "source": "https://pro.imdb.com/title/tt0324937/"
         }
       ]
     },
