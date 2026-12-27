@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "events": [
     {
       "id": "sptl-anniversary-exhibition-20261028",
@@ -75,30 +75,6 @@
       "source": "https://md.spb.ru/posetitelyam/muzej__detyam/rozhdestvenskie_istorii_v_dome_dostoevskogo/"
     },
     {
-      "id": "litcenterspb-rsp-20261226",
-      "title": "Стихи.ру / Проза.ру: региональные отделения РСП",
-      "kind": "Литературный клуб",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "venue": "Центр современной литературы и книги на Васильевском",
-      "address": "Санкт-Петербург, набережная Макарова, 10",
-      "description": "Встреча региональных отделений Российского союза писателей.",
-      "source": "https://litcenterspb.com/",
-      "time": "13:00"
-    },
-    {
-      "id": "akhmatova-shadows-20261226",
-      "title": "«Наши тени навсегда». Ахматова и Мандельштам",
-      "kind": "Экскурсия",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "time": "16:00",
-      "venue": "Музей Анны Ахматовой в Фонтанном Доме",
-      "address": "Санкт-Петербург, Литейный пр., 53",
-      "description": "Тематическая экскурсия по мемориальной квартире Пуниных — Ахматовой.",
-      "source": "https://www.akhmatova.spb.ru/afisha"
-    },
-    {
       "id": "akhmatova-echoes-20261227",
       "title": "ОТЗВУКИ. Ахматова — Мандельштам — Бродский",
       "kind": "Выставка",
@@ -107,7 +83,7 @@
       "venue": "Музей Анны Ахматовой в Фонтанном Доме",
       "address": "Санкт-Петербург, Литейный пр., 53",
       "description": "Выставка в экспозиции «Иосиф Бродский. Натюрморт». 18+.",
-      "source": "https://www.akhmatova.spb.ru/afisha"
+      "source": "https://www.akhmatova.spb.ru/otzvuki"
     },
     {
       "id": "akhmatova-mandelshtam-mic-20261227",
