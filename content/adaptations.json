@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T08:21:27Z",
+  "updatedAt": "2026-12-28T08:41:52Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -1038,6 +1038,15 @@
           "rating": 6.1,
           "detail": "Режиссёр Бен Уитли",
           "source": "https://www.imdb.com/title/tt2235695/"
+        },
+        {
+          "title": "Ребекка",
+          "year": 1997,
+          "type": "Мини-сериал",
+          "imdb": "tt0119991",
+          "rating": 7.2,
+          "detail": "Режиссёр Джим О’Брайэн; две серии",
+          "source": "https://www.imdb.com/title/tt0119991/fullcredits/"
         }
       ]
     },
@@ -1548,6 +1557,25 @@
           "rating": 6.3,
           "detail": "Режиссёр Джон Мэдден · по произведению 1911 года",
           "source": "https://catalog.afi.com/Catalog/moviedetails/59513"
+        }
+      ]
+    },
+    {
+      "title": "Метель",
+      "author": "Александр Пушкин",
+      "authorAliases": [
+        "Александр Сергеевич Пушкин",
+        "Aleksandr Pushkin"
+      ],
+      "films": [
+        {
+          "title": "Метель",
+          "year": 1964,
+          "type": "Фильм",
+          "imdb": "tt0058346",
+          "rating": 6.7,
+          "detail": "Владимир Басов; по повести из цикла «Повести Белкина». Год по Мосфильму — 1964, премьера по IMDb — 10 февраля 1965.",
+          "source": "https://www.mosfilm.ru/cinema/films/metel/"
         }
       ]
     }
