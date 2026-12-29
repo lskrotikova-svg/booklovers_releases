@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "events": [
     {
       "id": "sptl-anniversary-exhibition-20261028",
@@ -95,18 +95,6 @@
       "address": "Санкт-Петербург, Литейный пр., 53",
       "description": "Выставка в экспозиции «Иосиф Бродский. Натюрморт». 18+.",
       "source": "https://www.akhmatova.spb.ru/otzvuki"
-    },
-    {
-      "id": "dompisatel-debate-20261228",
-      "title": "Литературный диспут-клуб XL",
-      "kind": "Литературная встреча",
-      "start": "2026-12-28",
-      "end": "2026-12-28",
-      "time": "19:00",
-      "venue": "Дом писателя",
-      "address": "Санкт-Петербург, ул. Звенигородская, 22",
-      "description": "Встреча клуба под руководством Е. Антипова.",
-      "source": "https://dompisatel.ru/?p=47496"
     },
     {
       "id": "dostoevsky-life-20261229-1400",
