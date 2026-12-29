@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T08:41:52Z",
+  "updatedAt": "2026-12-29T08:43:29Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -1576,6 +1576,46 @@
           "rating": 6.7,
           "detail": "Владимир Басов; по повести из цикла «Повести Белкина». Год по Мосфильму — 1964, премьера по IMDb — 10 февраля 1965.",
           "source": "https://www.mosfilm.ru/cinema/films/metel/"
+        }
+      ]
+    },
+    {
+      "title": "Чтец",
+      "author": "Бернхард Шлинк",
+      "aliases": [
+        "Der Vorleser",
+        "The Reader"
+      ],
+      "authorAliases": [
+        "Bernhard Schlink"
+      ],
+      "films": [
+        {
+          "title": "Чтец",
+          "year": 2008,
+          "type": "Фильм",
+          "imdb": "tt0976051",
+          "rating": 7.6,
+          "detail": "The Reader; Стивен Долдри",
+          "source": "https://www.berlinale.de/en/2009/programme/20090095.html"
+        }
+      ]
+    },
+    {
+      "title": "Пиковая дама",
+      "author": "Александр Пушкин",
+      "authorAliases": [
+        "Александр Сергеевич Пушкин"
+      ],
+      "films": [
+        {
+          "title": "Пиковая дама",
+          "year": 1982,
+          "type": "Телефильм",
+          "imdb": "tt0084498",
+          "rating": null,
+          "detail": "Игорь Масленников; Ленфильм",
+          "source": "https://www.domkino.tv/announce/2644"
         }
       ]
     }
