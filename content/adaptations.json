@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-30T08:46:47Z",
+  "updatedAt": "2026-12-31T08:53:18Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -1230,6 +1230,15 @@
           "rating": 6.5,
           "source": "https://catalog.afi.com/Film/7236-THE-PAINTED-VEIL",
           "detail": "Ричард Болеславский; Грета Гарбо"
+        },
+        {
+          "title": "The Seventh Sin",
+          "year": 1957,
+          "type": "Фильм",
+          "imdb": "tt0050954",
+          "rating": 6.3,
+          "detail": "Рональд Ним; Элинор Паркер, Билл Трэверс. По роману The Painted Veil (1925).",
+          "source": "https://catalog.afi.com/Film/52359-THE-SEVENTHSIN"
         }
       ]
     },
