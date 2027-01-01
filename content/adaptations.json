@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T08:53:18Z",
+  "updatedAt": "2027-01-01T08:18:20Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -1499,6 +1499,24 @@
           "rating": 7,
           "source": "https://www.sonypictures.com/movies/thehouseofmirth",
           "detail": "Теренс Дэвис"
+        },
+        {
+          "title": "The House of Mirth",
+          "year": 1918,
+          "type": "Немой фильм",
+          "imdb": "tt0009205",
+          "rating": null,
+          "detail": "Режиссёр Альбер Капеллани. Фильм считается утраченным; оценки IMDb расходятся.",
+          "source": "https://edithwhartonsociety.wordpress.com/works/film-adaptations/"
+        },
+        {
+          "title": "The House of Mirth",
+          "year": 1981,
+          "type": "Телефильм",
+          "imdb": "tt0189588",
+          "rating": 6.9,
+          "detail": "Режиссёр Адриан Холл; в главной роли Джеральдина Чаплин.",
+          "source": "https://www.imdb.com/title/tt0189588/fullcredits/"
         }
       ]
     },
