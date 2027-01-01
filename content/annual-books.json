@@ -2432,11 +2432,78 @@
     {
       "id": "nyt",
       "year": 2020,
-      "source": "https://www.nytimes.com/spotlight/books",
-      "scope": "Архив книжной редакции; список года ещё не подтверждён",
-      "complete": false,
+      "source": "https://www.kirkusreviews.com/news-and-features/articles/nyt-unveils-its-top-10-books-of-2020/",
+      "scope": "10 лучших книг (5 художественных, 5 документальных); состав подтверждён Kirkus Reviews и Book Riot, оригинальная страница NYT недоступна",
+      "complete": true,
       "type": "editorial",
-      "rows": []
+      "rows": [
+        {
+          "title": "A Children’s Bible",
+          "author": "Lydia Millet",
+          "genre": "Роман",
+          "reason": "Дети сталкиваются с последствиями экологического кризиса и беспечности взрослых."
+        },
+        {
+          "title": "Deacon King Kong",
+          "author": "James McBride",
+          "genre": "Роман",
+          "reason": "Поступок церковного дьякона меняет жизнь жителей бруклинского квартала."
+        },
+        {
+          "title": "Hamnet",
+          "author": "Maggie O’Farrell",
+          "genre": "Исторический роман",
+          "reason": "Семья Шекспира переживает смерть сына."
+        },
+        {
+          "title": "Homeland Elegies",
+          "author": "Ayad Akhtar",
+          "genre": "Автофикшн",
+          "reason": "Отец и сын осмысляют свою принадлежность к американскому обществу."
+        },
+        {
+          "title": "The Vanishing Half",
+          "author": "Brit Bennett",
+          "genre": "Семейный роман",
+          "reason": "Сёстры-близнецы выбирают разные судьбы и идентичности."
+        },
+        {
+          "title": "Что-то не так с Гэлвинами. Идеальная семья, разрушенная безумием",
+          "author": "Роберт Колкер",
+          "genre": "Документальная проза",
+          "reason": "История семьи Гэлвинов и исследований шизофрении.",
+          "original": "Hidden Valley Road: Inside the Mind of an American Family",
+          "originalAuthor": "Robert Kolker",
+          "ruAvailable": true
+        },
+        {
+          "title": "A Promised Land",
+          "author": "Barack Obama",
+          "genre": "Мемуары",
+          "reason": "Воспоминания о политическом пути и первых годах президентства."
+        },
+        {
+          "title": "Shakespeare in a Divided America: What His Plays Tell Us About Our Past and Future",
+          "author": "James Shapiro",
+          "genre": "Литературоведение",
+          "reason": "Американские общественные конфликты через историю постановок Шекспира."
+        },
+        {
+          "title": "Зловещая долина. Что я увидела, попав в IT-индустрию",
+          "author": "Анна Винер",
+          "genre": "Мемуары",
+          "reason": "Опыт работы в технологических стартапах и разочарование в их культуре.",
+          "original": "Uncanny Valley",
+          "originalAuthor": "Anna Wiener",
+          "ruAvailable": true
+        },
+        {
+          "title": "War: How Conflict Shaped Us",
+          "author": "Margaret MacMillan",
+          "genre": "История",
+          "reason": "Исследование влияния войн на устройство человеческих обществ."
+        }
+      ]
     },
     {
       "id": "nyt",
@@ -3468,5 +3535,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-28T07:50:15.475Z"
+  "updatedAt": "2027-01-01T07:20:18.275Z"
 }
