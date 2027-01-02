@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T08:18:20Z",
+  "updatedAt": "2027-01-02T08:38:44Z",
   "items": [
     {
       "title": "Жерминаль",
@@ -1353,6 +1353,15 @@
           "rating": 7.3,
           "source": "https://www.criterion.com/films/1515-howards-end",
           "detail": "Джеймс Айвори"
+        },
+        {
+          "title": "Говардс-Энд",
+          "year": 2017,
+          "type": "Мини-сериал",
+          "imdb": "tt2577192",
+          "rating": 7.2,
+          "detail": "Хетти Макдональд; премьера BBC в 2017, показ Starz в 2018",
+          "source": "https://pro.imdb.com/title/tt2577192/"
         }
       ]
     },
@@ -1666,6 +1675,28 @@
       ],
       "aliases": [
         "The Queen of Spades"
+      ]
+    },
+    {
+      "title": "Морис",
+      "author": "Эдвард Морган Форстер",
+      "aliases": [
+        "Maurice"
+      ],
+      "authorAliases": [
+        "E. M. Forster",
+        "Edward Morgan Forster"
+      ],
+      "films": [
+        {
+          "title": "Морис",
+          "year": 1987,
+          "type": "Фильм",
+          "imdb": "tt0093512",
+          "rating": 7.6,
+          "detail": "Джеймс Айвори; по одноимённому роману",
+          "source": "https://merchantivory.com/film/maurice"
+        }
       ]
     }
   ]
